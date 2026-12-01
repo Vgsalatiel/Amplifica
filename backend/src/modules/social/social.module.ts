@@ -4,6 +4,7 @@ import { ArtistsModule } from '../artists/artists.module.js';
 import { UserThrottlerGuard } from '../reviews/user-throttler.guard.js';
 import { FeedService } from './feed.service.js';
 import { FollowsService } from './follows.service.js';
+import { SuggestionsService } from './suggestions.service.js';
 import {
   FeedController,
   FollowController,
@@ -19,6 +20,6 @@ import {
     }),
   ],
   controllers: [FollowController, FollowListsController, FeedController],
-  providers: [FollowsService, FeedService, UserThrottlerGuard],
+  providers: [FollowsService, FeedService, SuggestionsService, UserThrottlerGuard],
 })
 export class SocialModule {}

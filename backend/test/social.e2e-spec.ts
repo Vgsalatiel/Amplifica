@@ -140,4 +140,36 @@ describe('Seguir e feed (e2e)', () => {
     await prisma.user.delete({ where: { id: bia.id } });
     expect(await prisma.follow.count({ where: { followerId: ana.id } })).toBe(0);
   });
+
+  describe('pessoas para seguir', () => {
+    it('exige login e valida o limite', async () => {
+      await request(server()).get(`${API}/feed/suggestions`).expect(401);
+      await request(server()).get(`${API}/feed/suggestions?limit=500`).set(cris.auth).expect(400);
+    });
+
+    it('sugere quem favoritou a mesma banda, explica o porquê, e nunca sugere a si mesmo nem quem já segue', async () => {
+      const prisma = app.get(PrismaService);
+      const dora = await createSession(app);
+      const edu = await createSession(app);
+      const artist = await prisma.artist.create({ data: { name: 'E2E Banda em Comum', slug: 'e2e-banda-em-comum' } });
+      for (const person of [cris, dora, edu]) {
+        await prisma.artistFavorite.create({ data: { userId: person.id, artistId: artist.id } });
+      }
+
+      const first = await request(server()).get(`${API}/feed/suggestions?limit=20`).set(cris.auth).expect(200);
+      const names = first.body.map((entry: { user: { username: string } }) => entry.user.username);
+      expect(names).toContain(dora.username);
+      expect(names).toContain(edu.username);
+      expect(names).not.toContain(cris.username);
+      const dora0 = first.body.find((entry: { user: { username: string } }) => entry.user.username === dora.username);
+      expect(dora0.reason).toEqual({ sharedArtists: ['E2E Banda em Comum'], mutual: 0, active: false });
+      expect(dora0.user).not.toHaveProperty('email');
+
+      await follow(cris, dora.username).expect(200);
+      const second = await request(server()).get(`${API}/feed/suggestions?limit=20`).set(cris.auth).expect(200);
+      const after = second.body.map((entry: { user: { username: string } }) => entry.user.username);
+      expect(after).not.toContain(dora.username);
+      expect(after).toContain(edu.username);
+    });
+  });
 });

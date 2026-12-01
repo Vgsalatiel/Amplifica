@@ -19,7 +19,13 @@ import {
   type FollowCounts,
   type FollowState,
 } from './follows.service.js';
-import { feedQuerySchema, type FeedQuery } from './social.schemas.js';
+import {
+  feedQuerySchema,
+  suggestionsQuerySchema,
+  type FeedQuery,
+  type SuggestionsQuery,
+} from './social.schemas.js';
+import { SuggestionsService, type Suggestion } from './suggestions.service.js';
 
 const WRITE_LIMIT = { default: { limit: 30, ttl: 60_000 } };
 
@@ -88,7 +94,20 @@ export class FollowListsController {
 /** O feed de atividade de quem a pessoa segue. */
 @Controller('feed')
 export class FeedController {
-  constructor(private readonly feed: FeedService) {}
+  constructor(
+    private readonly feed: FeedService,
+    private readonly suggestions: SuggestionsService,
+  ) {}
+
+  /** Pessoas para seguir: gosto parecido, amigos em comum e, na falta disso, quem mais usa o site. */
+  @Can.Anyone()
+  @Get('suggestions')
+  suggested(
+    @CurrentUser() user: AuthUser,
+    @Query({ schema: suggestionsQuerySchema }) query: SuggestionsQuery,
+  ): Promise<Suggestion[]> {
+    return this.suggestions.forUser(user, query.limit);
+  }
 
   @Can.Anyone()
   @Get()

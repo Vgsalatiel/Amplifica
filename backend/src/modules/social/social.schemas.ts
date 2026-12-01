@@ -9,3 +9,9 @@ export const feedQuerySchema = z.object({
 });
 
 export type FeedQuery = z.infer<typeof feedQuerySchema>;
+
+export const suggestionsQuerySchema = z.object({
+  limit: z.coerce.number().int().min(1).max(20).default(6),
+});
+
+export type SuggestionsQuery = z.infer<typeof suggestionsQuerySchema>;

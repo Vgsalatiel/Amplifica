@@ -43,6 +43,19 @@ export interface FeedPage {
   following: number
 }
 
+/** Uma pessoa sugerida para seguir, com o porquê. */
+export interface Suggestion {
+  user: PublicUser
+  reason: {
+    /** Bandas que vocês dois favoritaram ou avaliaram bem. */
+    sharedArtists: string[]
+    /** Pessoas que você segue e que seguem esta. */
+    mutual: number
+    /** Sem pista de gosto: sugerida por estar ativa no site. */
+    active: boolean
+  }
+}
+
 const user = (username: string) => `/users/${encodeURIComponent(username)}`
 
 export const getFollowState = (username: string) => apiFetch<FollowState>(`${user(username)}/follow`)
@@ -54,3 +67,5 @@ export const listFollowing = (username: string) => apiFetch<PublicUser[]>(`${use
 
 export const getFeed = (before?: string) =>
   apiFetch<FeedPage>(`/feed?limit=20${before ? `&before=${encodeURIComponent(before)}` : ''}`)
+
+export const getSuggestions = (limit = 6) => apiFetch<Suggestion[]>(`/feed/suggestions?limit=${limit}`)

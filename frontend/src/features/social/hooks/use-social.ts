@@ -5,6 +5,7 @@ import {
   getFeed,
   getFollowCounts,
   getFollowState,
+  getSuggestions,
   listFollowers,
   listFollowing,
   unfollowUser,
@@ -70,4 +71,14 @@ export const useFeed = () =>
     queryFn: ({ pageParam }) => getFeed(pageParam),
     initialPageParam: undefined as string | undefined,
     getNextPageParam: (last) => last.next ?? undefined,
+  })
+
+/** Pessoas para seguir. Não refaz sozinho quando se segue alguém: a pessoa fica na lista, como "Seguindo". */
+export const useSuggestions = (limit = 6) =>
+  useQuery({
+    queryKey: ['suggestions', limit],
+    queryFn: () => getSuggestions(limit),
+    staleTime: 60_000,
+    retry: shouldRetry,
+    retryDelay,
   })

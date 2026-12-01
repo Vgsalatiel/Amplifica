@@ -26,7 +26,26 @@ const show: FeedItem = {
   show: { slug: 'show-x', title: 'Motionless In White', date: '2027-03-05', city: 'São Paulo', state: 'SP' },
 }
 
+const suggestions = [
+  { user: { username: 'cris', displayName: 'Cris', bio: null, avatar: null, createdAt: '2026-01-01T00:00:00.000Z' }, reason: { sharedArtists: ['Fresno'], mutual: 0, active: false } },
+]
+
 describe('FeedPage', () => {
+  it('mostra "Pessoas para seguir" ao lado do feed, também para quem ainda não segue ninguém', async () => {
+    endSession()
+    startSession(sessionFor())
+    mockApi({
+      'GET /feed?limit=20': { status: 200, body: { items: [], next: null, following: 0 } },
+      'GET /feed/suggestions?limit=5': { status: 200, body: suggestions },
+    })
+    renderWithProviders(<FeedPage />)
+
+    expect(await screen.findByRole('heading', { name: 'Seu feed está vazio' })).toBeInTheDocument()
+    const aside = await screen.findByRole('complementary', { name: 'Sugestões' })
+    expect(await within(aside).findByRole('link', { name: /Cris/ })).toHaveAttribute('href', '/u/cris')
+    expect(aside).toHaveTextContent('Também curte Fresno')
+  })
+
   it('mostra cada tipo de atividade com os links certos', async () => {
     endSession()
     startSession(sessionFor())
@@ -87,7 +106,8 @@ describe('FeedPage', () => {
 
     await waitFor(() => expect(screen.getAllByRole('article')).toHaveLength(2))
     expect(screen.queryByRole('button', { name: 'Ver mais' })).not.toBeInTheDocument()
-    expect(fetchMock).toHaveBeenCalledTimes(2)
+    // Duas páginas do feed (a lista de pessoas sugeridas é outra chamada).
+    expect(fetchMock.mock.calls.filter(([url]) => String(url).includes('/feed?'))).toHaveLength(2)
   })
 
   it('avisa quando não consegue carregar e deixa tentar de novo', async () => {

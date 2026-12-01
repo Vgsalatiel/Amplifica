@@ -1,4 +1,4 @@
-import { fireEvent, render, screen } from '@testing-library/react'
+import { fireEvent, render, screen, waitFor } from '@testing-library/react'
 import { createMemoryRouter, RouterProvider } from 'react-router'
 import { describe, expect, it, vi } from 'vitest'
 import { RouteError } from './route-error'
@@ -21,7 +21,7 @@ describe('RouteError', () => {
     expect(await screen.findByRole('heading', { name: 'Algo quebrou nesta página' })).toBeInTheDocument()
     expect(screen.getByRole('button', { name: 'Recarregar' })).toBeInTheDocument()
     expect(screen.getByRole('link', { name: 'Voltar para o início' })).toHaveAttribute('href', '/')
-    expect(report).toHaveBeenCalledWith(error)
+    await waitFor(() => expect(report).toHaveBeenCalledWith(error))
   })
 
   it('erro ao baixar um pedaço do site (versão nova no ar) pede para recarregar', async () => {
