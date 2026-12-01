@@ -1,30 +1,44 @@
 import { NavLink } from 'react-router'
+import { cn } from '../../../lib/cn'
 import { useUnreadCount } from '../hooks/use-notifications'
 
-/** "Avisos" no menu, com o número de avisos novos quando houver. */
-export function NotificationsLink({
-  className,
-  onClick,
-}: {
-  className: string | ((state: { isActive: boolean }) => string)
-  onClick: () => void
-}) {
+/** O sininho do menu, com o número de avisos novos quando houver. */
+export function NotificationsLink({ onClick }: { onClick: () => void }) {
   const unread = useUnreadCount(true).data?.count ?? 0
   return (
-    <NavLink to="/notificacoes" className={className} onClick={onClick}>
-      Avisos
+    <NavLink
+      to="/notificacoes"
+      onClick={onClick}
+      aria-label={unread > 0 ? `Avisos, ${unread} ${unread === 1 ? 'novo' : 'novos'}` : 'Avisos'}
+      title="Avisos"
+      className={({ isActive }) =>
+        cn(
+          'relative inline-flex size-11 items-center justify-center rounded-full transition-colors hover:text-accent',
+          isActive && 'bg-accent text-on-accent hover:text-on-accent',
+        )
+      }
+    >
+      <svg
+        aria-hidden="true"
+        width="22"
+        height="22"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.8"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      >
+        <path d="M6 9a6 6 0 1 1 12 0c0 5 2 6.5 2 6.5H4S6 14 6 9Z" />
+        <path d="M10 19a2 2 0 0 0 4 0" />
+      </svg>
       {unread > 0 && (
-        <>
-          <span
-            aria-hidden="true"
-            className="ml-2 inline-flex min-w-6 items-center justify-center rounded-full bg-accent px-1.5 text-sm font-extrabold text-on-accent"
-          >
-            {unread > 99 ? '99+' : unread}
-          </span>
-          <span className="sr-only">
-            , {unread} {unread === 1 ? 'novo' : 'novos'}
-          </span>
-        </>
+        <span
+          aria-hidden="true"
+          className="absolute -top-0.5 -right-0.5 inline-flex min-w-5 items-center justify-center rounded-full bg-accent px-1 text-xs leading-5 font-extrabold text-on-accent ring-2 ring-surface"
+        >
+          {unread > 99 ? '99+' : unread}
+        </span>
       )}
     </NavLink>
   )

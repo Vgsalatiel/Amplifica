@@ -40,6 +40,13 @@ describe('SiteHeader', () => {
     expect(screen.getByRole('link', { name: 'Shows' })).toHaveAttribute('href', '/shows')
   })
 
+  it('não tem "Início" no menu: o logo já leva para a página inicial', () => {
+    renderHeader()
+
+    expect(screen.queryByRole('link', { name: 'Início' })).not.toBeInTheDocument()
+    expect(screen.getByRole('link', { name: 'Amplifica, página inicial' })).toHaveAttribute('href', '/')
+  })
+
   it('não mostra o guia visual no menu', () => {
     renderHeader()
 
@@ -50,7 +57,7 @@ describe('SiteHeader', () => {
     renderHeader()
 
     expect(screen.getByRole('link', { name: 'Shows' })).toHaveAttribute('aria-current', 'page')
-    expect(screen.getByRole('link', { name: 'Início' })).not.toHaveAttribute('aria-current')
+    expect(screen.getByRole('link', { name: 'Artistas' })).not.toHaveAttribute('aria-current')
   })
 
   it('não mostra links de conta enquanto a sessão é verificada', () => {
@@ -130,8 +137,8 @@ describe('SiteHeader', () => {
 
     const link = await screen.findByRole('link', { name: /Avisos/ })
     expect(link).toHaveAttribute('href', '/notificacoes')
-    await waitFor(() => expect(link).toHaveTextContent('3'))
-    expect(link).toHaveTextContent('3 novos')
+    await waitFor(() => expect(link).toHaveAccessibleName('Avisos, 3 novos'))
+    expect(link).toHaveTextContent('3')
   })
 
   it('o cabeçalho fica fixo no topo, descendo junto com a tela', () => {

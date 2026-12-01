@@ -11,7 +11,6 @@ import { Container } from './container'
 import { HeaderSearch } from './header-search'
 
 const BASE_NAV_ITEMS = [
-  { to: '/', label: 'Início' },
   { to: '/artistas', label: 'Artistas' },
   { to: '/lancamentos', label: 'Lançamentos' },
   { to: '/generos', label: 'Gêneros' },
@@ -146,12 +145,31 @@ function AccountLinks({ onNavigate }: { onNavigate: () => void }) {
       <NavLink to="/feed" className={navLinkClass} onClick={onNavigate}>
         Feed
       </NavLink>
-      <NotificationsLink className={navLinkClass} onClick={onNavigate} />
+      <NotificationsLink onClick={onNavigate} />
       <NavLink to={`/u/${session.user.username}`} className={navLinkClass} onClick={onNavigate}>
         {session.user.displayName}
       </NavLink>
-      <button type="button" onClick={() => void handleLogout()} className={cn(linkBase, 'cursor-pointer')}>
-        Sair
+      <button
+        type="button"
+        onClick={() => void handleLogout()}
+        aria-label="Sair"
+        title="Sair"
+        className="inline-flex size-11 cursor-pointer items-center justify-center rounded-full transition-colors hover:text-accent"
+      >
+        <svg
+          aria-hidden="true"
+          width="22"
+          height="22"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.8"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        >
+          <path d="M10 4H6a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h4" />
+          <path d="M14 8l4 4-4 4M18 12H9" />
+        </svg>
       </button>
     </>
   )
