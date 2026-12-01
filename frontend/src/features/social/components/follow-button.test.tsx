@@ -5,6 +5,7 @@ import { mockApi, renderRoutes, sessionFor, testUser } from '../../../test/helpe
 import { FollowButton } from './follow-button'
 
 const routes = [
+  { path: '/u/dona', element: <FollowButton username="dona" displayName="Dona" isPrivate /> },
   { path: '/u/bia', element: <FollowButton username="bia" displayName="Bia" /> },
   { path: '/u/marina.fz', element: <FollowButton username="marina.fz" displayName="Marina F." /> },
   { path: '/entrar', element: <p>Tela de login</p> },
@@ -26,11 +27,11 @@ describe('FollowButton', () => {
     startSession(sessionFor())
     const fetchMock = mockApi({
       'GET /users/bia/follow': [
-        { status: 200, body: { following: false } },
-        { status: 200, body: { following: true } },
-        { status: 200, body: { following: false } },
+        { status: 200, body: { following: false, requested: false } },
+        { status: 200, body: { following: true, requested: false } },
+        { status: 200, body: { following: false, requested: false } },
       ],
-      'PUT /users/bia/follow': { status: 200, body: { following: true } },
+      'PUT /users/bia/follow': { status: 200, body: { following: true, requested: false } },
       'DELETE /users/bia/follow': { status: 204 },
     })
     renderRoutes(routes, '/u/bia')
@@ -61,7 +62,7 @@ describe('FollowButton', () => {
     endSession()
     startSession(sessionFor())
     mockApi({
-      'GET /users/bia/follow': { status: 200, body: { following: false } },
+      'GET /users/bia/follow': { status: 200, body: { following: false, requested: false } },
       'PUT /users/bia/follow': { status: 409, body: { statusCode: 409, code: 'following_limit', message: 'Limite.' } },
     })
     renderRoutes(routes, '/u/bia')
@@ -72,5 +73,38 @@ describe('FollowButton', () => {
 
     expect(await screen.findByRole('alert')).toHaveTextContent('Não foi possível salvar')
     expect(await screen.findByRole('button', { name: /Seguir/ })).toHaveAttribute('aria-pressed', 'false')
+  })
+
+  it('em perfil privado, pede para seguir, mostra "Solicitado" e tocar de novo cancela o pedido', async () => {
+    endSession()
+    startSession(sessionFor())
+    const fetchMock = mockApi({
+      'GET /users/dona/follow': [
+        { status: 200, body: { following: false, requested: false } },
+        { status: 200, body: { following: false, requested: true } },
+        { status: 200, body: { following: false, requested: false } },
+      ],
+      'PUT /users/dona/follow': { status: 200, body: { following: false, requested: true } },
+      'DELETE /users/dona/follow': { status: 204 },
+    })
+    renderRoutes(routes, '/u/dona')
+
+    const ask = await screen.findByRole('button', { name: /Solicitar para seguir/ })
+    await waitFor(() => expect(ask).toBeEnabled())
+    fireEvent.click(ask)
+
+    const requested = await screen.findByRole('button', { name: /Solicitado/ })
+    expect(requested).toHaveAttribute('aria-pressed', 'true')
+    expect(screen.queryByRole('button', { name: /Seguindo/ })).not.toBeInTheDocument()
+
+    fireEvent.click(requested)
+    expect(await screen.findByRole('button', { name: /Solicitar para seguir/ })).toHaveAttribute('aria-pressed', 'false')
+    expect(fetchMock.mock.calls.some(([, init]) => init?.method === 'DELETE')).toBe(true)
+  })
+
+  it('para o visitante, em perfil privado, o link diz "Solicitar para seguir"', () => {
+    endSession()
+    renderRoutes(routes, '/u/dona')
+    expect(screen.getByRole('link', { name: /Solicitar para seguir/ })).toBeInTheDocument()
   })
 })

@@ -1,4 +1,5 @@
 import { Link, useParams } from 'react-router'
+import { ApiError } from '../../../lib/http'
 import { Container } from '../../../components/layout/container'
 import { useDocumentTitle } from '../../../hooks/use-document-title'
 import { PersonRow } from '../components/person'
@@ -28,10 +29,14 @@ export function FollowListPage({ kind }: { kind: 'followers' | 'following' }) {
         <p className="mt-8 text-muted">Carregando…</p>
       ) : list.isError ? (
         <p role="alert" className="mt-8 text-danger">
-          Não foi possível carregar a lista. O perfil pode não existir.
+          {list.error instanceof ApiError && list.error.status === 403
+            ? 'Este perfil é privado: só quem a pessoa aprova vê essa lista.'
+            : 'Não foi possível carregar a lista. O perfil pode não existir.'}
         </p>
       ) : list.data.length === 0 ? (
-        <p className="mt-8 text-muted">@{username} {TEXT[kind].empty}</p>
+        <p className="mt-8 text-muted">
+          @{username} {TEXT[kind].empty}
+        </p>
       ) : (
         <ul className="mt-8 max-w-xl divide-y divide-rule border-y border-rule">
           {list.data.map((person) => (

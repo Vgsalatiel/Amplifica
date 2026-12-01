@@ -83,7 +83,7 @@ export class FeedService {
 
   async forUser(me: AuthUser, query: FeedQuery): Promise<FeedResponse> {
     const follows = await this.prisma.follow.findMany({
-      where: { followerId: me.id },
+      where: { followerId: me.id, status: 'ACCEPTED' },
       select: { followedId: true },
       take: MAX_FOLLOWING,
     });

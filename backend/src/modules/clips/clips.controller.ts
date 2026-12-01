@@ -10,7 +10,7 @@ import {
   Query,
   UseGuards,
 } from '@nestjs/common';
-import { CurrentUser, Public } from '@nestjs/authentication';
+import { Authenticate, CurrentUser, Public } from '@nestjs/authentication';
 import { Can } from '@nestjs/authorization';
 import { Throttle } from '@nestjs/throttler';
 import { idParamSchema } from '../../common/id-param.js';
@@ -32,6 +32,7 @@ import {
   type ReviewListQuery,
   type SuggestClipDto,
 } from './clips.schemas.js';
+import { ProfileAccessService } from '../profile-access/profile-access.service.js';
 import { ClipsService, type DiscoveriesResponse } from './clips.service.js';
 
 /** Dez envios por minuto e por pessoa, além do teto diário que o service aplica. */
@@ -96,11 +97,19 @@ export class ClipsController {
 /** O que a pessoa descobriu, para o perfil público. */
 @Controller('users/:username/discoveries')
 export class DiscoveriesController {
-  constructor(private readonly clips: ClipsService) {}
+  constructor(
+    private readonly clips: ClipsService,
+    private readonly access: ProfileAccessService,
+  ) {}
 
-  @Public()
+  @Authenticate({ optional: true })
+  @Can.Anyone()
   @Get()
-  list(@Param('username') username: string): Promise<DiscoveriesResponse> {
+  async list(
+    @CurrentUser() viewer: AuthUser | null,
+    @Param('username') username: string,
+  ): Promise<DiscoveriesResponse> {
+    await this.access.assertCanView(viewer, username);
     return this.clips.listDiscoveries(username);
   }
 }

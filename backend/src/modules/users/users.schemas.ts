@@ -17,10 +17,17 @@ export const updateProfileSchema = z
       .transform((value) => (value === '' ? null : value))
       .nullable()
       .optional(),
+    isPrivate: z.boolean().optional(),
   })
-  .refine((data) => data.displayName !== undefined || data.bio !== undefined, {
-    message: 'Envie ao menos um campo para alterar.',
-  });
+  .refine(
+    (data) =>
+      data.displayName !== undefined ||
+      data.bio !== undefined ||
+      data.isPrivate !== undefined,
+    {
+      message: 'Envie ao menos um campo para alterar.',
+    },
+  );
 
 export type UpdateProfileDto = z.infer<typeof updateProfileSchema>;
 

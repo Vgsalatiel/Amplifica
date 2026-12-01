@@ -2,7 +2,17 @@ import { apiFetch } from '../../../lib/api-client'
 import type { ImageSet, PublicUser } from '../../../types/api'
 
 export interface FollowState {
+  /** Segue de fato (em perfil privado, já aprovado). */
   following: boolean
+  /** Pediu para seguir um perfil privado e espera a resposta. */
+  requested: boolean
+}
+
+/** Um pedido para seguir o seu perfil privado, esperando resposta. */
+export interface FollowRequest {
+  user: PublicUser
+  /** Quando pediu (ISO). */
+  at: string
 }
 
 export interface FollowCounts {
@@ -23,16 +33,34 @@ export type FeedItem =
       type: 'review'
       rating: number
       excerpt: string | null
-      release: { slug: string; title: string; cover: ImageSet | null; artists: string[] }
+      release: {
+        slug: string
+        title: string
+        cover: ImageSet | null
+        artists: string[]
+      }
     })
-  | (FeedBase & { type: 'favorite'; artist: { slug: string; name: string; image: ImageSet | null } })
+  | (FeedBase & {
+      type: 'favorite'
+      artist: { slug: string; name: string; image: ImageSet | null }
+    })
   | (FeedBase & {
       type: 'clip'
-      clip: { youtubeId: string; title: string; artist: { slug: string; name: string } | null }
+      clip: {
+        youtubeId: string
+        title: string
+        artist: { slug: string; name: string } | null
+      }
     })
   | (FeedBase & {
       type: 'attendance'
-      show: { slug: string; title: string; date: string; city: string; state: string }
+      show: {
+        slug: string
+        title: string
+        date: string
+        city: string
+        state: string
+      }
     })
 
 export interface FeedPage {
@@ -69,3 +97,14 @@ export const getFeed = (before?: string) =>
   apiFetch<FeedPage>(`/feed?limit=20${before ? `&before=${encodeURIComponent(before)}` : ''}`)
 
 export const getSuggestions = (limit = 6) => apiFetch<Suggestion[]>(`/feed/suggestions?limit=${limit}`)
+
+export const listFollowRequests = () => apiFetch<FollowRequest[]>('/follow-requests')
+export const getFollowRequestCount = () => apiFetch<{ count: number }>('/follow-requests/count')
+export const acceptFollowRequest = (username: string) =>
+  apiFetch<void>(`/follow-requests/${encodeURIComponent(username)}`, {
+    method: 'PUT',
+  })
+export const declineFollowRequest = (username: string) =>
+  apiFetch<void>(`/follow-requests/${encodeURIComponent(username)}`, {
+    method: 'DELETE',
+  })

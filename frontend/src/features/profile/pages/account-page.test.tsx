@@ -105,4 +105,19 @@ describe('AccountPage', () => {
       expect(screen.queryByRole('button', { name: 'Quero excluir minha conta' })).not.toBeInTheDocument()
     })
   })
+
+  it('liga o perfil privado na hora, sem o botão de salvar, e atualiza a sessão', async () => {
+    startSession(sessionFor())
+    const updated = { ...testUser, isPrivate: true }
+    const fetchMock = mockApi({ 'PATCH /users/me': { status: 200, body: updated } })
+    renderWithProviders(<AccountPage />)
+
+    const checkbox = screen.getByRole('checkbox', { name: 'Perfil privado' })
+    expect(checkbox).not.toBeChecked()
+    fireEvent.click(checkbox)
+
+    await waitFor(() => expect(sessionStore.getState()).toEqual({ status: 'authenticated', user: updated }))
+    expect(JSON.parse(fetchMock.mock.calls[0][1]?.body as string)).toEqual({ isPrivate: true })
+    expect(await screen.findByRole('link', { name: 'Ver pedidos para seguir' })).toHaveAttribute('href', '/pedidos')
+  })
 })

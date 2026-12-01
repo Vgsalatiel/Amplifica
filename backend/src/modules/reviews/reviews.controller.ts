@@ -9,7 +9,7 @@ import {
   Query,
   UseGuards,
 } from '@nestjs/common';
-import { CurrentUser, Public } from '@nestjs/authentication';
+import { Authenticate, CurrentUser, Public } from '@nestjs/authentication';
 import { Can } from '@nestjs/authorization';
 import { Throttle } from '@nestjs/throttler';
 import { idParamSchema } from '../../common/id-param.js';
@@ -22,6 +22,7 @@ import {
   type ListReviewsQuery,
   type UpsertReviewDto,
 } from './reviews.schemas.js';
+import { ProfileAccessService } from '../profile-access/profile-access.service.js';
 import { ReviewsService } from './reviews.service.js';
 import { UserThrottlerGuard } from './user-throttler.guard.js';
 
@@ -34,7 +35,10 @@ const WRITE_LIMIT = { default: { limit: 20, ttl: 60_000 } };
  */
 @Controller()
 export class ReviewsController {
-  constructor(private readonly reviews: ReviewsService) {}
+  constructor(
+    private readonly reviews: ReviewsService,
+    private readonly access: ProfileAccessService,
+  ) {}
 
   @Public()
   @Get('releases/:slug/reviews')
@@ -91,12 +95,16 @@ export class ReviewsController {
     return this.reviews.deleteById(user, id);
   }
 
-  @Public()
+  /** Perfil aberto: qualquer visitante. Privado: só quem a pessoa aprovou (por isso o login é opcional). */
+  @Authenticate({ optional: true })
+  @Can.Anyone()
   @Get('users/:username/reviews')
-  byUser(
+  async byUser(
+    @CurrentUser() viewer: AuthUser | null,
     @Param('username') username: string,
     @Query({ schema: listReviewsSchema }) query: ListReviewsQuery,
   ): Promise<Paginated<UserReviewResponse>> {
+    await this.access.assertCanView(viewer, username);
     return this.reviews.listByUser(username, query);
   }
 }

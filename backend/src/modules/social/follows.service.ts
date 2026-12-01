@@ -19,7 +19,17 @@ export const MAX_FOLLOWING = 1000;
 const LIST_LIMIT = 100;
 
 export interface FollowState {
+  /** Segue de fato (e, em perfil privado, já foi aprovado). */
   following: boolean;
+  /** Pediu para seguir um perfil privado e espera a resposta. */
+  requested: boolean;
+}
+
+/** Um pedido para seguir, esperando a resposta de quem tem o perfil privado. */
+export interface FollowRequest {
+  user: PublicUserResponse;
+  /** Quando a pessoa pediu (ISO). */
+  at: string;
 }
 
 export interface FollowCounts {
@@ -54,12 +64,18 @@ export class FollowsService {
       where: {
         followerId_followedId: { followerId: me.id, followedId: target.id },
       },
-      select: { followerId: true },
+      select: { status: true },
     });
-    return { following: found !== null };
+    return {
+      following: found?.status === 'ACCEPTED',
+      requested: found?.status === 'PENDING',
+    };
   }
 
-  /** Passa a seguir. Repetir não faz mal. Ninguém segue a si mesmo. */
+  /**
+   * Passa a seguir. Repetir não faz mal. Ninguém segue a si mesmo. Em perfil privado vira um pedido
+   * (`requested`), e só a pessoa dona do perfil o aprova.
+   */
   async follow(me: AuthUser, username: string): Promise<FollowState> {
     const target = await this.findUser(username);
     if (target.id === me.id) {
@@ -71,29 +87,39 @@ export class FollowsService {
       where: {
         followerId_followedId: { followerId: me.id, followedId: target.id },
       },
-      select: { followerId: true },
+      select: { status: true },
     });
-    if (!already) {
-      const total = await this.prisma.follow.count({
-        where: { followerId: me.id },
-      });
-      if (total >= MAX_FOLLOWING) {
-        throw new ConflictException(
-          apiError(
-            'following_limit',
-            `Você chegou ao limite de ${MAX_FOLLOWING} pessoas seguidas. Deixe de seguir alguém para seguir outra pessoa.`,
-          ),
-        );
-      }
-      await this.prisma.follow.createMany({
-        data: [{ followerId: me.id, followedId: target.id }],
-        skipDuplicates: true,
-      });
+    if (already) {
+      return {
+        following: already.status === 'ACCEPTED',
+        requested: already.status === 'PENDING',
+      };
     }
-    return { following: true };
+    const total = await this.prisma.follow.count({
+      where: { followerId: me.id },
+    });
+    if (total >= MAX_FOLLOWING) {
+      throw new ConflictException(
+        apiError(
+          'following_limit',
+          `Você chegou ao limite de ${MAX_FOLLOWING} pessoas seguidas. Deixe de seguir alguém para seguir outra pessoa.`,
+        ),
+      );
+    }
+    await this.prisma.follow.createMany({
+      data: [
+        {
+          followerId: me.id,
+          followedId: target.id,
+          status: target.isPrivate ? 'PENDING' : 'ACCEPTED',
+        },
+      ],
+      skipDuplicates: true,
+    });
+    return { following: !target.isPrivate, requested: target.isPrivate };
   }
 
-  /** Deixa de seguir. Se não seguia, não faz nada. */
+  /** Deixa de seguir, ou cancela o pedido que esperava resposta. Se não havia nada, não faz nada. */
   async unfollow(me: AuthUser, username: string): Promise<void> {
     const target = await this.findUser(username);
     await this.prisma.follow.deleteMany({
@@ -105,8 +131,12 @@ export class FollowsService {
   async counts(username: string): Promise<FollowCounts> {
     const target = await this.findUser(username);
     const [followers, following] = await Promise.all([
-      this.prisma.follow.count({ where: { followedId: target.id } }),
-      this.prisma.follow.count({ where: { followerId: target.id } }),
+      this.prisma.follow.count({
+        where: { followedId: target.id, status: 'ACCEPTED' },
+      }),
+      this.prisma.follow.count({
+        where: { followerId: target.id, status: 'ACCEPTED' },
+      }),
     ]);
     return { followers, following };
   }
@@ -115,7 +145,7 @@ export class FollowsService {
   async followers(username: string): Promise<PublicUserResponse[]> {
     const target = await this.findUser(username);
     const rows = await this.prisma.follow.findMany({
-      where: { followedId: target.id },
+      where: { followedId: target.id, status: 'ACCEPTED' },
       orderBy: [{ createdAt: 'desc' }, { followerId: 'asc' }],
       take: LIST_LIMIT,
       select: { follower: true },
@@ -129,7 +159,7 @@ export class FollowsService {
   async following(username: string): Promise<PublicUserResponse[]> {
     const target = await this.findUser(username);
     const rows = await this.prisma.follow.findMany({
-      where: { followerId: target.id },
+      where: { followerId: target.id, status: 'ACCEPTED' },
       orderBy: [{ createdAt: 'desc' }, { followedId: 'asc' }],
       take: LIST_LIMIT,
       select: { followed: true },
@@ -137,5 +167,61 @@ export class FollowsService {
     return rows.map(({ followed }) =>
       toPublicUser(followed, (path) => this.images.toSet(path)),
     );
+  }
+
+  /** Pedidos esperando a resposta de quem está logado, do mais recente ao mais antigo. */
+  async requests(me: AuthUser): Promise<FollowRequest[]> {
+    const rows = await this.prisma.follow.findMany({
+      where: { followedId: me.id, status: 'PENDING' },
+      orderBy: [{ createdAt: 'desc' }, { followerId: 'asc' }],
+      take: LIST_LIMIT,
+      select: { createdAt: true, follower: true },
+    });
+    return rows.map((row) => ({
+      user: toPublicUser(row.follower, (path) => this.images.toSet(path)),
+      at: row.createdAt.toISOString(),
+    }));
+  }
+
+  /** Quantos pedidos esperam resposta: vira o número no menu. */
+  async requestCount(me: AuthUser): Promise<{ count: number }> {
+    return {
+      count: await this.prisma.follow.count({
+        where: { followedId: me.id, status: 'PENDING' },
+      }),
+    };
+  }
+
+  /** Aprova o pedido de `username`: a pessoa passa a seguir quem está logado. */
+  async accept(me: AuthUser, username: string): Promise<void> {
+    const requester = await this.findUser(username);
+    const result = await this.prisma.follow.updateMany({
+      where: {
+        followerId: requester.id,
+        followedId: me.id,
+        status: 'PENDING',
+      },
+      data: { status: 'ACCEPTED' },
+    });
+    if (result.count === 0) {
+      const already = await this.prisma.follow.findFirst({
+        where: { followerId: requester.id, followedId: me.id },
+        select: { followerId: true },
+      });
+      // Aprovar duas vezes não faz mal; só falha se nunca houve pedido.
+      if (!already) {
+        throw new NotFoundException(
+          apiError('request_not_found', 'Não há pedido dessa pessoa.'),
+        );
+      }
+    }
+  }
+
+  /** Recusa o pedido de `username`, ou tira a pessoa dos seus seguidores. */
+  async decline(me: AuthUser, username: string): Promise<void> {
+    const requester = await this.findUser(username);
+    await this.prisma.follow.deleteMany({
+      where: { followerId: requester.id, followedId: me.id },
+    });
   }
 }

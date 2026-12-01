@@ -13,6 +13,8 @@ export interface PrivateUserResponse {
   bio: string | null;
   avatar: ImageSet | null;
   role: Role;
+  /** Perfil privado: só seguidores aprovados veem o que a pessoa compartilha. */
+  isPrivate: boolean;
   /** A confirmação do e-mail está pendente e impede avaliar discos. Falso quando não há como enviar e-mails. */
   needsEmailVerification: boolean;
   createdAt: string;
@@ -24,6 +26,8 @@ export interface PublicUserResponse {
   displayName: string;
   bio: string | null;
   avatar: ImageSet | null;
+  /** Perfil privado: o conteúdo só aparece para seguidores aprovados. */
+  isPrivate: boolean;
   createdAt: string;
 }
 
@@ -54,6 +58,7 @@ export function toPrivateUser(
     bio: user.bio,
     avatar: toImageSet(user.avatarPath),
     role: user.role,
+    isPrivate: user.isPrivate,
     needsEmailVerification: needsEmailVerification(user, canDeliverEmail),
     createdAt: user.createdAt.toISOString(),
   };
@@ -68,6 +73,7 @@ export function toPublicUser(
     displayName: user.displayName,
     bio: user.bio,
     avatar: toImageSet(user.avatarPath),
+    isPrivate: user.isPrivate,
     createdAt: user.createdAt.toISOString(),
   };
 }

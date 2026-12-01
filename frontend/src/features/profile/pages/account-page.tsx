@@ -37,7 +37,9 @@ function AccountForm({ user }: { user: User }) {
     onSuccess: (updated) => {
       updateSessionUser(updated)
       // O perfil público em cache ficou desatualizado.
-      void queryClient.invalidateQueries({ queryKey: ['profile', updated.username] })
+      void queryClient.invalidateQueries({
+        queryKey: ['profile', updated.username],
+      })
     },
   })
   const errors = fieldErrorsFrom(mutation.error)
@@ -46,10 +48,18 @@ function AccountForm({ user }: { user: User }) {
   // e ainda não salvos ficam como estão.
   const afterAvatarChange = (updated: User) => {
     updateSessionUser(updated)
-    void queryClient.invalidateQueries({ queryKey: ['profile', updated.username] })
+    void queryClient.invalidateQueries({
+      queryKey: ['profile', updated.username],
+    })
   }
-  const upload = useMutation({ mutationFn: uploadAvatar, onSuccess: afterAvatarChange })
-  const removeCurrent = useMutation({ mutationFn: removeAvatar, onSuccess: afterAvatarChange })
+  const upload = useMutation({
+    mutationFn: uploadAvatar,
+    onSuccess: afterAvatarChange,
+  })
+  const removeCurrent = useMutation({
+    mutationFn: removeAvatar,
+    onSuccess: afterAvatarChange,
+  })
   const avatarError = upload.error ?? removeCurrent.error
 
   function handleSubmit(event: FormEvent) {
@@ -116,9 +126,55 @@ function AccountForm({ user }: { user: User }) {
           </div>
         </form>
 
+        <PrivacySetting user={user} />
+
         <DeleteAccount isAdmin={user.role === 'ADMIN'} />
       </div>
     </Container>
+  )
+}
+
+/** Perfil privado: liga e desliga na hora, sem passar pelo botão "Salvar alterações". */
+function PrivacySetting({ user }: { user: User }) {
+  const queryClient = useQueryClient()
+  const mutation = useMutation({
+    mutationFn: (isPrivate: boolean) => updateProfile({ isPrivate }),
+    onSuccess: (updated) => {
+      updateSessionUser(updated)
+      void queryClient.invalidateQueries({
+        queryKey: ['profile', updated.username],
+      })
+      // Abrir o perfil aprova os pedidos que esperavam.
+      void queryClient.invalidateQueries({ queryKey: ['follow-requests'] })
+      void queryClient.invalidateQueries({ queryKey: ['follow-counts'] })
+    },
+  })
+
+  return (
+    <section aria-labelledby="privacidade-titulo" className="mt-16 border-t border-rule pt-10">
+      <h2 id="privacidade-titulo" className="font-display text-3xl leading-none font-normal">
+        Privacidade do perfil
+      </h2>
+      <label className="mt-5 flex min-h-11 items-center gap-3">
+        <input
+          type="checkbox"
+          className="size-5 accent-[#ffe600]"
+          checked={user.isPrivate}
+          disabled={mutation.isPending}
+          onChange={(event) => mutation.mutate(event.target.checked)}
+        />
+        <span>Perfil privado</span>
+      </label>
+      <p className="mt-3 max-w-prose text-muted">
+        Com o perfil privado, só quem você aprova como seguidor vê suas bandas favoritas, avaliações, clipes descobertos
+        e as listas de seguidores. Seu nome, sua foto e sua bio continuam públicos, e as avaliações que você publica nas
+        páginas dos discos, os comentários e o &quot;eu vou&quot; com nome seguem aparecendo com o seu nome.{' '}
+        {user.isPrivate && <TextLink to="/pedidos">Ver pedidos para seguir</TextLink>}
+      </p>
+      <p role="alert" className="mt-3 text-danger">
+        {mutation.isError ? 'Não foi possível salvar. Tente de novo.' : ''}
+      </p>
+    </section>
   )
 }
 

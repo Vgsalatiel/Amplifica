@@ -3,7 +3,7 @@ import type { Suggestion } from '../api/social-api'
 import { suggestionReason } from './suggestion-reason'
 
 const make = (reason: Suggestion['reason']): Suggestion => ({
-  user: { username: 'bia', displayName: 'Bia', bio: null, avatar: null, createdAt: '2026-01-01T00:00:00.000Z' },
+  user: { username: 'bia', displayName: 'Bia', bio: null, avatar: null, isPrivate: false, createdAt: '2026-01-01T00:00:00.000Z' },
   reason,
 })
 

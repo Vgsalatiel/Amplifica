@@ -29,7 +29,8 @@ export interface Suggestion {
 /**
  * "Pessoas para seguir": primeiro quem tem gosto parecido (bandas favoritas e bem avaliadas em comum)
  * e quem é seguido por quem você segue. Se faltar gente (conta nova, sem nada marcado), completa com
- * quem mais usa o site. Nunca sugere você mesmo nem quem você já segue.
+ * quem mais usa o site. Nunca sugere você mesmo, quem você já segue (ou pediu para seguir) nem perfis privados:
+ * sugerir um perfil privado, com o gosto dele como motivo, mostraria o que ele escondeu.
  */
 @Injectable()
 export class SuggestionsService {
@@ -39,13 +40,16 @@ export class SuggestionsService {
   ) {}
 
   async forUser(me: AuthUser, limit: number): Promise<Suggestion[]> {
+    // Quem já segue e quem já pediu para seguir não é sugerido de novo.
     const follows = await this.prisma.follow.findMany({
       where: { followerId: me.id },
-      select: { followedId: true },
+      select: { followedId: true, status: true },
       take: MAX_FOLLOWING,
     });
-    const followingIds = follows.map((follow) => follow.followedId);
-    const exclude = new Set([me.id, ...followingIds]);
+    const followingIds = follows
+      .filter((follow) => follow.status === 'ACCEPTED')
+      .map((follow) => follow.followedId);
+    const exclude = new Set([me.id, ...follows.map((follow) => follow.followedId)]);
 
     // O gosto de quem pede: bandas favoritas e bandas que ela avaliou bem.
     const [myFavorites, myReviews] = await Promise.all([
@@ -75,7 +79,11 @@ export class SuggestionsService {
       tasteIds.length === 0
         ? []
         : this.prisma.artistFavorite.findMany({
-            where: { artistId: { in: tasteIds }, userId: { notIn: [...exclude] } },
+            where: {
+              artistId: { in: tasteIds },
+              userId: { notIn: [...exclude] },
+              user: { isPrivate: false },
+            },
             select: { userId: true, artist: { select: { name: true } } },
             take: SCAN,
           }),
@@ -85,6 +93,7 @@ export class SuggestionsService {
             where: {
               rating: { gte: LIKE_FROM },
               userId: { notIn: [...exclude] },
+              user: { isPrivate: false },
               release: {
                 artists: { some: { role: 'PRIMARY', artistId: { in: tasteIds } } },
               },
@@ -105,7 +114,12 @@ export class SuggestionsService {
       followingIds.length === 0
         ? []
         : this.prisma.follow.findMany({
-            where: { followerId: { in: followingIds }, followedId: { notIn: [...exclude] } },
+            where: {
+              followerId: { in: followingIds },
+              followedId: { notIn: [...exclude] },
+              status: 'ACCEPTED',
+              followed: { isPrivate: false },
+            },
             select: { followedId: true },
             take: SCAN,
           }),
@@ -131,6 +145,7 @@ export class SuggestionsService {
         ? await this.prisma.user.findMany({
             where: {
               id: { notIn: [...taken] },
+              isPrivate: false,
               OR: [{ reviews: { some: {} } }, { favoriteArtists: { some: {} } }],
             },
             orderBy: [

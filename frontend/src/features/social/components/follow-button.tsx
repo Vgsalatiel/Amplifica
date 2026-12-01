@@ -4,15 +4,24 @@ import { useSession } from '../../auth/hooks/use-session'
 import { useFollowState, useToggleFollow } from '../hooks/use-social'
 
 /**
- * "Seguir" e "Seguindo" no perfil de outra pessoa. Quem não está logado vai para a tela de entrar e
+ * "Seguir" e "Seguindo" no perfil de outra pessoa. Em perfil privado o botão pede para seguir
+ * ("Solicitar para seguir") e depois mostra "Solicitado", que cancela o pedido ao ser tocado. Quem não está logado vai para a tela de entrar e
  * volta para este perfil. No próprio perfil, o botão não aparece.
  */
-export function FollowButton({ username, displayName }: { username: string; displayName: string }) {
+export function FollowButton({
+  username,
+  displayName,
+  isPrivate = false,
+}: {
+  username: string
+  displayName: string
+  isPrivate?: boolean
+}) {
   const session = useSession()
   const { pathname } = useLocation()
   const signedIn = session.status === 'authenticated'
   const state = useFollowState(username, signedIn)
-  const toggle = useToggleFollow(username)
+  const toggle = useToggleFollow(username, isPrivate)
 
   if (session.status === 'loading' || (signedIn && session.user.username === username)) {
     return null
@@ -24,23 +33,25 @@ export function FollowButton({ username, displayName }: { username: string; disp
         state={{ from: pathname }}
         className="inline-flex min-h-11 items-center rounded-full bg-accent px-6 font-extrabold text-on-accent transition-colors hover:bg-accent-hover"
       >
-        Seguir
+        {isPrivate ? 'Solicitar para seguir' : 'Seguir'}
         <span className="sr-only"> {displayName} (entre na sua conta)</span>
       </Link>
     )
   }
 
   const following = state.data?.following ?? false
+  const requested = state.data?.requested ?? false
+  const active = following || requested
   return (
     <div className="flex flex-col items-start gap-1">
       <Button
         type="button"
-        variant={following ? 'secondary' : 'primary'}
-        aria-pressed={following}
+        variant={active ? 'secondary' : 'primary'}
+        aria-pressed={active}
         disabled={state.isPending}
-        onClick={() => toggle.mutate(!following)}
+        onClick={() => toggle.mutate(!active)}
       >
-        {following ? 'Seguindo' : 'Seguir'}
+        {following ? 'Seguindo' : requested ? 'Solicitado' : isPrivate ? 'Solicitar para seguir' : 'Seguir'}
         <span className="sr-only"> {displayName}</span>
       </Button>
       {toggle.isError && (

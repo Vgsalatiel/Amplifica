@@ -8,15 +8,17 @@ import {
   Query,
   UseGuards,
 } from '@nestjs/common';
-import { CurrentUser, Public } from '@nestjs/authentication';
+import { Authenticate, CurrentUser, Public } from '@nestjs/authentication';
 import { Can } from '@nestjs/authorization';
 import { Throttle } from '@nestjs/throttler';
 import { UserThrottlerGuard } from '../reviews/user-throttler.guard.js';
+import { ProfileAccessService } from '../profile-access/profile-access.service.js';
 import type { AuthUser, PublicUserResponse } from '../users/user.types.js';
 import { FeedService, type FeedResponse } from './feed.service.js';
 import {
   FollowsService,
   type FollowCounts,
+  type FollowRequest,
   type FollowState,
 } from './follows.service.js';
 import {
@@ -67,10 +69,13 @@ export class FollowController {
   }
 }
 
-/** Números e listas públicas de seguidores, como o perfil. */
+/** Os números são públicos; as listas de seguidores seguem a regra do perfil (privado: só aprovados). */
 @Controller('users/:username')
 export class FollowListsController {
-  constructor(private readonly follows: FollowsService) {}
+  constructor(
+    private readonly follows: FollowsService,
+    private readonly access: ProfileAccessService,
+  ) {}
 
   @Public()
   @Get('follows')
@@ -78,16 +83,68 @@ export class FollowListsController {
     return this.follows.counts(username);
   }
 
-  @Public()
+  @Authenticate({ optional: true })
+  @Can.Anyone()
   @Get('followers')
-  followers(@Param('username') username: string): Promise<PublicUserResponse[]> {
+  async followers(
+    @CurrentUser() viewer: AuthUser | null,
+    @Param('username') username: string,
+  ): Promise<PublicUserResponse[]> {
+    await this.access.assertCanView(viewer, username);
     return this.follows.followers(username);
   }
 
-  @Public()
+  @Authenticate({ optional: true })
+  @Can.Anyone()
   @Get('following')
-  following(@Param('username') username: string): Promise<PublicUserResponse[]> {
+  async following(
+    @CurrentUser() viewer: AuthUser | null,
+    @Param('username') username: string,
+  ): Promise<PublicUserResponse[]> {
+    await this.access.assertCanView(viewer, username);
     return this.follows.following(username);
+  }
+}
+
+/** Pedidos para seguir o seu perfil privado: ver, aprovar e recusar. */
+@Controller('follow-requests')
+export class FollowRequestsController {
+  constructor(private readonly follows: FollowsService) {}
+
+  @Can.Anyone()
+  @Get()
+  list(@CurrentUser() user: AuthUser): Promise<FollowRequest[]> {
+    return this.follows.requests(user);
+  }
+
+  @Can.Anyone()
+  @Get('count')
+  count(@CurrentUser() user: AuthUser): Promise<{ count: number }> {
+    return this.follows.requestCount(user);
+  }
+
+  @Can.Anyone()
+  @UseGuards(UserThrottlerGuard)
+  @Throttle(WRITE_LIMIT)
+  @HttpCode(204)
+  @Put(':username')
+  accept(
+    @CurrentUser() user: AuthUser,
+    @Param('username') username: string,
+  ): Promise<void> {
+    return this.follows.accept(user, username);
+  }
+
+  @Can.Anyone()
+  @UseGuards(UserThrottlerGuard)
+  @Throttle(WRITE_LIMIT)
+  @HttpCode(204)
+  @Delete(':username')
+  decline(
+    @CurrentUser() user: AuthUser,
+    @Param('username') username: string,
+  ): Promise<void> {
+    return this.follows.decline(user, username);
   }
 }
 

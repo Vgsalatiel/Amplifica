@@ -17,6 +17,8 @@ export interface User {
   bio: string | null
   avatar: ImageSet | null
   role: Role
+  /** Perfil privado: só seguidores aprovados veem o que a pessoa compartilha. */
+  isPrivate: boolean
   /** A confirmação do e-mail está pendente e impede avaliar discos. */
   needsEmailVerification: boolean
   createdAt: string
@@ -28,6 +30,8 @@ export interface PublicUser {
   displayName: string
   bio: string | null
   avatar: ImageSet | null
+  /** Perfil privado: o conteúdo só aparece para seguidores aprovados. */
+  isPrivate: boolean
   createdAt: string
 }
 

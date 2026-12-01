@@ -15,6 +15,7 @@ export const userSelect = {
   avatarPath: true,
   role: true,
   emailVerifiedAt: true,
+  isPrivate: true,
   createdAt: true,
   updatedAt: true,
 } as const;
@@ -47,12 +48,27 @@ export class UsersService {
    * Altera o perfil de `userId`. O id vem sempre do token de quem fez a requisição,
    * nunca do corpo ou da URL: é isso que garante que cada um só edita o próprio perfil.
    */
-  updateProfile(userId: string, data: UpdateProfileDto): Promise<AuthUser> {
-    return this.prisma.user.update({
+  async updateProfile(
+    userId: string,
+    data: UpdateProfileDto,
+  ): Promise<AuthUser> {
+    const update = this.prisma.user.update({
       where: { id: userId },
       data,
       select: userSelect,
     });
+    if (data.isPrivate !== false) {
+      return update;
+    }
+    // Ao abrir o perfil, não há mais o que aprovar: os pedidos que esperavam viram seguidores.
+    const [user] = await this.prisma.$transaction([
+      update,
+      this.prisma.follow.updateMany({
+        where: { followedId: userId, status: 'PENDING' },
+        data: { status: 'ACCEPTED' },
+      }),
+    ]);
+    return user;
   }
 
   async setAvatar(

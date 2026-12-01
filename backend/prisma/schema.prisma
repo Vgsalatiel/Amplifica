@@ -32,6 +32,8 @@ model User {
   role            Role      @default(USER)
   // Preenchido quando a pessoa prova que lê esse e-mail (link de confirmação ou redefinição de senha).
   emailVerifiedAt DateTime?
+  // Perfil privado: só quem a pessoa aprova como seguidor vê favoritos, avaliações, descobertas e listas.
+  isPrivate       Boolean   @default(false)
   createdAt       DateTime  @default(now())
   updatedAt       DateTime  @updatedAt
 
@@ -482,15 +484,23 @@ model ArtistFavorite {
 
 // Seguir: quem segue (followerId) quer ver a atividade de quem é seguido (followedId) no feed.
 // Uma regra CHECK na migration impede seguir a si mesmo.
+enum FollowStatus {
+  // Segue de fato: vê o perfil privado e a atividade aparece no feed.
+  ACCEPTED
+  // Pediu para seguir um perfil privado e espera a aprovação.
+  PENDING
+}
+
 model Follow {
-  followerId String   @db.Uuid
-  followedId String   @db.Uuid
-  createdAt  DateTime @default(now())
+  followerId String       @db.Uuid
+  followedId String       @db.Uuid
+  status     FollowStatus @default(ACCEPTED)
+  createdAt  DateTime     @default(now())
 
   follower User @relation("Following", fields: [followerId], references: [id], onDelete: Cascade)
   followed User @relation("Followers", fields: [followedId], references: [id], onDelete: Cascade)
 
   @@id([followerId, followedId])
-  @@index([followedId, createdAt])
+  @@index([followedId, status, createdAt])
   @@index([followerId, createdAt])
 }

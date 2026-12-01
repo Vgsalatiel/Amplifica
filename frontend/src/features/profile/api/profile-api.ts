@@ -2,8 +2,9 @@ import { apiFetch } from '../../../lib/api-client'
 import type { PublicUser, TasteMatch, User } from '../../../types/api'
 
 export interface UpdateProfileInput {
-  displayName: string
-  bio: string
+  displayName?: string
+  bio?: string
+  isPrivate?: boolean
 }
 
 export function getProfile(username: string): Promise<PublicUser> {

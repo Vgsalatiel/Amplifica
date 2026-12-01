@@ -9,17 +9,25 @@ import {
   FeedController,
   FollowController,
   FollowListsController,
+  FollowRequestsController,
 } from './social.controller.js';
+import { ProfileAccessModule } from '../profile-access/profile-access.module.js';
 
 @Module({
   imports: [
+    ProfileAccessModule,
     ArtistsModule,
     ThrottlerModule.forRoot({
       throttlers: [{ ttl: 60_000, limit: 30 }],
       skipIf: () => process.env['NODE_ENV'] === 'test',
     }),
   ],
-  controllers: [FollowController, FollowListsController, FeedController],
+  controllers: [
+    FollowController,
+    FollowListsController,
+    FollowRequestsController,
+    FeedController,
+  ],
   providers: [FollowsService, FeedService, SuggestionsService, UserThrottlerGuard],
 })
 export class SocialModule {}

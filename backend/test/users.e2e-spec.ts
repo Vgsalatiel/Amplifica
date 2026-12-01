@@ -34,6 +34,7 @@ describe('Usuários (e2e)', () => {
       displayName: 'Marina F.',
       bio: null,
       avatar: null,
+      isPrivate: false,
       createdAt: expect.any(String),
     });
   });

@@ -7,9 +7,11 @@ import {
   UserFavoritesController,
 } from './favorites.controller.js';
 import { FavoritesService } from './favorites.service.js';
+import { ProfileAccessModule } from '../profile-access/profile-access.module.js';
 
 @Module({
   imports: [
+    ProfileAccessModule,
     ArtistsModule,
     ThrottlerModule.forRoot({
       throttlers: [{ ttl: 60_000, limit: 30 }],

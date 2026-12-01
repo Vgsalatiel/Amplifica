@@ -5,7 +5,7 @@ import { mockApi, renderWithProviders, sessionFor } from '../../../test/helpers'
 import type { Suggestion } from '../api/social-api'
 import { SuggestedPeople } from './suggested-people'
 
-const person = (username: string, displayName: string) => ({ username, displayName, bio: null, avatar: null, createdAt: '2026-01-01T00:00:00.000Z' })
+const person = (username: string, displayName: string) => ({ username, displayName, bio: null, avatar: null, isPrivate: false, createdAt: '2026-01-01T00:00:00.000Z' })
 const suggestions: Suggestion[] = [
   { user: person('bia', 'Bia'), reason: { sharedArtists: ['Fresno', 'Pitty'], mutual: 0, active: false } },
   { user: person('cris', 'Cris'), reason: { sharedArtists: [], mutual: 0, active: true } },
@@ -17,7 +17,7 @@ describe('SuggestedPeople', () => {
     startSession(sessionFor())
     const fetchMock = mockApi({
       'GET /feed/suggestions?limit=5': { status: 200, body: suggestions },
-      'PUT /users/bia/follow': { status: 200, body: { following: true } },
+      'PUT /users/bia/follow': { status: 200, body: { following: true, requested: false } },
       'DELETE /users/bia/follow': { status: 204 },
     })
     renderWithProviders(<SuggestedPeople limit={5} />)

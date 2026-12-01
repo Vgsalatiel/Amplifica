@@ -7,12 +7,13 @@ import {
   Put,
   UseGuards,
 } from '@nestjs/common';
-import { CurrentUser, Public } from '@nestjs/authentication';
+import { Authenticate, CurrentUser } from '@nestjs/authentication';
 import { Can } from '@nestjs/authorization';
 import { Throttle } from '@nestjs/throttler';
 import type { ArtistSummary } from '../catalog/catalog.mappers.js';
 import { UserThrottlerGuard } from '../reviews/user-throttler.guard.js';
 import type { AuthUser } from '../users/user.types.js';
+import { ProfileAccessService } from '../profile-access/profile-access.service.js';
 import { FavoritesService, type MyFavorite } from './favorites.service.js';
 
 const WRITE_LIMIT = { default: { limit: 30, ttl: 60_000 } };
@@ -58,11 +59,19 @@ export class ArtistFavoriteController {
 /** As bandas favoritas que aparecem no perfil público. */
 @Controller('users/:username/favorites')
 export class UserFavoritesController {
-  constructor(private readonly favorites: FavoritesService) {}
+  constructor(
+    private readonly favorites: FavoritesService,
+    private readonly access: ProfileAccessService,
+  ) {}
 
-  @Public()
+  @Authenticate({ optional: true })
+  @Can.Anyone()
   @Get()
-  list(@Param('username') username: string): Promise<ArtistSummary[]> {
+  async list(
+    @CurrentUser() viewer: AuthUser | null,
+    @Param('username') username: string,
+  ): Promise<ArtistSummary[]> {
+    await this.access.assertCanView(viewer, username);
     return this.favorites.listFor(username);
   }
 }

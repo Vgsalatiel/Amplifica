@@ -44,11 +44,11 @@ describe('Seguir e feed (e2e)', () => {
   it('segue, confere, repete sem duplicar, mostra os números e as listas, e deixa de seguir', async () => {
     const state = () =>
       request(server()).get(`${API}/users/${bia.username}/follow`).set(ana.auth);
-    expect((await state().expect(200)).body).toEqual({ following: false });
+    expect((await state().expect(200)).body).toEqual({ following: false, requested: false });
 
-    expect((await follow(ana, bia.username).expect(200)).body).toEqual({ following: true });
+    expect((await follow(ana, bia.username).expect(200)).body).toEqual({ following: true, requested: false });
     await follow(ana, bia.username).expect(200);
-    expect((await state().expect(200)).body).toEqual({ following: true });
+    expect((await state().expect(200)).body).toEqual({ following: true, requested: false });
 
     const counts = await request(server()).get(`${API}/users/${bia.username}/follows`).expect(200);
     expect(counts.body).toEqual({ followers: 1, following: 0 });
@@ -60,7 +60,7 @@ describe('Seguir e feed (e2e)', () => {
 
     await request(server()).delete(`${API}/users/${bia.username}/follow`).set(ana.auth).expect(204);
     await request(server()).delete(`${API}/users/${bia.username}/follow`).set(ana.auth).expect(204);
-    expect((await state().expect(200)).body).toEqual({ following: false });
+    expect((await state().expect(200)).body).toEqual({ following: false, requested: false });
     const after = await request(server()).get(`${API}/users/${bia.username}/follows`).expect(200);
     expect(after.body).toEqual({ followers: 0, following: 0 });
   });
