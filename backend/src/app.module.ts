@@ -8,7 +8,9 @@ import { AttendanceModule } from './modules/attendance/attendance.module.js';
 import { CommentsModule } from './modules/comments/comments.module.js';
 import { GroupsModule } from './modules/groups/groups.module.js';
 import { FavoritesModule } from './modules/favorites/favorites.module.js';
+import { EngagementModule } from './modules/engagement/engagement.module.js';
 import { NotificationsModule } from './modules/notifications/notifications.module.js';
+import { RelationshipsModule } from './modules/relationships/relationships.module.js';
 import { SocialModule } from './modules/social/social.module.js';
 import { TasteModule } from './modules/taste/taste.module.js';
 import { ArtistsModule } from './modules/artists/artists.module.js';
@@ -49,6 +51,8 @@ import { PrismaModule } from './prisma/prisma.module.js';
     FavoritesModule,
     SocialModule,
     NotificationsModule,
+    RelationshipsModule,
+    EngagementModule,
     TasteModule,
     ModerationModule,
     TeamModule,

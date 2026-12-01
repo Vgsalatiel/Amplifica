@@ -51,6 +51,13 @@ model User {
   // Avisos que esta pessoa recebe (`notifications`) e os que ela provocou em outras (`notificationsCaused`).
   notifications       Notification[]   @relation("Notified")
   notificationsCaused Notification[]   @relation("NotificationActor")
+  // Quem esta pessoa bloqueou / silenciou, e quem a bloqueou / silenciou.
+  blocking            Block[]          @relation("Blocker")
+  blockedBy           Block[]          @relation("Blocked")
+  muting              Mute[]           @relation("Muter")
+  mutedBy             Mute[]           @relation("Muted")
+  reviewLikes         ReviewLike[]
+  reviewComments      ReviewComment[]
 }
 
 enum EmailTokenPurpose {
@@ -268,8 +275,11 @@ model Review {
   updatedAt DateTime @updatedAt
 
   // Cascade: apagar a conta ou o disco leva as avaliações junto.
-  user    User    @relation(fields: [userId], references: [id], onDelete: Cascade)
-  release Release @relation(fields: [releaseId], references: [id], onDelete: Cascade)
+  user          User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+  release       Release         @relation(fields: [releaseId], references: [id], onDelete: Cascade)
+  likes         ReviewLike[]
+  comments      ReviewComment[]
+  notifications Notification[]
 
   @@unique([userId, releaseId])
   // Lista de resenhas de um disco, da mais recente para a mais antiga.
@@ -515,6 +525,10 @@ enum NotificationType {
   NEW_FOLLOWER
   // A pessoa aprovou o seu pedido para seguir.
   REQUEST_ACCEPTED
+  // Alguém curtiu a sua avaliação de um disco.
+  REVIEW_LIKE
+  // Alguém comentou na sua avaliação de um disco.
+  REVIEW_COMMENT
 }
 
 // Avisos da conta. Um por pessoa, autor e tipo: repetir a ação (seguir, deixar, seguir) renova o aviso em vez de empilhar.
@@ -523,13 +537,74 @@ model Notification {
   userId    String           @db.Uuid
   actorId   String           @db.Uuid
   type      NotificationType
+  // O que provocou o aviso, para um aviso por assunto: o id da avaliação, ou vazio (seguidores).
+  subject   String           @default("")
+  reviewId  String?          @db.Uuid
   createdAt DateTime         @default(now())
   readAt    DateTime?
 
   user  User @relation("Notified", fields: [userId], references: [id], onDelete: Cascade)
   actor User @relation("NotificationActor", fields: [actorId], references: [id], onDelete: Cascade)
 
-  @@unique([userId, actorId, type])
+  review Review? @relation(fields: [reviewId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, actorId, type, subject])
   @@index([userId, createdAt])
   @@index([userId, readAt])
+}
+
+// ---------------------------------------------------------------------------
+// Bloqueios, silenciamentos, curtidas e comentários em avaliações
+// ---------------------------------------------------------------------------
+
+// Quem bloqueia some para a outra pessoa: sem seguir, sem ver o perfil, sem curtir nem comentar.
+model Block {
+  blockerId String   @db.Uuid
+  blockedId String   @db.Uuid
+  createdAt DateTime @default(now())
+
+  blocker User @relation("Blocker", fields: [blockerId], references: [id], onDelete: Cascade)
+  blocked User @relation("Blocked", fields: [blockedId], references: [id], onDelete: Cascade)
+
+  @@id([blockerId, blockedId])
+  @@index([blockedId])
+}
+
+// Silenciar esconde a pessoa do feed, dos avisos, das sugestões e dos comentários de quem silencia, sem a outra perceber.
+model Mute {
+  muterId   String   @db.Uuid
+  mutedId   String   @db.Uuid
+  createdAt DateTime @default(now())
+
+  muter User @relation("Muter", fields: [muterId], references: [id], onDelete: Cascade)
+  muted User @relation("Muted", fields: [mutedId], references: [id], onDelete: Cascade)
+
+  @@id([muterId, mutedId])
+  @@index([mutedId])
+}
+
+model ReviewLike {
+  userId    String   @db.Uuid
+  reviewId  String   @db.Uuid
+  createdAt DateTime @default(now())
+
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  review Review @relation(fields: [reviewId], references: [id], onDelete: Cascade)
+
+  @@id([userId, reviewId])
+  @@index([reviewId])
+}
+
+model ReviewComment {
+  id        String   @id @default(uuid(7)) @db.Uuid
+  reviewId  String   @db.Uuid
+  userId    String   @db.Uuid
+  body      String
+  createdAt DateTime @default(now())
+
+  review Review @relation(fields: [reviewId], references: [id], onDelete: Cascade)
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([reviewId, createdAt])
+  @@index([userId])
 }

@@ -7,6 +7,7 @@ import {
 import { apiError } from '../../common/api-error.js';
 import { PrismaService } from '../../prisma/prisma.service.js';
 import { ImagesService } from '../images/images.service.js';
+import { RelationshipsService } from '../relationships/relationships.service.js';
 import { NotificationsService } from '../notifications/notifications.service.js';
 import {
   toPublicUser,
@@ -49,6 +50,7 @@ export class FollowsService {
     private readonly prisma: PrismaService,
     private readonly images: ImagesService,
     private readonly notifications: NotificationsService,
+    private readonly relationships: RelationshipsService,
   ) {}
 
   private async findUser(username: string) {
@@ -83,6 +85,18 @@ export class FollowsService {
     if (target.id === me.id) {
       throw new BadRequestException(
         apiError('cannot_follow_self', 'Você não pode seguir a si mesmo.'),
+      );
+    }
+    // Quem foi bloqueada não acha a pessoa; quem bloqueou precisa desbloquear antes.
+    if (await this.relationships.hasBlocked(target.id, me.id)) {
+      throw new NotFoundException(USER_NOT_FOUND);
+    }
+    if (await this.relationships.hasBlocked(me.id, target.id)) {
+      throw new ConflictException(
+        apiError(
+          'user_blocked',
+          'Você bloqueou esta pessoa. Desbloqueie para seguir.',
+        ),
       );
     }
     const already = await this.prisma.follow.findUnique({

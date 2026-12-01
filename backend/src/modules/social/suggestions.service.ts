@@ -6,6 +6,7 @@ import {
   type AuthUser,
   type PublicUserResponse,
 } from '../users/user.types.js';
+import { RelationshipsService } from '../relationships/relationships.service.js';
 import { MAX_FOLLOWING } from './follows.service.js';
 import { rankSuggestions } from './suggestions.rank.js';
 
@@ -37,6 +38,7 @@ export class SuggestionsService {
   constructor(
     private readonly prisma: PrismaService,
     private readonly images: ImagesService,
+    private readonly relationships: RelationshipsService,
   ) {}
 
   async forUser(me: AuthUser, limit: number): Promise<Suggestion[]> {
@@ -49,7 +51,8 @@ export class SuggestionsService {
     const followingIds = follows
       .filter((follow) => follow.status === 'ACCEPTED')
       .map((follow) => follow.followedId);
-    const exclude = new Set([me.id, ...follows.map((follow) => follow.followedId)]);
+    const hidden = await this.relationships.hiddenFor(me.id);
+    const exclude = new Set([me.id, ...follows.map((follow) => follow.followedId), ...hidden]);
 
     // O gosto de quem pede: bandas favoritas e bandas que ela avaliou bem.
     const [myFavorites, myReviews] = await Promise.all([

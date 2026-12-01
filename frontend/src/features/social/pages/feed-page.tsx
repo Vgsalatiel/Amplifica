@@ -2,6 +2,7 @@ import { Container } from '../../../components/layout/container'
 import { Button } from '../../../components/ui/button'
 import { ButtonLink } from '../../../components/ui/button-link'
 import { useDocumentTitle } from '../../../hooks/use-document-title'
+import { useEngagementBatch } from '../../engagement/hooks/use-engagement'
 import { useSession } from '../../auth/hooks/use-session'
 import { FollowRequestsNotice } from '../components/follow-requests-notice'
 import { FeedItemCard } from '../components/feed-item-card'
@@ -15,6 +16,7 @@ export function FeedPage() {
   const feed = useFeed()
   const items = feed.data?.pages.flatMap((page) => page.items) ?? []
   const following = feed.data?.pages[0]?.following ?? 0
+  const { ready } = useEngagementBatch(items.flatMap((item) => (item.type === 'review' ? [item.reviewId] : [])).slice(0, 50))
 
   return (
     <Container className="pt-10 md:pt-16">
@@ -74,7 +76,7 @@ export function FeedPage() {
             <>
               <div className="flex max-w-2xl flex-col gap-4">
                 {items.map((item) => (
-                  <FeedItemCard key={item.id} item={item} />
+                  <FeedItemCard key={item.id} item={item} engagementReady={ready} />
                 ))}
               </div>
               {feed.hasNextPage && (

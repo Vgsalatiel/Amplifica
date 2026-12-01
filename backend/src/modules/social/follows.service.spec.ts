@@ -54,7 +54,10 @@ function setup() {
     clearFollow: (followerId: string, followedId: string) => Promise.resolve(void calls.push(`clear ${followerId}->${followedId}`)),
     requestAccepted: (ownerId: string, requesterId: string) => Promise.resolve(void calls.push(`accepted ${ownerId} ${requesterId}`)),
   };
-  return { service: new FollowsService(prisma as never, images as never, notifications as never), follows, users, calls };
+  // `blocks` guarda "quem bloqueou quem" no formato "bloqueadora>bloqueada".
+  const blocks = new Set<string>();
+  const relationships = { hasBlocked: (blocker: string, blocked: string) => Promise.resolve(blocks.has(`${blocker}>${blocked}`)) };
+  return { service: new FollowsService(prisma as never, images as never, notifications as never, relationships as never), follows, users, calls, blocks };
 }
 
 describe('FollowsService', () => {
@@ -101,6 +104,16 @@ describe('FollowsService', () => {
     expect(calls).toEqual(['notify NEW_FOLLOWER u1->u2']);
     await service.unfollow(me, 'bia');
     expect(calls).toContain('clear u1->u2');
+  });
+
+  it('quem foi bloqueada não acha a pessoa (404), e quem bloqueou precisa desbloquear antes de seguir (409)', async () => {
+    const { service, blocks, follows } = setup();
+    blocks.add('u2>u1');
+    await expect(service.follow(me, 'bia')).rejects.toBeInstanceOf(NotFoundException);
+    blocks.clear();
+    blocks.add('u1>u2');
+    await expect(service.follow(me, 'bia')).rejects.toBeInstanceOf(ConflictException);
+    expect(follows).toHaveLength(0);
   });
 
   describe('perfil privado', () => {

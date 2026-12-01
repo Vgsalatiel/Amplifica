@@ -8,6 +8,8 @@ import { ApiError } from '../../../lib/http'
 import { retryDelay, shouldRetry } from '../../../lib/retry'
 import { FollowButton } from '../../social/components/follow-button'
 import { FollowCounts } from '../../social/components/follow-counts'
+import { RelationshipActions } from '../../relationships/components/relationship-actions'
+import { useRelationship } from '../../relationships/hooks/use-relationships'
 import { FollowRequestsNotice } from '../../social/components/follow-requests-notice'
 import { useFollowState } from '../../social/hooks/use-social'
 import { TasteMatchSection } from '../components/taste-match'
@@ -72,6 +74,8 @@ function ProfileView({ user }: { user: PublicUser }) {
   const isOwnProfile = signedIn && session.user.username === user.username
   // Em perfil privado, o conteúdo só abre para quem foi aprovado como seguidor.
   const follow = useFollowState(user.username, signedIn && !isOwnProfile && user.isPrivate)
+  const relationship = useRelationship(user.username, signedIn && !isOwnProfile)
+  const blocked = relationship.data?.blocked ?? false
   const locked = user.isPrivate && !isOwnProfile && !follow.data?.following
   const checkingAccess = locked && signedIn && follow.isPending
 
@@ -104,7 +108,14 @@ function ProfileView({ user }: { user: PublicUser }) {
             Editar perfil
           </ButtonLink>
         ) : (
-          <FollowButton username={user.username} displayName={user.displayName} isPrivate={user.isPrivate} />
+          <div className="flex flex-col items-start gap-3">
+            {blocked ? (
+              <p className="max-w-xs text-muted">Você bloqueou {user.displayName}.</p>
+            ) : (
+              <FollowButton username={user.username} displayName={user.displayName} isPrivate={user.isPrivate} />
+            )}
+            <RelationshipActions username={user.username} displayName={user.displayName} />
+          </div>
         )}
       </header>
 

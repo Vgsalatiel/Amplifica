@@ -4,11 +4,16 @@ import { sessionStore, startSession } from '../../../lib/session'
 import { mockApi, renderWithProviders, sessionFor, testUser } from '../../../test/helpers'
 import { AccountPage } from './account-page'
 
+const noRelationships = { 'GET /relationships': { status: 200, body: { blocked: [], muted: [] } } }
+/** O corpo da chamada que não é a leitura das listas de bloqueio. */
+const bodyOfWrite = (fetchMock: ReturnType<typeof mockApi>) =>
+  JSON.parse(fetchMock.mock.calls.find(([, init]) => init?.body)![1]?.body as string)
+
 describe('AccountPage', () => {
   it('salva o perfil e atualiza o usuário da sessão', async () => {
     startSession(sessionFor())
     const updated = { ...testUser, displayName: 'Marina Faz', bio: 'Ouço discos inteiros.' }
-    const fetchMock = mockApi({ 'PATCH /users/me': { status: 200, body: updated } })
+    const fetchMock = mockApi({ ...noRelationships, 'PATCH /users/me': { status: 200, body: updated } })
     renderWithProviders(<AccountPage />)
 
     fireEvent.change(screen.getByLabelText('Nome de exibição'), { target: { value: 'Marina Faz' } })
@@ -17,7 +22,7 @@ describe('AccountPage', () => {
 
     expect(await screen.findByText('Alterações salvas.')).toBeInTheDocument()
     expect(sessionStore.getState()).toEqual({ status: 'authenticated', user: updated })
-    expect(JSON.parse(fetchMock.mock.calls[0][1]?.body as string)).toEqual({
+    expect(bodyOfWrite(fetchMock)).toEqual({
       displayName: 'Marina Faz',
       bio: 'Ouço discos inteiros.',
     })
@@ -26,6 +31,7 @@ describe('AccountPage', () => {
   it('mostra o erro de validação no campo', async () => {
     startSession(sessionFor())
     mockApi({
+      ...noRelationships,
       'PATCH /users/me': {
         status: 400,
         body: {
@@ -46,7 +52,7 @@ describe('AccountPage', () => {
   describe('excluir a conta', () => {
     it('pede a senha, exclui, encerra a sessão e volta para o início', async () => {
       startSession(sessionFor())
-      const fetchMock = mockApi({ 'POST /auth/delete-account': { status: 204 } })
+      const fetchMock = mockApi({ ...noRelationships, 'POST /auth/delete-account': { status: 204 } })
       const { router } = renderWithProviders(<AccountPage />, '/conta')
 
       expect(screen.queryByLabelText('Digite sua senha para confirmar')).not.toBeInTheDocument()
@@ -58,13 +64,14 @@ describe('AccountPage', () => {
       fireEvent.click(button)
 
       await waitFor(() => expect(sessionStore.getState()).toEqual({ status: 'anonymous' }))
-      expect(JSON.parse(fetchMock.mock.calls[0][1]?.body as string)).toEqual({ password: 'minha-senha-123' })
+      expect(bodyOfWrite(fetchMock)).toEqual({ password: 'minha-senha-123' })
       await waitFor(() => expect(router.state.location.pathname).toBe('/'))
     })
 
     it('senha errada mostra o erro no campo e mantém a sessão', async () => {
       startSession(sessionFor())
       mockApi({
+        ...noRelationships,
         'POST /auth/delete-account': {
           status: 400,
           body: {
@@ -87,14 +94,14 @@ describe('AccountPage', () => {
 
     it('cancelar fecha o formulário sem chamar a API', () => {
       startSession(sessionFor())
-      const fetchMock = mockApi({})
+      const fetchMock = mockApi(noRelationships)
       renderWithProviders(<AccountPage />, '/conta')
 
       fireEvent.click(screen.getByRole('button', { name: 'Quero excluir minha conta' }))
       fireEvent.click(screen.getByRole('button', { name: 'Cancelar' }))
 
       expect(screen.getByRole('button', { name: 'Quero excluir minha conta' })).toBeInTheDocument()
-      expect(fetchMock).not.toHaveBeenCalled()
+      expect(fetchMock.mock.calls.every(([, init]) => init?.method === 'GET')).toBe(true)
     })
 
     it('administrador vê o aviso em vez do botão', () => {
@@ -109,7 +116,7 @@ describe('AccountPage', () => {
   it('liga o perfil privado na hora, sem o botão de salvar, e atualiza a sessão', async () => {
     startSession(sessionFor())
     const updated = { ...testUser, isPrivate: true }
-    const fetchMock = mockApi({ 'PATCH /users/me': { status: 200, body: updated } })
+    const fetchMock = mockApi({ ...noRelationships, 'PATCH /users/me': { status: 200, body: updated } })
     renderWithProviders(<AccountPage />)
 
     const checkbox = screen.getByRole('checkbox', { name: 'Perfil privado' })
@@ -117,7 +124,26 @@ describe('AccountPage', () => {
     fireEvent.click(checkbox)
 
     await waitFor(() => expect(sessionStore.getState()).toEqual({ status: 'authenticated', user: updated }))
-    expect(JSON.parse(fetchMock.mock.calls[0][1]?.body as string)).toEqual({ isPrivate: true })
+    expect(bodyOfWrite(fetchMock)).toEqual({ isPrivate: true })
     expect(await screen.findByRole('link', { name: 'Ver pedidos para seguir' })).toHaveAttribute('href', '/pedidos')
+  })
+  it('lista quem foi bloqueado e silenciado, com botão para desfazer', async () => {
+    startSession(sessionFor())
+    const person = (username: string, displayName: string) => ({ username, displayName, bio: null, avatar: null, isPrivate: false, createdAt: '2026-01-01T00:00:00.000Z' })
+    const fetchMock = mockApi({
+      'GET /relationships': [
+        { status: 200, body: { blocked: [person('bia', 'Bia')], muted: [person('cris', 'Cris')] } },
+        { status: 200, body: { blocked: [], muted: [person('cris', 'Cris')] } },
+      ],
+      'DELETE /users/bia/block': { status: 200, body: { blocked: false, muted: false } },
+    })
+    renderWithProviders(<AccountPage />)
+
+    fireEvent.click(await screen.findByRole('button', { name: /Desbloquear/ }))
+    expect(screen.getByRole('button', { name: /Reativar/ })).toBeInTheDocument()
+
+    await waitFor(() => expect(screen.queryByRole('button', { name: /Desbloquear/ })).not.toBeInTheDocument())
+    expect(screen.getByRole('button', { name: /Reativar/ })).toBeInTheDocument()
+    expect(fetchMock.mock.calls.some(([, init]) => init?.method === 'DELETE')).toBe(true)
   })
 })

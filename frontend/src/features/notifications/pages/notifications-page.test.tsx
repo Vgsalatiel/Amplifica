@@ -17,6 +17,10 @@ const note = (
   at: new Date().toISOString(),
   unread,
   actor: { username, displayName, bio: null, avatar: null, isPrivate: false, createdAt: '2026-01-01T00:00:00.000Z' },
+  review:
+    type === 'REVIEW_LIKE' || type === 'REVIEW_COMMENT'
+      ? { id: 'r1', release: { slug: 'sempiternal', title: 'Sempiternal' } }
+      : null,
 })
 const open = () => renderRoutes([{ path: '/notificacoes', element: <NotificationsPage /> }], '/notificacoes')
 
@@ -82,5 +86,24 @@ describe('NotificationsPage', () => {
 
     expect(await screen.findByRole('alert')).toHaveTextContent('Não foi possível carregar os avisos')
     expect(screen.getByRole('button', { name: 'Tentar de novo' })).toBeInTheDocument()
+  })
+  it('avisos de curtida e comentário levam ao disco da avaliação', async () => {
+    endSession()
+    startSession(sessionFor())
+    mockApi({
+      'GET /notifications': {
+        status: 200,
+        body: [note('n1', 'REVIEW_LIKE', 'bia', 'Bia', false), note('n2', 'REVIEW_COMMENT', 'cris', 'Cris', false)],
+      },
+    })
+    open()
+
+    const items = await screen.findAllByRole('listitem')
+    expect(items[0]).toHaveTextContent('Bia curtiu a sua avaliação de Sempiternal.')
+    expect(items[1]).toHaveTextContent('Cris comentou na sua avaliação de Sempiternal.')
+    expect(within(items[0]!).getByRole('link', { name: 'Sempiternal' })).toHaveAttribute(
+      'href',
+      '/lancamentos/sempiternal',
+    )
   })
 })

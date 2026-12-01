@@ -2,6 +2,7 @@ import { Injectable } from '@nestjs/common';
 import { PrismaService } from '../../prisma/prisma.service.js';
 import { ArtistsService } from '../artists/artists.service.js';
 import { ImagesService, type ImageSet } from '../images/images.service.js';
+import { RelationshipsService } from '../relationships/relationships.service.js';
 import type { AuthUser } from '../users/user.types.js';
 import { mergeFeed } from './feed.merge.js';
 import { MAX_FOLLOWING } from './follows.service.js';
@@ -17,6 +18,8 @@ interface FeedBase {
 export type FeedItem =
   | (FeedBase & {
       type: 'review';
+      /** O id da avaliação, para curtir e comentar. */
+      reviewId: string;
       rating: number;
       /** Começo do texto da resenha, quando há. */
       excerpt: string | null;
@@ -79,6 +82,7 @@ export class FeedService {
     private readonly prisma: PrismaService,
     private readonly images: ImagesService,
     private readonly artists: ArtistsService,
+    private readonly relationships: RelationshipsService,
   ) {}
 
   async forUser(me: AuthUser, query: FeedQuery): Promise<FeedResponse> {
@@ -87,10 +91,13 @@ export class FeedService {
       select: { followedId: true },
       take: MAX_FOLLOWING,
     });
-    const ids = follows.map((follow) => follow.followedId);
-    if (ids.length === 0) {
+    const followingIds = follows.map((follow) => follow.followedId);
+    if (followingIds.length === 0) {
       return { items: [], next: null, following: 0 };
     }
+    // Quem você silenciou continua na sua lista de seguindo, mas não aparece no feed.
+    const hidden = await this.relationships.hiddenFor(me.id);
+    const ids = followingIds.filter((id) => !hidden.has(id));
 
     const before = query.before ? new Date(query.before) : undefined;
     const when = before ? { lt: before } : undefined;
@@ -203,6 +210,7 @@ export class FeedService {
           build: () => ({
             id: `review:${review.id}`,
             type: 'review',
+            reviewId: review.id,
             at: review.createdAt.toISOString(),
             user: toUser(review.user),
             rating: review.rating,
@@ -285,7 +293,7 @@ export class FeedService {
     return {
       items: page.items.map((draft) => draft.build()),
       next: page.next,
-      following: ids.length,
+      following: followingIds.length,
     };
   }
 }

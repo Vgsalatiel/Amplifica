@@ -94,4 +94,28 @@ describe('ProfilePage, perfil privado', () => {
     expect(await screen.findByRole('heading', { name: 'Bandas favoritas' })).toBeInTheDocument()
     await waitFor(() => expect(screen.queryByText('Perfil privado')).not.toBeInTheDocument())
   })
+  it('quem você bloqueou aparece sem o botão de seguir, e dá para desbloquear', async () => {
+    endSession()
+    startSession(sessionFor())
+    mockApi({
+      'GET /users/bia': { status: 200, body: bia(false) },
+      'GET /users/bia/follows': counts,
+      'GET /users/bia/relationship': { status: 200, body: { blocked: true, muted: false } },
+      ...openContent,
+    })
+    open('bia')
+
+    expect(await screen.findByText('Você bloqueou Bia.')).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: /Seguir/ })).not.toBeInTheDocument()
+    expect(screen.getByRole('button', { name: /Desbloquear/ })).toBeInTheDocument()
+  })
+
+  it('o perfil de quem bloqueou você aparece como inexistente', async () => {
+    endSession()
+    startSession(sessionFor())
+    mockApi({ 'GET /users/bia': { status: 404, body: { statusCode: 404, code: 'user_not_found', message: 'x' } } })
+    open('bia')
+
+    expect(await screen.findByRole('heading', { name: 'Esse perfil não existe' })).toBeInTheDocument()
+  })
 })

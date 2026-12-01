@@ -1,3 +1,4 @@
+import { ReviewEngagement } from '../../engagement/components/review-engagement'
 import type { ReactNode } from 'react'
 import { Link } from 'react-router'
 import { Cover } from '../../../components/catalog/cover'
@@ -136,7 +137,7 @@ function Body({ item }: { item: FeedItem }) {
   }
 }
 
-export function FeedItemCard({ item }: { item: FeedItem }) {
+export function FeedItemCard({ item, engagementReady = true }: { item: FeedItem; engagementReady?: boolean }) {
   return (
     <article className="rounded-3xl bg-surface-raised p-5 ring-1 ring-white/5 transition-colors hover:ring-white/15 md:p-6">
       <header className="flex items-center gap-3">
@@ -160,6 +161,7 @@ export function FeedItemCard({ item }: { item: FeedItem }) {
       {item.type === 'review' && item.excerpt && (
         <blockquote className="mt-5 rounded-2xl bg-surface/60 px-4 py-3 text-lg leading-relaxed text-ink/90 italic">“{item.excerpt}”</blockquote>
       )}
+      {item.type === 'review' && <ReviewEngagement reviewId={item.reviewId} ready={engagementReady} />}
     </article>
   )
 }

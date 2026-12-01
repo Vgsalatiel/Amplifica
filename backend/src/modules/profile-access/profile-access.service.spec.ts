@@ -6,7 +6,7 @@ const owner = { id: 'u-owner', isPrivate: true };
 const open = { id: 'u-open', isPrivate: false };
 const viewer = { id: 'u-viewer' } as AuthUser;
 
-function setup(follow: { status: string } | null) {
+function setup(follow: { status: string } | null, blockedByOwner = false) {
   const prisma = {
     user: {
       findUnique: ({ where }: { where: { username: string } }) =>
@@ -19,7 +19,8 @@ function setup(follow: { status: string } | null) {
         Promise.resolve(follow && follow.status === where.status ? follow : null),
     },
   };
-  return new ProfileAccessService(prisma as never);
+  const relationships = { hasBlocked: () => Promise.resolve(blockedByOwner) };
+  return new ProfileAccessService(prisma as never, relationships as never);
 }
 
 describe('ProfileAccessService', () => {
@@ -37,6 +38,13 @@ describe('ProfileAccessService', () => {
     const access = setup(null);
     await expect(access.assertCanView(null, 'dona')).rejects.toBeInstanceOf(ForbiddenException);
     await expect(access.assertCanView(viewer, 'dona')).rejects.toBeInstanceOf(ForbiddenException);
+  });
+
+  it('quem foi bloqueada pela dona recebe 404, mesmo em perfil aberto', async () => {
+    await expect(setup(null, true).assertCanView(viewer, 'aberta')).rejects.toBeInstanceOf(NotFoundException);
+    await expect(setup({ status: 'ACCEPTED' }, true).assertCanView(viewer, 'dona')).rejects.toBeInstanceOf(NotFoundException);
+    // Visitante sem login não tem como ser bloqueado.
+    await expect(setup(null, true).assertCanView(null, 'aberta')).resolves.toBe('u-open');
   });
 
   it('perfil privado: pedido pendente ainda não abre', async () => {

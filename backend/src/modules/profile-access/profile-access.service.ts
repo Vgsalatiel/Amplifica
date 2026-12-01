@@ -1,6 +1,7 @@
 import { ForbiddenException, Injectable, NotFoundException } from '@nestjs/common';
 import { apiError } from '../../common/api-error.js';
 import { PrismaService } from '../../prisma/prisma.service.js';
+import { RelationshipsService } from '../relationships/relationships.service.js';
 import type { AuthUser } from '../users/user.types.js';
 
 /**
@@ -11,7 +12,10 @@ import type { AuthUser } from '../users/user.types.js';
  */
 @Injectable()
 export class ProfileAccessService {
-  constructor(private readonly prisma: PrismaService) {}
+  constructor(
+    private readonly prisma: PrismaService,
+    private readonly relationships: RelationshipsService,
+  ) {}
 
   /** Devolve o id do dono do perfil, ou falha com 404 (não existe) ou 403 (privado, sem aprovação). */
   async assertCanView(
@@ -23,6 +27,12 @@ export class ProfileAccessService {
       select: { id: true, isPrivate: true },
     });
     if (!owner) {
+      throw new NotFoundException(
+        apiError('user_not_found', 'Não existe um perfil com esse nome.'),
+      );
+    }
+    // Quem foi bloqueada não enxerga nada: o perfil parece não existir.
+    if (viewer && (await this.relationships.hasBlocked(owner.id, viewer.id))) {
       throw new NotFoundException(
         apiError('user_not_found', 'Não existe um perfil com esse nome.'),
       );

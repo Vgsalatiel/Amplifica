@@ -7,9 +7,11 @@ import { SectionHeading } from '../../../components/ui/section-heading'
 import { formatReviewDate } from '../../../lib/format-date'
 import { useSession } from '../../auth/hooks/use-session'
 import type { Review } from '../../../types/api'
+import { ReviewEngagement } from '../../engagement/components/review-engagement'
+import { useEngagementBatch } from '../../engagement/hooks/use-engagement'
 import { useDeleteReview, useReviews } from '../hooks/use-reviews'
 
-function ReviewItem({ review, canModerate }: { review: Review; canModerate: boolean }) {
+function ReviewItem({ review, canModerate, ready }: { review: Review; canModerate: boolean; ready: boolean }) {
   const remove = useDeleteReview()
   const { author } = review
 
@@ -27,6 +29,7 @@ function ReviewItem({ review, canModerate }: { review: Review; canModerate: bool
         {review.edited && ', editada'}
       </p>
       <p className="mt-3 max-w-2xl text-xl whitespace-pre-line break-words">{review.body}</p>
+      <ReviewEngagement reviewId={review.id} ready={ready} />
       {canModerate && (
         <div className="mt-3">
           <DeleteButton
@@ -46,6 +49,7 @@ export function ReviewsSection({ slug }: { slug: string }) {
   const session = useSession()
   const reviews = useReviews(slug, page)
   const canModerate = session.status === 'authenticated' && session.user.role === 'ADMIN'
+  const { ready } = useEngagementBatch(reviews.data?.items.map((review) => review.id) ?? [])
 
   return (
     <section aria-labelledby="resenhas-titulo" className="mt-14">
@@ -68,7 +72,7 @@ export function ReviewsSection({ slug }: { slug: string }) {
         <>
           <ul>
             {reviews.data.items.map((review) => (
-              <ReviewItem key={review.id} review={review} canModerate={canModerate} />
+              <ReviewItem key={review.id} review={review} canModerate={canModerate} ready={ready} />
             ))}
           </ul>
           <Pagination page={page} totalPages={reviews.data.meta.totalPages} onChange={setPage} />

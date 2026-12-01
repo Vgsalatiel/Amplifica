@@ -3,6 +3,7 @@ import {
   Controller,
   Delete,
   Get,
+  NotFoundException,
   Param,
   Patch,
   Put,
@@ -10,9 +11,11 @@ import {
   UploadedFile,
   UseInterceptors,
 } from '@nestjs/common';
-import { CurrentUser, Public } from '@nestjs/authentication';
+import { Authenticate, CurrentUser, Public } from '@nestjs/authentication';
 import { Can } from '@nestjs/authorization';
+import { apiError } from '../../common/api-error.js';
 import { ImageUpload } from '../images/image-upload.js';
+import { RelationshipsService } from '../relationships/relationships.service.js';
 import { MailService } from '../mail/mail.service.js';
 import { ImagesService } from '../images/images.service.js';
 import {
@@ -37,6 +40,7 @@ export class UsersController {
   constructor(
     private readonly users: UsersService,
     private readonly mail: MailService,
+    private readonly relationships: RelationshipsService,
     images: ImagesService,
   ) {
     this.toImageSet = (path) => images.toSet(path);
@@ -95,15 +99,20 @@ export class UsersController {
     return users.map((user) => toPublicUser(user, this.toImageSet));
   }
 
-  /** Perfil público: qualquer visitante pode ver. */
-  @Public()
+  /** Perfil público: qualquer visitante pode ver, menos quem foi bloqueada pela pessoa (login opcional). */
+  @Authenticate({ optional: true })
+  @Can.Anyone()
   @Get(':username')
   async getProfile(
+    @CurrentUser() viewer: AuthUser | null,
     @Param('username') username: string,
   ): Promise<PublicUserResponse> {
-    return toPublicUser(
-      await this.users.getByUsername(username),
-      this.toImageSet,
-    );
+    const user = await this.users.getByUsername(username);
+    if (viewer && (await this.relationships.hasBlocked(user.id, viewer.id))) {
+      throw new NotFoundException(
+        apiError('user_not_found', 'Não existe um perfil com esse nome.'),
+      );
+    }
+    return toPublicUser(user, this.toImageSet);
   }
 }

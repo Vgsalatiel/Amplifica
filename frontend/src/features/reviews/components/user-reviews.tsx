@@ -6,6 +6,8 @@ import { RatingMeter } from '../../../components/ui/rating-meter'
 import { TextLink } from '../../../components/ui/text-link'
 import { accentStyle } from '../../../lib/accent'
 import { formatReviewDate } from '../../../lib/format-date'
+import { ReviewEngagement } from '../../engagement/components/review-engagement'
+import { useEngagementBatch } from '../../engagement/hooks/use-engagement'
 import { useUserReviews } from '../hooks/use-reviews'
 
 interface UserReviewsProps {
@@ -18,6 +20,7 @@ interface UserReviewsProps {
 export function UserReviews({ username, displayName, isOwnProfile }: UserReviewsProps) {
   const [page, setPage] = useState(1)
   const reviews = useUserReviews(username, page)
+  const { ready } = useEngagementBatch(reviews.data?.items.map((review) => review.id) ?? [])
 
   if (reviews.isPending) {
     return <p className="mt-6 text-muted">Carregando avaliações…</p>
@@ -76,6 +79,7 @@ export function UserReviews({ username, displayName, isOwnProfile }: UserReviews
                   {formatReviewDate(review.createdAt)}
                   {review.edited && ', editada'}
                 </p>
+                <ReviewEngagement reviewId={review.id} ready={ready} />
               </div>
             </li>
           )

@@ -10,6 +10,7 @@ const at = new Date(Date.now() - 2 * 3_600_000).toISOString()
 const review: FeedItem = {
   id: 'review:1',
   type: 'review',
+  reviewId: 'r1',
   at,
   user,
   rating: 9,

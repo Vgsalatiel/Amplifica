@@ -31,6 +31,8 @@ interface FeedBase {
 export type FeedItem =
   | (FeedBase & {
       type: 'review'
+      /** O id da avaliação, para curtir e comentar. */
+      reviewId: string
       rating: number
       excerpt: string | null
       release: {

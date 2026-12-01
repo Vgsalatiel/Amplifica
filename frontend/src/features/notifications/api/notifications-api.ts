@@ -1,7 +1,7 @@
 import { apiFetch } from '../../../lib/api-client'
 import type { PublicUser } from '../../../types/api'
 
-export type NotificationType = 'FOLLOW_REQUEST' | 'NEW_FOLLOWER' | 'REQUEST_ACCEPTED'
+export type NotificationType = 'FOLLOW_REQUEST' | 'NEW_FOLLOWER' | 'REQUEST_ACCEPTED' | 'REVIEW_LIKE' | 'REVIEW_COMMENT'
 
 export interface AppNotification {
   id: string
@@ -12,6 +12,8 @@ export interface AppNotification {
   unread: boolean
   /** Quem provocou o aviso. */
   actor: PublicUser
+  /** A avaliação, nos avisos de curtida e comentário. */
+  review: { id: string; release: { slug: string; title: string } } | null
 }
 
 export const listNotifications = () => apiFetch<AppNotification[]>('/notifications')

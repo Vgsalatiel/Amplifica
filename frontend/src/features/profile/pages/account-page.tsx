@@ -10,10 +10,12 @@ import { TextLink } from '../../../components/ui/text-link'
 import { fieldErrorsFrom, formMessageFrom } from '../../../lib/form-errors'
 import { ApiError } from '../../../lib/http'
 import { updateSessionUser } from '../../../lib/session'
-import type { User } from '../../../types/api'
+import type { PublicUser, User } from '../../../types/api'
 import { FormAlert } from '../../auth/components/form-alert'
 import { useSession } from '../../auth/hooks/use-session'
 import { ImageUploader } from '../../admin/components/image-uploader'
+import { Avatar } from '../../social/components/person'
+import { useRelationshipLists, useSetRelationship } from '../../relationships/hooks/use-relationships'
 import { removeAvatar, updateProfile, uploadAvatar } from '../api/profile-api'
 
 const BIO_LIMIT = 280
@@ -128,6 +130,8 @@ function AccountForm({ user }: { user: User }) {
 
         <PrivacySetting user={user} />
 
+        <BlockedAndMuted />
+
         <DeleteAccount isAdmin={user.role === 'ADMIN'} />
       </div>
     </Container>
@@ -175,6 +179,93 @@ function PrivacySetting({ user }: { user: User }) {
         {mutation.isError ? 'Não foi possível salvar. Tente de novo.' : ''}
       </p>
     </section>
+  )
+}
+
+/** Quem você bloqueou e quem silenciou, com o botão para desfazer. Sem ninguém, a seção explica o que cada um faz. */
+function BlockedAndMuted() {
+  const lists = useRelationshipLists()
+  return (
+    <section aria-labelledby="bloqueios-titulo" className="mt-16 border-t border-rule pt-10">
+      <h2 id="bloqueios-titulo" className="font-display text-3xl leading-none font-normal">
+        Bloqueados e silenciados
+      </h2>
+      <p className="mt-3 max-w-prose text-muted">
+        Silenciar esconde a pessoa do seu feed, dos seus avisos e dos comentários, sem ela perceber. Bloquear faz ela
+        deixar de ver o seu perfil e de curtir ou comentar nas suas avaliações. Use os botões no perfil da pessoa.
+      </p>
+      {lists.isPending ? (
+        <p className="mt-4 text-muted">Carregando…</p>
+      ) : lists.isError ? (
+        <p role="alert" className="mt-4 text-danger">
+          Não foi possível carregar as listas.
+        </p>
+      ) : (
+        <div className="mt-6 flex flex-col gap-8">
+          <RelationshipList title="Bloqueados" kind="block" people={lists.data.blocked} undo="Desbloquear" />
+          <RelationshipList title="Silenciados" kind="mute" people={lists.data.muted} undo="Reativar" />
+        </div>
+      )}
+    </section>
+  )
+}
+
+function RelationshipList({
+  title,
+  kind,
+  people,
+  undo,
+}: {
+  title: string
+  kind: 'block' | 'mute'
+  people: PublicUser[]
+  undo: string
+}) {
+  return (
+    <div>
+      <h3 className="font-bold">{title}</h3>
+      {people.length === 0 ? (
+        <p className="mt-2 text-muted">Ninguém.</p>
+      ) : (
+        <ul className="mt-2 divide-y divide-rule border-y border-rule">
+          {people.map((person) => (
+            <RelationshipRow key={person.username} person={person} kind={kind} undo={undo} />
+          ))}
+        </ul>
+      )}
+    </div>
+  )
+}
+
+function RelationshipRow({
+  person,
+  kind,
+  undo,
+}: {
+  person: PublicUser
+  kind: 'block' | 'mute'
+  undo: string
+}) {
+  const change = useSetRelationship(person.username)
+  return (
+    <li className="flex items-center justify-between gap-4 py-3">
+      <span className="flex min-w-0 items-center gap-3">
+        <Avatar name={person.displayName} avatar={person.avatar} className="size-10" />
+        <span className="min-w-0">
+          <span className="block font-semibold">{person.displayName}</span>
+          <span className="block truncate text-sm text-muted">@{person.username}</span>
+        </span>
+      </span>
+      <Button
+        type="button"
+        variant="secondary"
+        disabled={change.isPending}
+        onClick={() => change.mutate({ kind, on: false })}
+      >
+        {undo}
+        <span className="sr-only"> @{person.username}</span>
+      </Button>
+    </li>
   )
 }
 
