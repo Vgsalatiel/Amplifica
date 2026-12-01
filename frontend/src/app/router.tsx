@@ -46,6 +46,7 @@ export const router = createBrowserRouter([
         element: <ProtectedRoute />,
         children: [
           { path: '/feed', lazy: page(() => import('../features/social/pages/feed-page'), 'FeedPage') },
+          { path: '/notificacoes', lazy: page(() => import('../features/notifications/pages/notifications-page'), 'NotificationsPage') },
           { path: '/pedidos', lazy: page(() => import('../features/social/pages/follow-requests-page'), 'FollowRequestsPage') },
           { path: '/conta', lazy: page(() => import('../features/profile/pages/account-page'), 'AccountPage') },
           {

@@ -116,4 +116,16 @@ describe('Perfil privado (e2e)', () => {
     await get(`/users/${dona.username}/favorites`, estranha).expect(200);
     await get(`/users/${dona.username}/favorites`).expect(200);
   });
+
+  it('a pessoa pode tirar um seguidor já aprovado, que deixa de ver o conteúdo', async () => {
+    await request(server()).patch(`${API}/users/me`).set(dona.auth).send({ isPrivate: true }).expect(200);
+    // A estranha já virou seguidora quando o perfil foi aberto, no teste anterior.
+    await get(`/users/${dona.username}/favorites`, estranha).expect(200);
+
+    await request(server()).delete(`${API}/followers/${estranha.username}`).expect(401);
+    await request(server()).delete(`${API}/followers/${estranha.username}`).set(dona.auth).expect(204);
+    await request(server()).delete(`${API}/followers/${estranha.username}`).set(dona.auth).expect(204);
+    await get(`/users/${dona.username}/favorites`, estranha).expect(403);
+    expect((await get(`/users/${dona.username}/follows`).expect(200)).body.followers).toBe(1);
+  });
 });

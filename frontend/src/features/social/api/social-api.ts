@@ -98,6 +98,8 @@ export const getFeed = (before?: string) =>
 
 export const getSuggestions = (limit = 6) => apiFetch<Suggestion[]>(`/feed/suggestions?limit=${limit}`)
 
+export const removeFollower = (username: string) =>
+  apiFetch<void>(`/followers/${encodeURIComponent(username)}`, { method: 'DELETE' })
 export const listFollowRequests = () => apiFetch<FollowRequest[]>('/follow-requests')
 export const getFollowRequestCount = () => apiFetch<{ count: number }>('/follow-requests/count')
 export const acceptFollowRequest = (username: string) =>

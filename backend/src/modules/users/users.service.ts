@@ -61,11 +61,28 @@ export class UsersService {
       return update;
     }
     // Ao abrir o perfil, não há mais o que aprovar: os pedidos que esperavam viram seguidores.
+    const pending = await this.prisma.follow.findMany({
+      where: { followedId: userId, status: 'PENDING' },
+      select: { followerId: true },
+    });
     const [user] = await this.prisma.$transaction([
       update,
       this.prisma.follow.updateMany({
         where: { followedId: userId, status: 'PENDING' },
         data: { status: 'ACCEPTED' },
+      }),
+      // Os avisos de "pedido" viram "novo seguidor", e quem pediu é avisada da aprovação.
+      this.prisma.notification.updateMany({
+        where: { userId, type: 'FOLLOW_REQUEST' },
+        data: { type: 'NEW_FOLLOWER' },
+      }),
+      this.prisma.notification.createMany({
+        data: pending.map((row) => ({
+          userId: row.followerId,
+          actorId: userId,
+          type: 'REQUEST_ACCEPTED' as const,
+        })),
+        skipDuplicates: true,
       }),
     ]);
     return user;

@@ -1,3 +1,4 @@
+import { NotificationsLink } from '../../features/notifications/components/notifications-link'
 import { useQueryClient } from '@tanstack/react-query'
 import { useState } from 'react'
 import { Link, NavLink, useNavigate } from 'react-router'
@@ -145,6 +146,7 @@ function AccountLinks({ onNavigate }: { onNavigate: () => void }) {
       <NavLink to="/feed" className={navLinkClass} onClick={onNavigate}>
         Feed
       </NavLink>
+      <NotificationsLink className={navLinkClass} onClick={onNavigate} />
       <NavLink to={`/u/${session.user.username}`} className={navLinkClass} onClick={onNavigate}>
         {session.user.displayName}
       </NavLink>

@@ -48,7 +48,13 @@ function setup() {
     },
   };
   const images = { toSet: () => null };
-  return { service: new FollowsService(prisma as never, images as never), follows, users };
+  const calls: string[] = [];
+  const notifications = {
+    notify: (userId: string, actorId: string, type: string) => Promise.resolve(void calls.push(`notify ${type} ${actorId}->${userId}`)),
+    clearFollow: (followerId: string, followedId: string) => Promise.resolve(void calls.push(`clear ${followerId}->${followedId}`)),
+    requestAccepted: (ownerId: string, requesterId: string) => Promise.resolve(void calls.push(`accepted ${ownerId} ${requesterId}`)),
+  };
+  return { service: new FollowsService(prisma as never, images as never, notifications as never), follows, users, calls };
 }
 
 describe('FollowsService', () => {
@@ -88,11 +94,20 @@ describe('FollowsService', () => {
     expect((await service.following('ana')).map((user) => user.username)).toEqual(['bia']);
   });
 
+  it('avisa quem é seguida só na primeira vez, e apaga os avisos ao deixar de seguir', async () => {
+    const { service, calls } = setup();
+    await service.follow(me, 'bia');
+    await service.follow(me, 'bia');
+    expect(calls).toEqual(['notify NEW_FOLLOWER u1->u2']);
+    await service.unfollow(me, 'bia');
+    expect(calls).toContain('clear u1->u2');
+  });
+
   describe('perfil privado', () => {
     const bia = { id: 'u2', username: 'bia' } as AuthUser;
 
     it('seguir vira um pedido, que não conta como seguidor até ser aprovado', async () => {
-      const { service, users } = setup();
+      const { service, users, calls } = setup();
       users['bia']!.isPrivate = true;
 
       expect(await service.follow(me, 'bia')).toEqual({ following: false, requested: true });
@@ -103,7 +118,9 @@ describe('FollowsService', () => {
       expect(await service.requestCount(bia)).toEqual({ count: 1 });
       expect((await service.requests(bia)).map((r) => r.user.username)).toEqual(['ana']);
 
+      expect(calls).toEqual(['notify FOLLOW_REQUEST u1->u2']);
       await service.accept(bia, 'ana');
+      expect(calls).toContain('accepted u2 u1');
       expect(await service.state(me, 'bia')).toEqual({ following: true, requested: false });
       expect(await service.counts('bia')).toEqual({ followers: 1, following: 0 });
       expect(await service.requestCount(bia)).toEqual({ count: 0 });

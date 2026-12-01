@@ -1,4 +1,4 @@
-import { fireEvent, screen } from '@testing-library/react'
+import { fireEvent, screen, waitFor } from '@testing-library/react'
 import { describe, expect, it } from 'vitest'
 import { endSession, sessionStore, startSession } from '../../lib/session'
 import { mockApi, renderWithProviders, sessionFor, testUser } from '../../test/helpers'
@@ -108,7 +108,10 @@ describe('SiteHeader', () => {
 
   it('mostra o perfil de quem está logado e encerra a sessão ao sair', async () => {
     startSession(sessionFor())
-    const fetchMock = mockApi({ 'POST /auth/logout': { status: 204 } })
+    const fetchMock = mockApi({
+      'POST /auth/logout': { status: 204 },
+      'GET /notifications/unread-count': { status: 200, body: { count: 0 } },
+    })
     renderHeader()
 
     expect(screen.getByRole('link', { name: 'Marina F.' })).toHaveAttribute('href', '/u/marina.fz')
@@ -117,9 +120,20 @@ describe('SiteHeader', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Sair' }))
 
     expect(await screen.findByRole('link', { name: 'Entrar' })).toBeInTheDocument()
-    expect(fetchMock).toHaveBeenCalledTimes(1)
+    expect(fetchMock.mock.calls.filter(([, init]) => init?.method === 'POST')).toHaveLength(1)
     expect(sessionStore.getState()).toEqual({ status: 'anonymous' })
   })
+  it('mostra os avisos de quem está logado, com o número de novos', async () => {
+    startSession(sessionFor())
+    mockApi({ 'GET /notifications/unread-count': { status: 200, body: { count: 3 } } })
+    renderHeader()
+
+    const link = await screen.findByRole('link', { name: /Avisos/ })
+    expect(link).toHaveAttribute('href', '/notificacoes')
+    await waitFor(() => expect(link).toHaveTextContent('3'))
+    expect(link).toHaveTextContent('3 novos')
+  })
+
   it('o cabeçalho fica fixo no topo, descendo junto com a tela', () => {
     renderWithProviders(<SiteHeader />)
 

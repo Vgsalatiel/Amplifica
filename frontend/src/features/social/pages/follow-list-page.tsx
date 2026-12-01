@@ -2,8 +2,10 @@ import { Link, useParams } from 'react-router'
 import { ApiError } from '../../../lib/http'
 import { Container } from '../../../components/layout/container'
 import { useDocumentTitle } from '../../../hooks/use-document-title'
+import { Button } from '../../../components/ui/button'
+import { useSession } from '../../auth/hooks/use-session'
 import { PersonRow } from '../components/person'
-import { useFollowList } from '../hooks/use-social'
+import { useFollowList, useRemoveFollower } from '../hooks/use-social'
 
 const TEXT = {
   followers: { title: 'Seguidores', empty: 'ainda não tem seguidores.' },
@@ -15,6 +17,10 @@ export function FollowListPage({ kind }: { kind: 'followers' | 'following' }) {
   const { username = '' } = useParams()
   useDocumentTitle(`${TEXT[kind].title} de @${username}`)
   const list = useFollowList(kind, username)
+  const session = useSession()
+  const remove = useRemoveFollower()
+  // Só quem é a dona do perfil tira seguidores.
+  const canRemove = kind === 'followers' && session.status === 'authenticated' && session.user.username === username
 
   return (
     <Container className="pt-10 md:pt-16">
@@ -40,11 +46,26 @@ export function FollowListPage({ kind }: { kind: 'followers' | 'following' }) {
       ) : (
         <ul className="mt-8 max-w-xl divide-y divide-rule border-y border-rule">
           {list.data.map((person) => (
-            <li key={person.username}>
+            <li key={person.username} className="flex items-center justify-between gap-4">
               <PersonRow person={person} />
+              {canRemove && (
+                <Button
+                  type="button"
+                  variant="secondary"
+                  disabled={remove.isPending}
+                  onClick={() => remove.mutate(person.username)}
+                >
+                  Remover<span className="sr-only"> @{person.username} dos seus seguidores</span>
+                </Button>
+              )}
             </li>
           ))}
         </ul>
+      )}
+      {remove.isError && (
+        <p role="alert" className="mt-4 text-danger">
+          Não foi possível remover. Tente de novo.
+        </p>
       )}
     </Container>
   )

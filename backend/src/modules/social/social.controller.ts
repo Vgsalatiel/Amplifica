@@ -148,6 +148,24 @@ export class FollowRequestsController {
   }
 }
 
+/** Tirar alguém dos seus seguidores. */
+@Controller('followers')
+export class FollowersController {
+  constructor(private readonly follows: FollowsService) {}
+
+  @Can.Anyone()
+  @UseGuards(UserThrottlerGuard)
+  @Throttle(WRITE_LIMIT)
+  @HttpCode(204)
+  @Delete(':username')
+  remove(
+    @CurrentUser() user: AuthUser,
+    @Param('username') username: string,
+  ): Promise<void> {
+    return this.follows.removeFollower(user, username);
+  }
+}
+
 /** O feed de atividade de quem a pessoa segue. */
 @Controller('feed')
 export class FeedController {

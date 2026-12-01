@@ -2,6 +2,7 @@ import { Module } from '@nestjs/common';
 import { ThrottlerModule } from '@nestjs/throttler';
 import { ArtistsModule } from '../artists/artists.module.js';
 import { UserThrottlerGuard } from '../reviews/user-throttler.guard.js';
+import { NotificationsModule } from '../notifications/notifications.module.js';
 import { FeedService } from './feed.service.js';
 import { FollowsService } from './follows.service.js';
 import { SuggestionsService } from './suggestions.service.js';
@@ -10,11 +11,13 @@ import {
   FollowController,
   FollowListsController,
   FollowRequestsController,
+  FollowersController,
 } from './social.controller.js';
 import { ProfileAccessModule } from '../profile-access/profile-access.module.js';
 
 @Module({
   imports: [
+    NotificationsModule,
     ProfileAccessModule,
     ArtistsModule,
     ThrottlerModule.forRoot({
@@ -26,6 +29,7 @@ import { ProfileAccessModule } from '../profile-access/profile-access.module.js'
     FollowController,
     FollowListsController,
     FollowRequestsController,
+    FollowersController,
     FeedController,
   ],
   providers: [FollowsService, FeedService, SuggestionsService, UserThrottlerGuard],

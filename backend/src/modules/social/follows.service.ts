@@ -7,6 +7,7 @@ import {
 import { apiError } from '../../common/api-error.js';
 import { PrismaService } from '../../prisma/prisma.service.js';
 import { ImagesService } from '../images/images.service.js';
+import { NotificationsService } from '../notifications/notifications.service.js';
 import {
   toPublicUser,
   type AuthUser,
@@ -47,6 +48,7 @@ export class FollowsService {
   constructor(
     private readonly prisma: PrismaService,
     private readonly images: ImagesService,
+    private readonly notifications: NotificationsService,
   ) {}
 
   private async findUser(username: string) {
@@ -116,6 +118,11 @@ export class FollowsService {
       ],
       skipDuplicates: true,
     });
+    await this.notifications.notify(
+      target.id,
+      me.id,
+      target.isPrivate ? 'FOLLOW_REQUEST' : 'NEW_FOLLOWER',
+    );
     return { following: !target.isPrivate, requested: target.isPrivate };
   }
 
@@ -125,6 +132,7 @@ export class FollowsService {
     await this.prisma.follow.deleteMany({
       where: { followerId: me.id, followedId: target.id },
     });
+    await this.notifications.clearFollow(me.id, target.id);
   }
 
   /** Quantos seguem e quantos esta pessoa segue. Público, como o perfil. */
@@ -203,6 +211,9 @@ export class FollowsService {
       },
       data: { status: 'ACCEPTED' },
     });
+    if (result.count > 0) {
+      await this.notifications.requestAccepted(me.id, requester.id);
+    }
     if (result.count === 0) {
       const already = await this.prisma.follow.findFirst({
         where: { followerId: requester.id, followedId: me.id },
@@ -217,11 +228,17 @@ export class FollowsService {
     }
   }
 
-  /** Recusa o pedido de `username`, ou tira a pessoa dos seus seguidores. */
+  /** Recusa o pedido de `username`. */
   async decline(me: AuthUser, username: string): Promise<void> {
+    await this.removeFollower(me, username);
+  }
+
+  /** Tira `username` dos seus seguidores (ou recusa o pedido dela). A pessoa não é avisada. */
+  async removeFollower(me: AuthUser, username: string): Promise<void> {
     const requester = await this.findUser(username);
     await this.prisma.follow.deleteMany({
       where: { followerId: requester.id, followedId: me.id },
     });
+    await this.notifications.clearFollow(requester.id, me.id);
   }
 }

@@ -1,6 +1,7 @@
-import { screen, within } from '@testing-library/react'
+import { fireEvent, screen, waitFor, within } from '@testing-library/react'
 import { describe, expect, it } from 'vitest'
-import { mockApi, renderRoutes } from '../../../test/helpers'
+import { endSession, startSession } from '../../../lib/session'
+import { mockApi, renderRoutes, sessionFor, testUser } from '../../../test/helpers'
 import { FollowersPage, FollowingPage } from './follow-list-page'
 
 const person = (username: string, displayName: string) => ({ username, displayName, bio: null, avatar: null, createdAt: '2026-01-01T00:00:00.000Z' })
@@ -33,5 +34,29 @@ describe('listas de seguidores e de seguindo', () => {
     renderRoutes(routes, '/u/nada/seguidores')
 
     expect(await screen.findByRole('alert')).toHaveTextContent('Não foi possível carregar a lista')
+  })
+  it('na própria lista de seguidores, dá para remover alguém; na dos outros, não', async () => {
+    endSession()
+    startSession(sessionFor())
+    const mine = testUser.username
+    const fetchMock = mockApi({
+      [`GET /users/${mine}/followers`]: [
+        { status: 200, body: [person('ana', 'Ana'), person('cris', 'Cris')] },
+        { status: 200, body: [person('cris', 'Cris')] },
+      ],
+      'DELETE /followers/ana': { status: 204 },
+      'GET /users/bia/followers': { status: 200, body: [person('ana', 'Ana')] },
+    })
+    const { unmount } = renderRoutes(routes, `/u/${mine}/seguidores`)
+
+    fireEvent.click(await screen.findByRole('button', { name: /Remover.*ana/ }))
+    await waitFor(() => expect(screen.queryByText('@ana')).not.toBeInTheDocument())
+    expect(screen.getByText('@cris')).toBeInTheDocument()
+    expect(fetchMock.mock.calls.some(([url, init]) => String(url).endsWith('/followers/ana') && init?.method === 'DELETE')).toBe(true)
+    unmount()
+
+    renderRoutes(routes, '/u/bia/seguidores')
+    expect(await screen.findByText('@ana')).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: /Remover/ })).not.toBeInTheDocument()
   })
 })

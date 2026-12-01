@@ -6,6 +6,7 @@ import {
   followUser,
   getFollowRequestCount,
   listFollowRequests,
+  removeFollower,
   getFeed,
   getFollowCounts,
   getFollowState,
@@ -125,6 +126,18 @@ export function useAnswerFollowRequest() {
       accept ? acceptFollowRequest(username) : declineFollowRequest(username),
     onSettled: () => {
       void queryClient.invalidateQueries({ queryKey: ['follow-requests'] })
+      void queryClient.invalidateQueries({ queryKey: ['follow-counts'] })
+      void queryClient.invalidateQueries({ queryKey: ['follow-list'] })
+    },
+  })
+}
+
+/** Tirar alguém dos seus seguidores: as listas e os números se refazem. */
+export function useRemoveFollower() {
+  const queryClient = useQueryClient()
+  return useMutation({
+    mutationFn: removeFollower,
+    onSettled: () => {
       void queryClient.invalidateQueries({ queryKey: ['follow-counts'] })
       void queryClient.invalidateQueries({ queryKey: ['follow-list'] })
     },
