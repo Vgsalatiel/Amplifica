@@ -1,0 +1,769 @@
+{
+  "generatedAt": "2026-12-02T13:12:59.834Z",
+  "source": "MusicBrainz (dados principais em CC0)",
+  "artist": {
+    "mbid": "a0ecfe6b-1035-4d0a-b8c8-c75872139151",
+    "name": "Ling tosite sigure",
+    "slug": "ling-tosite-sigure",
+    "type": "BAND",
+    "country": "JP",
+    "city": "Saitama",
+    "formedYear": 2002,
+    "disbandedYear": null,
+    "bio": null,
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/artist/a0ecfe6b-1035-4d0a-b8c8-c75872139151"
+      }
+    ],
+    "genres": [
+      "alternative-rock",
+      "post-hardcore"
+    ]
+  },
+  "releases": [
+    {
+      "mbid": "14b34341-773c-4645-847d-4ea14148261c",
+      "releaseMbid": "00b6d249-d78f-42eb-8dee-c71d81a357e6",
+      "title": "#1",
+      "type": "EP",
+      "releaseDate": "2002",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/14b34341-773c-4645-847d-4ea14148261c/front-1200",
+      "tracks": [
+        {
+          "title": "鮮やかな殺人",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 293000
+        },
+        {
+          "title": "Ling",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 545000
+        },
+        {
+          "title": "TK In The 夕景",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 274000
+        }
+      ]
+    },
+    {
+      "mbid": "51e44ba5-580e-47ab-94c4-29d0a51274cb",
+      "releaseMbid": "951344a1-e914-463f-b2e7-14cd8423b127",
+      "title": "#2",
+      "type": "EP",
+      "releaseDate": "2003-09-04",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/51e44ba5-580e-47ab-94c4-29d0a51274cb/front-1200",
+      "tracks": [
+        {
+          "title": "サスライのR&B",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": null
+        },
+        {
+          "title": "侍・斬像・君ワラウ",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": null
+        },
+        {
+          "title": "Undercover Suicide",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": null
+        },
+        {
+          "title": "Ling",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": null
+        }
+      ]
+    },
+    {
+      "mbid": "f556ce7e-3a59-4072-bfeb-149b1c1bfcb5",
+      "releaseMbid": "72d821e3-4409-4d79-a53f-80fce131f55a",
+      "title": "鮮やかな殺人",
+      "type": "EP",
+      "releaseDate": "2004",
+      "description": null,
+      "coverUrl": null,
+      "tracks": [
+        {
+          "title": "鮮やかな殺人",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 292000
+        },
+        {
+          "title": "TK in the 夕景",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 274000
+        }
+      ]
+    },
+    {
+      "mbid": "f79ec197-5578-4e04-ba55-7bbef28a5d1f",
+      "releaseMbid": "9f3502ce-dad1-46eb-a22d-727bcd4739e0",
+      "title": "#3",
+      "type": "EP",
+      "releaseDate": "2004-03-21",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/f79ec197-5578-4e04-ba55-7bbef28a5d1f/front-1200",
+      "tracks": [
+        {
+          "title": "テレキャスターの真実",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": null
+        },
+        {
+          "title": "赤い誘惑",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": null
+        },
+        {
+          "title": "セルジオ越後",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": null
+        },
+        {
+          "title": "傍観",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": null
+        }
+      ]
+    },
+    {
+      "mbid": "e6c84ed0-a30a-424a-8597-ccfc190ad0f6",
+      "releaseMbid": "5fbf05a1-9734-456a-a824-e9904e588a27",
+      "title": "として",
+      "type": "EP",
+      "releaseDate": "2005",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/e6c84ed0-a30a-424a-8597-ccfc190ad0f6/front-1200",
+      "tracks": [
+        {
+          "title": "鮮やかな殺人",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": null
+        },
+        {
+          "title": "TK in the 夕景",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": null
+        },
+        {
+          "title": "セルジオ越後（4/22 at 高崎フリーズ）",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 510000
+        }
+      ]
+    },
+    {
+      "mbid": "ce8ffe39-0b0d-348c-a607-d40108725cf8",
+      "releaseMbid": "20bbda76-3020-4d09-8434-32dbb4931779",
+      "title": "#4",
+      "type": "ALBUM",
+      "releaseDate": "2005-11-09",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/ce8ffe39-0b0d-348c-a607-d40108725cf8/front-1200",
+      "tracks": [
+        {
+          "title": "鮮やかな殺人",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 285000
+        },
+        {
+          "title": "テレキャスターの真実",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 206000
+        },
+        {
+          "title": "Sadistic Summer",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 266000
+        },
+        {
+          "title": "ターボチャージャーON",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 317000
+        },
+        {
+          "title": "Acoustic",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 238000
+        },
+        {
+          "title": "O.F.T",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 291000
+        },
+        {
+          "title": "CRAZY感情STYLE",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 300000
+        },
+        {
+          "title": "トルネードG",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 193000
+        },
+        {
+          "title": "傍観",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 380000
+        },
+        {
+          "title": "TK in the 夕景",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 262000
+        }
+      ]
+    },
+    {
+      "mbid": "088f7862-8e16-3ff4-b0da-7625da5b8451",
+      "releaseMbid": "e9c2f087-f323-4257-8186-c374932cccd5",
+      "title": "Feeling your UFO",
+      "type": "EP",
+      "releaseDate": "2006-07-19",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/088f7862-8e16-3ff4-b0da-7625da5b8451/front-1200",
+      "tracks": [
+        {
+          "title": "想像のSecurity",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 211000
+        },
+        {
+          "title": "感覚UFO",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 280000
+        },
+        {
+          "title": "秋の気配のアルペジオ",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 214000
+        },
+        {
+          "title": "ラストダンスレボリューション",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 266000
+        },
+        {
+          "title": "Sergio Echigo",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 401000
+        }
+      ]
+    },
+    {
+      "mbid": "20a34d0d-43c8-3a0b-8d58-1635db0c889d",
+      "releaseMbid": "6308416e-2d30-4abf-8242-f859272c8e71",
+      "title": "Inspiration is DEAD",
+      "type": "ALBUM",
+      "releaseDate": "2007-08-22",
+      "description": null,
+      "coverUrl": null,
+      "tracks": [
+        {
+          "title": "nakano kill you",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 190000
+        },
+        {
+          "title": "COOL J",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 236000
+        },
+        {
+          "title": "DISCO FLIGHT",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 269000
+        },
+        {
+          "title": "knife vacation",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 241000
+        },
+        {
+          "title": "am3:45",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 392000
+        },
+        {
+          "title": "赤い誘惑",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 287000
+        },
+        {
+          "title": "1/fの感触",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 285000
+        },
+        {
+          "title": "i not crazy am you are",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 280000
+        },
+        {
+          "title": "夕景の記憶",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 370000
+        }
+      ]
+    },
+    {
+      "mbid": "839d1da6-4115-49ae-91f2-282b4eecf471",
+      "releaseMbid": "36680ad6-a047-423a-b06b-d6723a3dc56f",
+      "title": "just A moment",
+      "type": "ALBUM",
+      "releaseDate": "2009-05-13",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/839d1da6-4115-49ae-91f2-282b4eecf471/front-1200",
+      "tracks": [
+        {
+          "title": "ハカイヨノユメ",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 276893
+        },
+        {
+          "title": "Hysteric phase show",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 215413
+        },
+        {
+          "title": "Tremolo+A",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 236053
+        },
+        {
+          "title": "JPOP Xfile",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 240946
+        },
+        {
+          "title": "a 7days wonder",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 279506
+        },
+        {
+          "title": "a over die",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 232546
+        },
+        {
+          "title": "Telecastic fake show",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 267906
+        },
+        {
+          "title": "seacret cm",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 245866
+        },
+        {
+          "title": "moment A rhythm (short ver.)",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 436693
+        },
+        {
+          "title": "mib126",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 322173
+        }
+      ]
+    },
+    {
+      "mbid": "5bad8d10-be5d-43a0-ba21-46194c2c739c",
+      "releaseMbid": "a7b8dbf2-0b24-4abd-80b0-55fb5954c899",
+      "title": "still a Sigure virgin?",
+      "type": "ALBUM",
+      "releaseDate": "2010-09-22",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/5bad8d10-be5d-43a0-ba21-46194c2c739c/front-1200",
+      "tracks": [
+        {
+          "title": "I was music",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 189000
+        },
+        {
+          "title": "シークレットG",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 251000
+        },
+        {
+          "title": "シャンディ",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 271000
+        },
+        {
+          "title": "this is is this?",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 262000
+        },
+        {
+          "title": "a symmetry",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 291000
+        },
+        {
+          "title": "eF",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 288000
+        },
+        {
+          "title": "Can you kill a secret?",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 189000
+        },
+        {
+          "title": "replica",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 250000
+        },
+        {
+          "title": "illusion is mine",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 243000
+        }
+      ]
+    },
+    {
+      "mbid": "486d289e-c52c-46b8-9865-1e959b0a4d07",
+      "releaseMbid": "9c89e1ac-5a34-4a0c-be2d-da697f9f3d25",
+      "title": "i’mperfect",
+      "type": "ALBUM",
+      "releaseDate": "2013-04-10",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/486d289e-c52c-46b8-9865-1e959b0a4d07/front-1200",
+      "tracks": [
+        {
+          "title": "Beautiful Circus",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 196000
+        },
+        {
+          "title": "abnormalize",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 216000
+        },
+        {
+          "title": "Metamorphose",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 206000
+        },
+        {
+          "title": "Filmsick Mystery",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 223000
+        },
+        {
+          "title": "Sitai miss me",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 240000
+        },
+        {
+          "title": "make up syndrome (album mix)",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 242000
+        },
+        {
+          "title": "MONSTER",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 220000
+        },
+        {
+          "title": "キミトオク",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 294000
+        },
+        {
+          "title": "Missing ling",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 414000
+        }
+      ]
+    },
+    {
+      "mbid": "9aded9ce-df64-4535-92e6-6587383d2245",
+      "releaseMbid": "7954f35f-ecca-436b-ad7f-5ed417b75635",
+      "title": "es or s",
+      "type": "EP",
+      "releaseDate": "2015-09-02",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/9aded9ce-df64-4535-92e6-6587383d2245/front-1200",
+      "tracks": [
+        {
+          "title": "SOSOS",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 215000
+        },
+        {
+          "title": "Mirror Frustration",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 223000
+        },
+        {
+          "title": "Karma Siren",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 253000
+        },
+        {
+          "title": "Tornado Mystery",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 240000
+        },
+        {
+          "title": "end roll fiction",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 276000
+        }
+      ]
+    },
+    {
+      "mbid": "da4ab79c-7ae2-4b3f-8f4a-4873dbf2d2d3",
+      "releaseMbid": "5a3d0f90-bf63-483f-94e7-a4a86b90a80c",
+      "title": "#5",
+      "type": "ALBUM",
+      "releaseDate": "2018-02-14",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/da4ab79c-7ae2-4b3f-8f4a-4873dbf2d2d3/front-1200",
+      "tracks": [
+        {
+          "title": "Ultra Overcorrection",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 284013
+        },
+        {
+          "title": "Chocolate Passion",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 256733
+        },
+        {
+          "title": "Tornado Minority",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 277746
+        },
+        {
+          "title": "Who's WhoFO",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 297840
+        },
+        {
+          "title": "EneMe",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 297466
+        },
+        {
+          "title": "ten to ten",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 331066
+        },
+        {
+          "title": "Serial Number Of Turbo",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 258506
+        },
+        {
+          "title": "DIE meets HARD",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 245880
+        },
+        {
+          "title": "High Energy Vacuum",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 233026
+        },
+        {
+          "title": "#5",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 336186
+        }
+      ]
+    },
+    {
+      "mbid": "92d2e6f5-a333-4a14-a58a-2d5a65a0ba91",
+      "releaseMbid": "68ddcd30-4b8a-4e2a-8045-aa6a3ff60497",
+      "title": "last aurorally",
+      "type": "ALBUM",
+      "releaseDate": "2023-04-12",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/92d2e6f5-a333-4a14-a58a-2d5a65a0ba91/front-1200",
+      "tracks": [
+        {
+          "title": "Super Sonic Aurorally",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 220066
+        },
+        {
+          "title": "竜巻いて鮮脳",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 225720
+        },
+        {
+          "title": "Marvelous Persona",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 256278
+        },
+        {
+          "title": "laser beamer",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 264493
+        },
+        {
+          "title": "self‐hacking",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 303253
+        },
+        {
+          "title": "アレキシサイミアスペア",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 325693
+        },
+        {
+          "title": "Neighbormind",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 245360
+        },
+        {
+          "title": "Perfake Perfect",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 281720
+        },
+        {
+          "title": "滅亡craft",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 441666
+        }
+      ]
+    },
+    {
+      "mbid": "ce4138cc-50a1-49f7-9f63-59fa4beb1842",
+      "releaseMbid": "37fb818f-cfda-4299-87d2-445c8aa0c688",
+      "title": "Lost God of SASORI",
+      "type": "EP",
+      "releaseDate": "2025-10-22",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/ce4138cc-50a1-49f7-9f63-59fa4beb1842/front-1200",
+      "tracks": [
+        {
+          "title": "Loo% Who%",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 248876
+        },
+        {
+          "title": "Sα.SO.RI.",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 182676
+        },
+        {
+          "title": "sick mind B rain",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 292208
+        },
+        {
+          "title": "Black Sparkle",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 268181
+        }
+      ]
+    }
+  ],
+  "pending": []
+}

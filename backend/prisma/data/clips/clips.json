@@ -1572,6 +1572,20 @@
       "channelName": "Equal Vision Records",
       "artist": "bane",
       "catalog": true
+    },
+    {
+      "youtubeId": "Ms3SpSn7gxY",
+      "title": "凛として時雨 『Loo% Who%』 Music Video（TVアニメ「グノーシア」 EDテーマ）",
+      "channelName": "凛として時雨 / TK",
+      "artist": "ling-tosite-sigure",
+      "catalog": true
+    },
+    {
+      "youtubeId": "UR06fRNwwTA",
+      "title": "Esprit D'Air『LIKE A PHOENIX』公式MV",
+      "channelName": "Esprit D'Air",
+      "artist": "esprit-d-air",
+      "catalog": true
     }
   ]
 }

@@ -1,0 +1,435 @@
+{
+  "generatedAt": "2026-12-02T13:13:35.024Z",
+  "source": "MusicBrainz (dados principais em CC0)",
+  "artist": {
+    "mbid": "04f86d4a-67af-4eb5-b988-e284a276fddb",
+    "name": "Esprit D’Air",
+    "slug": "esprit-d-air",
+    "type": "BAND",
+    "country": "JP",
+    "city": "London",
+    "formedYear": 2010,
+    "disbandedYear": null,
+    "bio": null,
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/artist/04f86d4a-67af-4eb5-b988-e284a276fddb"
+      }
+    ],
+    "genres": [
+      "metalcore"
+    ]
+  },
+  "releases": [
+    {
+      "mbid": "5764d5b8-0297-4aa7-b7bb-fafbfa4e21be",
+      "releaseMbid": "bf6a59c4-cbcb-4792-870c-7dd4da69405b",
+      "title": "出逢い",
+      "type": "EP",
+      "releaseDate": "2010-10-29",
+      "description": null,
+      "coverUrl": null,
+      "tracks": [
+        {
+          "title": "Shizuku",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 240240
+        },
+        {
+          "title": "Grudge",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 237467
+        },
+        {
+          "title": "出逢い",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 348056
+        }
+      ]
+    },
+    {
+      "mbid": "f11a0754-5809-4623-a9af-f58a303b8157",
+      "releaseMbid": "79a0a5b9-9d8c-4d8f-90f2-9a3e1d610364",
+      "title": "The Hunter",
+      "type": "EP",
+      "releaseDate": "2012-02-29",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/f11a0754-5809-4623-a9af-f58a303b8157/front-1200",
+      "tracks": [
+        {
+          "title": "The Hunter",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 365000
+        },
+        {
+          "title": "光の矢",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 372000
+        },
+        {
+          "title": "The Hunter ~Reprise~",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 202000
+        },
+        {
+          "title": "The Hunter ~Radio Edit~",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 260000
+        },
+        {
+          "title": "The Hunter ~Instrumental~",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 365000
+        }
+      ]
+    },
+    {
+      "mbid": "51e1696e-a05b-4b07-9593-fa612320d558",
+      "releaseMbid": "a95206b2-a269-478f-9a8c-5e648347fde0",
+      "title": "Constellations",
+      "type": "ALBUM",
+      "releaseDate": "2017-07-07",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/51e1696e-a05b-4b07-9593-fa612320d558/front-1200",
+      "tracks": [
+        {
+          "title": "Ignition",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 243000
+        },
+        {
+          "title": "Rebirth",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 312000
+        },
+        {
+          "title": "Guiding Light",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 229000
+        },
+        {
+          "title": "The Hunter",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 370000
+        },
+        {
+          "title": "Starstorm",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 218000
+        },
+        {
+          "title": "The Awakening",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 235000
+        },
+        {
+          "title": "Reminisce",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 286000
+        },
+        {
+          "title": "Versus",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 312000
+        }
+      ]
+    },
+    {
+      "mbid": "2a38b4ea-6a68-44d7-a2de-6df57a8300c1",
+      "releaseMbid": "af7d2cfd-1657-4789-9457-4d53152a8219",
+      "title": "Oceans",
+      "type": "ALBUM",
+      "releaseDate": "2022-02-18",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/2a38b4ea-6a68-44d7-a2de-6df57a8300c1/front-1200",
+      "tracks": [
+        {
+          "title": "Into the Oceans",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 105303
+        },
+        {
+          "title": "津波",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 169626
+        },
+        {
+          "title": "Leviathan",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 289646
+        },
+        {
+          "title": "Ocean's Call",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 175945
+        },
+        {
+          "title": "The Abyss",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 202702
+        },
+        {
+          "title": "Dead Zone",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 224560
+        },
+        {
+          "title": "Nebulae",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 178391
+        },
+        {
+          "title": "Amethyst (アルバム・バージョン)",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 264904
+        },
+        {
+          "title": "双方ライアー",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 238073
+        },
+        {
+          "title": "漣",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 268257
+        },
+        {
+          "title": "Guiding Light (Reimagined)",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 225000
+        },
+        {
+          "title": "Calling You",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 192272
+        },
+        {
+          "title": "Distant Waves",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 132909
+        },
+        {
+          "title": "Glaciers",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 352328
+        },
+        {
+          "title": "Moonlight Tides",
+          "discNumber": 1,
+          "position": 15,
+          "durationMs": 129304
+        },
+        {
+          "title": "出逢い (オーケストラ・ミックス)",
+          "discNumber": 1,
+          "position": 16,
+          "durationMs": 350860
+        }
+      ]
+    },
+    {
+      "mbid": "7660ccca-0286-4ba0-a74c-49d3ab86355b",
+      "releaseMbid": "ce085fac-9faa-4296-adc9-2127581e4510",
+      "title": "Seasons",
+      "type": "ALBUM",
+      "releaseDate": "2024-11-08",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/7660ccca-0286-4ba0-a74c-49d3ab86355b/front-1200",
+      "tracks": [
+        {
+          "title": "雫 ('Shizuku')",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 263537
+        },
+        {
+          "title": "Grudge",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 264000
+        },
+        {
+          "title": "Reminisce - 2024 Version",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 274286
+        },
+        {
+          "title": "アイレ ('Aire')",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 255523
+        },
+        {
+          "title": "As if in a dream",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 323497
+        },
+        {
+          "title": "Serafine - 2024 Version",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 321652
+        },
+        {
+          "title": "Glamorous Sky",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 240177
+        },
+        {
+          "title": "Perfect World",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 255500
+        },
+        {
+          "title": "Glaciers - Orchestral Version",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 266667
+        },
+        {
+          "title": "Guiding Light - SlYder Remix",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 211575
+        },
+        {
+          "title": "アイレ ('Aire') - Acoustic Version",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 255523
+        },
+        {
+          "title": "雫 ('Shizuku') - Remix",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 214507
+        },
+        {
+          "title": "The Trooper",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 251662
+        }
+      ]
+    },
+    {
+      "mbid": "fa4c7bef-1401-4e66-bd82-841ae468a198",
+      "releaseMbid": "12e8c9a2-b505-43a0-aeaa-5023e00d235b",
+      "title": "Aeons",
+      "type": "ALBUM",
+      "releaseDate": "2025-11-07",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/fa4c7bef-1401-4e66-bd82-841ae468a198/front-1200",
+      "tracks": [
+        {
+          "title": "Tempus",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 65000
+        },
+        {
+          "title": "Chronos",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 200000
+        },
+        {
+          "title": "Shadow of Time",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 190000
+        },
+        {
+          "title": "Quetzalcoatl",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 237000
+        },
+        {
+          "title": "Silver Leaf",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 235000
+        },
+        {
+          "title": "Stardust",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 282000
+        },
+        {
+          "title": "Machina",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 60000
+        },
+        {
+          "title": "Lost Horizon",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 143000
+        },
+        {
+          "title": "Broken Mirror",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 168000
+        },
+        {
+          "title": "Zetsubou no Hikari",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 146000
+        },
+        {
+          "title": "Like a Phoenix",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 217000
+        },
+        {
+          "title": "Habatake",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 205000
+        }
+      ]
+    }
+  ],
+  "pending": []
+}
