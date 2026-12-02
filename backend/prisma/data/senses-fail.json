@@ -1,0 +1,884 @@
+{
+  "generatedAt": "2026-12-02T12:00:18.471Z",
+  "source": "MusicBrainz (dados principais em CC0)",
+  "artist": {
+    "mbid": "b4946461-dacb-4aa9-a77c-7b3231317794",
+    "name": "Senses Fail",
+    "slug": "senses-fail",
+    "type": "BAND",
+    "country": "US",
+    "city": "Ridgewood",
+    "formedYear": 2001,
+    "disbandedYear": null,
+    "bio": null,
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/artist/b4946461-dacb-4aa9-a77c-7b3231317794"
+      }
+    ],
+    "genres": [
+      "post-hardcore",
+      "emo"
+    ]
+  },
+  "releases": [
+    {
+      "mbid": "419fc1c8-dbff-49a4-b2e5-2b127f7f54a7",
+      "releaseMbid": "4c62c852-3e85-4d30-8e51-bd5e7fd047bd",
+      "title": "…Fallen Dreams",
+      "type": "EP",
+      "releaseDate": "2002-03-25",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/419fc1c8-dbff-49a4-b2e5-2b127f7f54a7/front-1200",
+      "tracks": [
+        {
+          "title": "Stephen",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 261200
+        },
+        {
+          "title": "Dreaming a Reality",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 294906
+        },
+        {
+          "title": "The Ground Folds",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 237866
+        }
+      ]
+    },
+    {
+      "mbid": "e538d068-f2ed-3326-85ea-95d3262f1092",
+      "releaseMbid": "3299846f-a2cd-43c6-a846-f83c39b26c33",
+      "title": "From the Depths of Dreams",
+      "type": "EP",
+      "releaseDate": "2002-08-16",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/e538d068-f2ed-3326-85ea-95d3262f1092/front-1200",
+      "tracks": [
+        {
+          "title": "Stephen",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 262640
+        },
+        {
+          "title": "Free Fall Without a Parachute",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 256026
+        },
+        {
+          "title": "Bloody Romance",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 232293
+        },
+        {
+          "title": "Dreaming a Reality",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 295400
+        },
+        {
+          "title": "The Ground Folds",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 237933
+        },
+        {
+          "title": "One Eight Seven",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 251707
+        }
+      ]
+    },
+    {
+      "mbid": "2599160a-db7a-3f9c-9fd6-3b541a98f164",
+      "releaseMbid": "42f3b9d6-52b3-49a8-a65d-972b578decf0",
+      "title": "Let It Enfold You",
+      "type": "ALBUM",
+      "releaseDate": "2004-09-07",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/2599160a-db7a-3f9c-9fd6-3b541a98f164/front-1200",
+      "tracks": [
+        {
+          "title": "Tie Her Down",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 188920
+        },
+        {
+          "title": "Lady in a Blue Dress",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 198040
+        },
+        {
+          "title": "You’re Cute When You Scream",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 145720
+        },
+        {
+          "title": "Buried a Lie",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 179973
+        },
+        {
+          "title": "Bite to Break Skin",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 211320
+        },
+        {
+          "title": "Rum Is for Drinking, Not for Burning",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 163253
+        },
+        {
+          "title": "Slow Dance",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 186133
+        },
+        {
+          "title": "Choke on This",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 202306
+        },
+        {
+          "title": "NJ Falls Into the Atlantic",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 228653
+        },
+        {
+          "title": "Let It Enfold You",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 303760
+        },
+        {
+          "title": "Irony of Dying on Your Birthday",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 179840
+        },
+        {
+          "title": "Angela Baker and My Obsession With Fire",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 244040
+        },
+        {
+          "title": "Martini Kiss",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 231986
+        }
+      ]
+    },
+    {
+      "mbid": "ed5b1f89-bd2b-3ddd-bd3a-069268b0b561",
+      "releaseMbid": "3d347851-eca0-3437-b67a-0ede36259641",
+      "title": "Still Searching",
+      "type": "ALBUM",
+      "releaseDate": "2006-10-09",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/ed5b1f89-bd2b-3ddd-bd3a-069268b0b561/front-1200",
+      "tracks": [
+        {
+          "title": "The Rapture",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 118000
+        },
+        {
+          "title": "Bonecrusher",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 154000
+        },
+        {
+          "title": "Sick or Sane (Fifty for a Twenty)",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 166000
+        },
+        {
+          "title": "Can't Be Saved",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 188000
+        },
+        {
+          "title": "Calling All Cars",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 204000
+        },
+        {
+          "title": "Shark Attack",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 174000
+        },
+        {
+          "title": "Still Searching",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 258000
+        },
+        {
+          "title": "To All the Crowded Rooms",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 185000
+        },
+        {
+          "title": "Lost and Found",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 230000
+        },
+        {
+          "title": "Every Day is a Struggle",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 184000
+        },
+        {
+          "title": "All the Best Cowboys Have Daddy Issues",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 246000
+        },
+        {
+          "title": "Negative Space",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 82000
+        },
+        {
+          "title": "The Priest and the Matador",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 261000
+        }
+      ]
+    },
+    {
+      "mbid": "c5b9421c-1b07-3ccd-800b-573b1758d7aa",
+      "releaseMbid": "77654314-659d-4455-bacb-534471c102d3",
+      "title": "Family Tradition",
+      "type": "EP",
+      "releaseDate": "2008-08-24",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/c5b9421c-1b07-3ccd-800b-573b1758d7aa/front-1200",
+      "tracks": [
+        {
+          "title": "Family Tradition",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 214000
+        },
+        {
+          "title": "Wolves at the Door",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 208000
+        }
+      ]
+    },
+    {
+      "mbid": "bcdc5c54-97fc-301f-94de-6a6f263bcee2",
+      "releaseMbid": "3ea68e37-45fc-4c6d-b46e-ae6b0d437236",
+      "title": "Life Is Not a Waiting Room",
+      "type": "ALBUM",
+      "releaseDate": "2008-10-07",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/bcdc5c54-97fc-301f-94de-6a6f263bcee2/front-1200",
+      "tracks": [
+        {
+          "title": "Fireworks at Dawn",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 129920
+        },
+        {
+          "title": "Lungs Like Gallows",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 200986
+        },
+        {
+          "title": "Garden State",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 218746
+        },
+        {
+          "title": "Family Tradition",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 214453
+        },
+        {
+          "title": "Wolves at the Door",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 207520
+        },
+        {
+          "title": "Hair of the Dog",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 230253
+        },
+        {
+          "title": "Four Years",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 255466
+        },
+        {
+          "title": "Ali for Cody",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 242186
+        },
+        {
+          "title": "Yellow Angels",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 222093
+        },
+        {
+          "title": "Chandelier",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 220746
+        },
+        {
+          "title": "Map the Streets",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 207213
+        },
+        {
+          "title": "Blackout",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 294600
+        }
+      ]
+    },
+    {
+      "mbid": "db6c9a6c-0bf6-45db-b911-4aab6ac43b2a",
+      "releaseMbid": "8b49fd64-9da3-4d50-869d-1ee9a982121b",
+      "title": "The Fire",
+      "type": "ALBUM",
+      "releaseDate": "2010-10-25",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/db6c9a6c-0bf6-45db-b911-4aab6ac43b2a/front-1200",
+      "tracks": [
+        {
+          "title": "The Fire",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 224000
+        },
+        {
+          "title": "Saint Anthony",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 195000
+        },
+        {
+          "title": "New Year's Eve",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 194000
+        },
+        {
+          "title": "Safe House",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 198000
+        },
+        {
+          "title": "Coward",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 210000
+        },
+        {
+          "title": "Landslide",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 225000
+        },
+        {
+          "title": "Headed West",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 192000
+        },
+        {
+          "title": "Lifeboats",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 212000
+        },
+        {
+          "title": "Nero",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 229000
+        },
+        {
+          "title": "Irish Eyes",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 203000
+        },
+        {
+          "title": "Hold On",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 231000
+        }
+      ]
+    },
+    {
+      "mbid": "e611fcd8-1eeb-4d5e-b89c-b5720e03b7ac",
+      "releaseMbid": "f0889075-2186-485e-8150-0dcbb00c29ee",
+      "title": "Renacer",
+      "type": "ALBUM",
+      "releaseDate": "2013-03-26",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/e611fcd8-1eeb-4d5e-b89c-b5720e03b7ac/front-1200",
+      "tracks": [
+        {
+          "title": "Renacer",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 147000
+        },
+        {
+          "title": "Holy Mountain",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 229000
+        },
+        {
+          "title": "Mi Amor",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 209000
+        },
+        {
+          "title": "Closure/Rebirth",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 204000
+        },
+        {
+          "title": "The Path",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 231000
+        },
+        {
+          "title": "Canine",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 207000
+        },
+        {
+          "title": "Glass",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 259000
+        },
+        {
+          "title": "Ancient Tombs",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 236000
+        },
+        {
+          "title": "Frost Flower",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 142000
+        },
+        {
+          "title": "Snake Bite",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 225000
+        },
+        {
+          "title": "Courage of the Knife",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 195000
+        },
+        {
+          "title": "Between the Mountains and the Sea",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 293000
+        }
+      ]
+    },
+    {
+      "mbid": "861a1c3b-1852-4ce2-a935-7c6b411d33b4",
+      "releaseMbid": "d3c76a02-db1e-48ba-9ddb-c636db2e8437",
+      "title": "Pull the Thorns From Your Heart",
+      "type": "ALBUM",
+      "releaseDate": "2015-06-30",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/861a1c3b-1852-4ce2-a935-7c6b411d33b4/front-1200",
+      "tracks": [
+        {
+          "title": "The Three Marks of Existence",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 111551
+        },
+        {
+          "title": "Carry the Weight",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 238973
+        },
+        {
+          "title": "The Courage of an Open Heart",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 194436
+        },
+        {
+          "title": "Wounds",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 228120
+        },
+        {
+          "title": "Take Refuge",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 232081
+        },
+        {
+          "title": "Surrender",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 313870
+        },
+        {
+          "title": "Dying Words",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 167550
+        },
+        {
+          "title": "The Importance of the Moment of Death",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 156192
+        },
+        {
+          "title": "Pull the Thorns from Your Heart",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 236307
+        },
+        {
+          "title": "We Are All Returning Home",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 232213
+        },
+        {
+          "title": "My Fear of an Unlived Life",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 349947
+        }
+      ]
+    },
+    {
+      "mbid": "016de268-9868-4b19-9e69-4c2b8a8c896a",
+      "releaseMbid": "6ee2c09f-fce3-4822-a594-52c3f9d0f193",
+      "title": "In Your Absence",
+      "type": "EP",
+      "releaseDate": "2017-03-03",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/016de268-9868-4b19-9e69-4c2b8a8c896a/front-1200",
+      "tracks": [
+        {
+          "title": "Jets to Peru",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 231800
+        },
+        {
+          "title": "In Your Absence",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 200300
+        },
+        {
+          "title": "Death Bed",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 272400
+        },
+        {
+          "title": "Family Tradition",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 206033
+        },
+        {
+          "title": "Lost and Found",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 231467
+        }
+      ]
+    },
+    {
+      "mbid": "3682bc27-bee2-49aa-b7a8-8aaf3e127dcb",
+      "releaseMbid": "5d5d938b-c32a-4250-8034-433173aca141",
+      "title": "If There Is Light, It Will Find You",
+      "type": "ALBUM",
+      "releaseDate": "2018-02-16",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/3682bc27-bee2-49aa-b7a8-8aaf3e127dcb/front-1200",
+      "tracks": [
+        {
+          "title": "Double Cross",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 205000
+        },
+        {
+          "title": "Elevator to the Gallows",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 224000
+        },
+        {
+          "title": "New Jersey Makes, the World Takes",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 179000
+        },
+        {
+          "title": "Gold Jacket, Green Jacket…",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 214000
+        },
+        {
+          "title": "First Breath, Last Breath",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 174000
+        },
+        {
+          "title": "Ancient Gods",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 226000
+        },
+        {
+          "title": "Is It Gonna Be the Year?",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 241000
+        },
+        {
+          "title": "“You Get So Alone at Times That It Just Makes Sense”",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 261000
+        },
+        {
+          "title": "Orlando and a Miscarriage",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 130000
+        },
+        {
+          "title": "Shaking Hands",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 246000
+        },
+        {
+          "title": "Stay What You Are",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 211000
+        },
+        {
+          "title": "If There Is Light, It Will Find You",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 377000
+        }
+      ]
+    },
+    {
+      "mbid": "c5a3593a-5965-4df1-bb53-39a29da5efa4",
+      "releaseMbid": "ce6cdb78-8fa4-43e6-92cd-fc94f643fb12",
+      "title": "Through Being Ghoul",
+      "type": "EP",
+      "releaseDate": "2020-10-30",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/c5a3593a-5965-4df1-bb53-39a29da5efa4/front-1200",
+      "tracks": [
+        {
+          "title": "We Are 138",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 123900
+        },
+        {
+          "title": "Attitude",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 92897
+        },
+        {
+          "title": "Some Kinda Hate",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 121186
+        },
+        {
+          "title": "Where Eagles Dare",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 112074
+        }
+      ]
+    },
+    {
+      "mbid": "193c7304-b52b-4d41-997f-b3b9a160878c",
+      "releaseMbid": "743caca2-0e46-4ea8-a396-97c94b06a894",
+      "title": "Christmas Has Been Canceled Due to Lack of Hustle",
+      "type": "EP",
+      "releaseDate": "2020-11-25",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/193c7304-b52b-4d41-997f-b3b9a160878c/front-1200",
+      "tracks": [
+        {
+          "title": "I Wish It Was Christmas Today",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 153800
+        },
+        {
+          "title": "Donde Esta Santa Clause",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 140800
+        }
+      ]
+    },
+    {
+      "mbid": "cc3f233a-d69f-4385-aea5-8d057692a7f4",
+      "releaseMbid": "3ac962da-5ff0-47f1-a208-7077c0d4233b",
+      "title": "Hell Is in Your Head",
+      "type": "ALBUM",
+      "releaseDate": "2022-07-15",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/cc3f233a-d69f-4385-aea5-8d057692a7f4/front-1200",
+      "tracks": [
+        {
+          "title": "The Burial of the Dead",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 198906
+        },
+        {
+          "title": "End of the World / A Game of Chess",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 236506
+        },
+        {
+          "title": "The Fire Sermon",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 205600
+        },
+        {
+          "title": "I Am Error",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 232000
+        },
+        {
+          "title": "Death by Water",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 229800
+        },
+        {
+          "title": "What the Thunder Said",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 267000
+        },
+        {
+          "title": "Miles to Go",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 191000
+        },
+        {
+          "title": "Lush Rimbaugh",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 193000
+        },
+        {
+          "title": "Hell Is in Your Head",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 183400
+        },
+        {
+          "title": "I’m Sorry I’m Leaving",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 192000
+        },
+        {
+          "title": "Grow Away From Me",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 373200
+        }
+      ]
+    }
+  ],
+  "pending": []
+}

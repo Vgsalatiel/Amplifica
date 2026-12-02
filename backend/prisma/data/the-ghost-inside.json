@@ -1,0 +1,496 @@
+{
+  "generatedAt": "2026-12-02T12:08:03.906Z",
+  "source": "MusicBrainz (dados principais em CC0)",
+  "artist": {
+    "mbid": "6fbd58c3-e9b3-4419-a197-0a0f22baed94",
+    "name": "The Ghost Inside",
+    "slug": "the-ghost-inside",
+    "type": "BAND",
+    "country": "US",
+    "city": null,
+    "formedYear": 2006,
+    "disbandedYear": null,
+    "bio": null,
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/artist/6fbd58c3-e9b3-4419-a197-0a0f22baed94"
+      }
+    ],
+    "genres": [
+      "metalcore",
+      "melodic-hardcore"
+    ]
+  },
+  "releases": [
+    {
+      "mbid": "07328721-2820-3818-8084-22e06ecc1720",
+      "releaseMbid": "4104fe77-aff3-4536-9359-e6df40e44898",
+      "title": "Fury and the Fallen Ones",
+      "type": "ALBUM",
+      "releaseDate": "2008-04-14",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/07328721-2820-3818-8084-22e06ecc1720/front-1200",
+      "tracks": [
+        {
+          "title": "Provoke",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 151000
+        },
+        {
+          "title": "Destined",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 142000
+        },
+        {
+          "title": "Faith or Forgiveness",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 170000
+        },
+        {
+          "title": "Disintegrator",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 185000
+        },
+        {
+          "title": "The Brave",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 227000
+        },
+        {
+          "title": "Siren Song",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 174000
+        },
+        {
+          "title": "Shiner",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 217000
+        },
+        {
+          "title": "Revolutionary (Bang the Drum)",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 193000
+        },
+        {
+          "title": "Inherent Youth",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 170000
+        },
+        {
+          "title": "Smoke and Signal Fires",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 138000
+        },
+        {
+          "title": "The Lion War",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 142000
+        },
+        {
+          "title": "Blue and Gold",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 193000
+        }
+      ]
+    },
+    {
+      "mbid": "817382f8-07ba-46a0-9af2-dc3fb8c27941",
+      "releaseMbid": "cea49da3-5d64-4b6c-89e1-0d1821d168e2",
+      "title": "Returners",
+      "type": "ALBUM",
+      "releaseDate": "2010-06-07",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/817382f8-07ba-46a0-9af2-dc3fb8c27941/front-1200",
+      "tracks": [
+        {
+          "title": "Walk Away From the World",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 87000
+        },
+        {
+          "title": "Greater Distance",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 146000
+        },
+        {
+          "title": "Between the Lines",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 203000
+        },
+        {
+          "title": "Unspoken",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 223000
+        },
+        {
+          "title": "Overlooked",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 185000
+        },
+        {
+          "title": "Chrono",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 211000
+        },
+        {
+          "title": "The Conflict",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 240000
+        },
+        {
+          "title": "Downbeat",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 195000
+        },
+        {
+          "title": "The Returner",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 67000
+        },
+        {
+          "title": "Through the Cracks",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 193000
+        },
+        {
+          "title": "Truth and Temper",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 529000
+        }
+      ]
+    },
+    {
+      "mbid": "108c528f-26df-4a08-bc94-93339468df99",
+      "releaseMbid": "50ef3a9d-8140-404b-865d-afbc70a179cf",
+      "title": "Get What You Give",
+      "type": "ALBUM",
+      "releaseDate": "2012-06-19",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/108c528f-26df-4a08-bc94-93339468df99/front-1200",
+      "tracks": [
+        {
+          "title": "This Is What I Know About Sacrifice",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 89090
+        },
+        {
+          "title": "Outlive",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 155604
+        },
+        {
+          "title": "Engine 45",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 252155
+        },
+        {
+          "title": "Slipping Away",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 193424
+        },
+        {
+          "title": "The Great Unknown",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 190547
+        },
+        {
+          "title": "Dark Horse",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 200664
+        },
+        {
+          "title": "White Light",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 290416
+        },
+        {
+          "title": "Thirty Three",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 187013
+        },
+        {
+          "title": "Face Value",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 230770
+        },
+        {
+          "title": "Deceiver",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 187082
+        },
+        {
+          "title": "Test the Limits",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 258066
+        }
+      ]
+    },
+    {
+      "mbid": "a7c9a6c0-bb53-4304-a3dd-65fc1b7b66c9",
+      "releaseMbid": "0cc8c2d0-514c-4c9e-af9e-bcfc37390923",
+      "title": "Dear Youth",
+      "type": "ALBUM",
+      "releaseDate": "2014-11-17",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/a7c9a6c0-bb53-4304-a3dd-65fc1b7b66c9/front-1200",
+      "tracks": [
+        {
+          "title": "Avalanche",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 212369
+        },
+        {
+          "title": "Move Me",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 204609
+        },
+        {
+          "title": "Out of Control",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 218934
+        },
+        {
+          "title": "With the Wolves",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 233996
+        },
+        {
+          "title": "Mercy",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 256478
+        },
+        {
+          "title": "Phoenix Flame",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 257566
+        },
+        {
+          "title": "Dear Youth (Day 52)",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 237814
+        },
+        {
+          "title": "Wide Eyed",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 211754
+        },
+        {
+          "title": "My Endnote",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 242185
+        },
+        {
+          "title": "The Other Half",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 236382
+        },
+        {
+          "title": "Blank Pages",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 248574
+        }
+      ]
+    },
+    {
+      "mbid": "1a8fa237-d680-47ea-ac3e-9033105e28de",
+      "releaseMbid": "76b3378a-d60d-4c7d-b9ed-56bf37c1f046",
+      "title": "The Ghost Inside",
+      "type": "ALBUM",
+      "releaseDate": "2020-06-05",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/1a8fa237-d680-47ea-ac3e-9033105e28de/front-1200",
+      "tracks": [
+        {
+          "title": "1333",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 59000
+        },
+        {
+          "title": "Still Alive",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 209000
+        },
+        {
+          "title": "The Outcast",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 185000
+        },
+        {
+          "title": "Pressure Point",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 230000
+        },
+        {
+          "title": "Overexposure",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 232000
+        },
+        {
+          "title": "Make or Break",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 202000
+        },
+        {
+          "title": "Unseen",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 275000
+        },
+        {
+          "title": "One Choice",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 206000
+        },
+        {
+          "title": "Phoenix Rise",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 241000
+        },
+        {
+          "title": "Begin Again",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 207000
+        },
+        {
+          "title": "Aftermath",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 298000
+        }
+      ]
+    },
+    {
+      "mbid": "2c87ad14-5595-4e0e-aafa-5a5f849c7d2f",
+      "releaseMbid": "13c81020-a6a5-4e79-a963-1a411f11b426",
+      "title": "Searching for Solace",
+      "type": "ALBUM",
+      "releaseDate": "2024-04-19",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/2c87ad14-5595-4e0e-aafa-5a5f849c7d2f/front-1200",
+      "tracks": [
+        {
+          "title": "Going Under",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 211000
+        },
+        {
+          "title": "Death Grip",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 178799
+        },
+        {
+          "title": "Light Years",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 204000
+        },
+        {
+          "title": "Secret",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 187000
+        },
+        {
+          "title": "Split",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 191000
+        },
+        {
+          "title": "Wash It Away",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 214710
+        },
+        {
+          "title": "Cityscapes",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 210000
+        },
+        {
+          "title": "Earn It",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 186266
+        },
+        {
+          "title": "Wrath",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 214000
+        },
+        {
+          "title": "Reckoning",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 227000
+        },
+        {
+          "title": "Breathless",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 214000
+        }
+      ]
+    }
+  ],
+  "pending": []
+}

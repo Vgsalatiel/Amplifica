@@ -1,0 +1,348 @@
+{
+  "generatedAt": "2026-12-02T12:05:12.104Z",
+  "source": "MusicBrainz (dados principais em CC0)",
+  "artist": {
+    "mbid": "e3513b4f-2a13-45f5-8ead-e79b1af0bf68",
+    "name": "Modern Baseball",
+    "slug": "modern-baseball",
+    "type": "BAND",
+    "country": "US",
+    "city": "Philadelphia",
+    "formedYear": 2011,
+    "disbandedYear": 2017,
+    "bio": null,
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/artist/e3513b4f-2a13-45f5-8ead-e79b1af0bf68"
+      }
+    ],
+    "genres": [
+      "emo",
+      "midwest-emo",
+      "indie-rock"
+    ]
+  },
+  "releases": [
+    {
+      "mbid": "4ef5e9c2-f2e0-4cf7-83ba-303147f1e5c5",
+      "releaseMbid": "470fd8cd-79a6-4dcb-a901-3a27a8155a13",
+      "title": "The Nameless Ranger",
+      "type": "EP",
+      "releaseDate": "2011-11-20",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/4ef5e9c2-f2e0-4cf7-83ba-303147f1e5c5/front-1200",
+      "tracks": [
+        {
+          "title": "Best Friend",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 49000
+        },
+        {
+          "title": "Short",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 100000
+        },
+        {
+          "title": "My Love",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 214000
+        },
+        {
+          "title": "Casket",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 249000
+        },
+        {
+          "title": "Home",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 282000
+        }
+      ]
+    },
+    {
+      "mbid": "e9fd659b-371d-47a4-86e9-c78df974543f",
+      "releaseMbid": "baf9b74d-d919-4c63-9e8a-21ebbbd8e80f",
+      "title": "Couples Therapy",
+      "type": "EP",
+      "releaseDate": "2012-05-10",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/e9fd659b-371d-47a4-86e9-c78df974543f/front-1200",
+      "tracks": [
+        {
+          "title": "Yeah Yeah Utah",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 171000
+        },
+        {
+          "title": "Green Call Her Sims",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 225000
+        },
+        {
+          "title": "Hope",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 233000
+        },
+        {
+          "title": "It’s Cold Out Here",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 176000
+        }
+      ]
+    },
+    {
+      "mbid": "6cd32445-c8a6-4bda-a92e-ec4f9b3dda61",
+      "releaseMbid": "4fe23667-003a-4973-90c3-f267b37f1df3",
+      "title": "Sports",
+      "type": "ALBUM",
+      "releaseDate": "2012-11-27",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/6cd32445-c8a6-4bda-a92e-ec4f9b3dda61/front-1200",
+      "tracks": [
+        {
+          "title": "Re‐Do",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 131000
+        },
+        {
+          "title": "Tears Over Beers",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 168000
+        },
+        {
+          "title": "The Weekend",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 210000
+        },
+        {
+          "title": "@chl03k",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 100000
+        },
+        {
+          "title": "Hours Outside in the Snow",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 210000
+        },
+        {
+          "title": "I Think You Were in My Profile Picture Once",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 79000
+        },
+        {
+          "title": "Re‐Done",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 272000
+        },
+        {
+          "title": "Cooke",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 225000
+        },
+        {
+          "title": "See Ya, Sucker",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 132000
+        },
+        {
+          "title": "Look Out",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 55000
+        },
+        {
+          "title": "Play Ball!",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 135000
+        },
+        {
+          "title": "Coals",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 131000
+        }
+      ]
+    },
+    {
+      "mbid": "0d387d98-4728-44a5-8df5-18b38f645709",
+      "releaseMbid": "150d5714-87a9-42ad-9a9c-824dd5e3035a",
+      "title": "You’re Gonna Miss It All",
+      "type": "ALBUM",
+      "releaseDate": "2014-02-11",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/0d387d98-4728-44a5-8df5-18b38f645709/front-1200",
+      "tracks": [
+        {
+          "title": "Fine, Great",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 148047
+        },
+        {
+          "title": "Broken Cash Machine",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 109633
+        },
+        {
+          "title": "Rock Bottom",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 132811
+        },
+        {
+          "title": "Apartment",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 167168
+        },
+        {
+          "title": "The Old Gospel Choir",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 153082
+        },
+        {
+          "title": "Notes",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 135683
+        },
+        {
+          "title": "Charlie Black",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 129695
+        },
+        {
+          "title": "Timmy Bowers",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 125334
+        },
+        {
+          "title": "Going to Bed Now",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 185280
+        },
+        {
+          "title": "Your Graduation",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 163760
+        },
+        {
+          "title": "Two Good Things",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 168885
+        },
+        {
+          "title": "Pothole",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 156011
+        }
+      ]
+    },
+    {
+      "mbid": "0044efc7-623d-48b5-a4e3-b7b937fd693e",
+      "releaseMbid": "9979408f-01f7-49fe-b8a9-bc95e66ff4e1",
+      "title": "Holy Ghost",
+      "type": "ALBUM",
+      "releaseDate": "2016-05-13",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/0044efc7-623d-48b5-a4e3-b7b937fd693e/front-1200",
+      "tracks": [
+        {
+          "title": "Holy Ghost",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 61000
+        },
+        {
+          "title": "Wedding Singer",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 167000
+        },
+        {
+          "title": "Note to Self",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 229000
+        },
+        {
+          "title": "Mass",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 104000
+        },
+        {
+          "title": "Everyday",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 183000
+        },
+        {
+          "title": "Hiding",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 225000
+        },
+        {
+          "title": "Coding These to Lukens",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 89000
+        },
+        {
+          "title": "Breathing in Stereo",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 103000
+        },
+        {
+          "title": "Apple Cider, I Don’t Mind",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 117000
+        },
+        {
+          "title": "What If…",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 126000
+        },
+        {
+          "title": "Just Another Face",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 236000
+        }
+      ]
+    }
+  ],
+  "pending": []
+}

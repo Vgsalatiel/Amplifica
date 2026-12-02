@@ -1,0 +1,585 @@
+{
+  "generatedAt": "2026-12-02T11:53:24.065Z",
+  "source": "MusicBrainz (dados principais em CC0)",
+  "artist": {
+    "mbid": "4ba59781-5c5d-4dbd-a009-8f99c06f41f9",
+    "name": "Scalene",
+    "slug": "scalene",
+    "type": "BAND",
+    "country": "BR",
+    "city": "Brazil",
+    "formedYear": 2009,
+    "disbandedYear": null,
+    "bio": null,
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/artist/4ba59781-5c5d-4dbd-a009-8f99c06f41f9"
+      }
+    ],
+    "genres": [
+      "alternative-rock",
+      "rock-nacional"
+    ]
+  },
+  "releases": [
+    {
+      "mbid": "d857ee12-40c0-4be0-80c8-4692e99930c7",
+      "releaseMbid": "5fac9dc7-de22-4919-9829-58ae1b6b4ccd",
+      "title": "Real/Surreal",
+      "type": "ALBUM",
+      "releaseDate": "2013",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/d857ee12-40c0-4be0-80c8-4692e99930c7/front-1200",
+      "tracks": [
+        {
+          "title": "Sonhador II",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 187000
+        },
+        {
+          "title": "Marco Zero",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 232000
+        },
+        {
+          "title": "Nós Maior Que Eles",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 169000
+        },
+        {
+          "title": "Silêncio",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 264000
+        },
+        {
+          "title": "Prefácio",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 200000
+        },
+        {
+          "title": "Forma Padrão",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 142000
+        },
+        {
+          "title": "Amanheceu",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 170000
+        },
+        {
+          "title": "Disfarce",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 209000
+        },
+        {
+          "title": "Interlúdio",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 71000
+        },
+        {
+          "title": "Danse Macabre",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 192000
+        },
+        {
+          "title": "Milhares Como Eu",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 214000
+        },
+        {
+          "title": "Karma",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 172000
+        },
+        {
+          "title": "O Alvo",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 187000
+        },
+        {
+          "title": "Surreal",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 224000
+        },
+        {
+          "title": "Ilustres Desconhecidos",
+          "discNumber": 1,
+          "position": 15,
+          "durationMs": 178000
+        },
+        {
+          "title": "Anoiteceu",
+          "discNumber": 1,
+          "position": 16,
+          "durationMs": 179000
+        },
+        {
+          "title": "A Luz e Sombra",
+          "discNumber": 1,
+          "position": 17,
+          "durationMs": 242000
+        },
+        {
+          "title": "Branco",
+          "discNumber": 1,
+          "position": 18,
+          "durationMs": 127000
+        }
+      ]
+    },
+    {
+      "mbid": "53595bb8-eea8-4109-ba73-fe83f92eb658",
+      "releaseMbid": "d84d2b0e-a638-41a0-ba2b-7ca5af340473",
+      "title": "Éter",
+      "type": "ALBUM",
+      "releaseDate": "2015-08-14",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/53595bb8-eea8-4109-ba73-fe83f92eb658/front-1200",
+      "tracks": [
+        {
+          "title": "Sublimação",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 243013
+        },
+        {
+          "title": "O peso da pena",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 235587
+        },
+        {
+          "title": "Histeria",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 172133
+        },
+        {
+          "title": "Fogo",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 217467
+        },
+        {
+          "title": "Gravidade",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 171573
+        },
+        {
+          "title": "Furacão",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 201320
+        },
+        {
+          "title": "Terra",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 263520
+        },
+        {
+          "title": "Náufrago",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 159093
+        },
+        {
+          "title": "Alter ego",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 184200
+        },
+        {
+          "title": "Tiro cego",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 191440
+        },
+        {
+          "title": "Loucure-se",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 235267
+        },
+        {
+          "title": "Legado",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 165173
+        }
+      ]
+    },
+    {
+      "mbid": "90614a97-9e07-4427-924c-c4bfa7f6ed45",
+      "releaseMbid": "c246a492-f6d7-4027-8ed3-f485167c953e",
+      "title": "Magnetite",
+      "type": "ALBUM",
+      "releaseDate": "2017-08-18",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/90614a97-9e07-4427-924c-c4bfa7f6ed45/front-1200",
+      "tracks": [
+        {
+          "title": "extremos pueris",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 201000
+        },
+        {
+          "title": "ponta do anzol",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 158000
+        },
+        {
+          "title": "cartão postal",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 261000
+        },
+        {
+          "title": "esc (caverna digital)",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 183000
+        },
+        {
+          "title": "distopia",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 239000
+        },
+        {
+          "title": "frenesi",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 202000
+        },
+        {
+          "title": "maré",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 163000
+        },
+        {
+          "title": "fragmento",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 176000
+        },
+        {
+          "title": "trilha",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 208000
+        },
+        {
+          "title": "velho lobo",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 141000
+        },
+        {
+          "title": "heteronomia",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 230000
+        },
+        {
+          "title": "phi",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 353000
+        }
+      ]
+    },
+    {
+      "mbid": "3fbdad32-ae3d-448f-9978-038e9e23289b",
+      "releaseMbid": "0e1cac9f-9473-4811-92b3-b9fcb169fc8f",
+      "title": "+gnetite",
+      "type": "ALBUM",
+      "releaseDate": "2018-04-20",
+      "description": null,
+      "coverUrl": null,
+      "tracks": [
+        {
+          "title": "tempo",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 138000
+        },
+        {
+          "title": "zamboni",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 196000
+        },
+        {
+          "title": "vultos",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 202000
+        },
+        {
+          "title": "impulso",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 158000
+        },
+        {
+          "title": "maré (acústico)",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 163000
+        },
+        {
+          "title": "cartão postal (acústico)",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 185000
+        },
+        {
+          "title": "phi",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 277000
+        }
+      ]
+    },
+    {
+      "mbid": "846bb13e-dd95-40d0-903f-a3712dcc78c0",
+      "releaseMbid": "871c62e2-67e7-4def-be02-4ea80d835ba1",
+      "title": "Respiro",
+      "type": "ALBUM",
+      "releaseDate": "2019-07-24",
+      "description": null,
+      "coverUrl": null,
+      "tracks": [
+        {
+          "title": "Vai Ver",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 185000
+        },
+        {
+          "title": "Tabuleiro",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 178000
+        },
+        {
+          "title": "Casa Aberta",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 187000
+        },
+        {
+          "title": "II",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 59000
+        },
+        {
+          "title": "Esse Berro ft. Ney Matogrosso",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 133000
+        },
+        {
+          "title": "Percevejo",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 168000
+        },
+        {
+          "title": "Ciclo Senil",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 235000
+        },
+        {
+          "title": "Sabe O Que Foi?",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 188000
+        },
+        {
+          "title": "Furta-Cor",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 172000
+        },
+        {
+          "title": "Ilha No Céu",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 184000
+        },
+        {
+          "title": "Assombra",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 240000
+        },
+        {
+          "title": "III",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 71000
+        },
+        {
+          "title": "O Que É Será",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 191000
+        }
+      ]
+    },
+    {
+      "mbid": "f180fb87-6208-4b45-94be-81c9663f8aa0",
+      "releaseMbid": "e80b571b-41f5-464c-b514-04a5f69740e7",
+      "title": "Fôlego",
+      "type": "ALBUM",
+      "releaseDate": "2020-06-18",
+      "description": null,
+      "coverUrl": null,
+      "tracks": [
+        {
+          "title": "Caburé",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 189000
+        },
+        {
+          "title": "Passageiro",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 171000
+        },
+        {
+          "title": "Caleidoscópio",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 251000
+        },
+        {
+          "title": "Espelho",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 219000
+        },
+        {
+          "title": "Estar A Ver O Mar",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 181000
+        }
+      ]
+    },
+    {
+      "mbid": "d2fe6e49-6a9e-417b-b999-5dfe445659f2",
+      "releaseMbid": "19952527-44a1-44fc-85e5-02c561a416ab",
+      "title": "LABIRINTO",
+      "type": "ALBUM",
+      "releaseDate": "2022-03-11",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/d2fe6e49-6a9e-417b-b999-5dfe445659f2/front-1200",
+      "tracks": [
+        {
+          "title": "OUROBOROS feat. Edgar",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": null
+        },
+        {
+          "title": "NÉVOA",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": null
+        },
+        {
+          "title": "DISCÓRDIA",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": null
+        },
+        {
+          "title": "SINCOPADO",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": null
+        },
+        {
+          "title": "ABISSAL",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": null
+        },
+        {
+          "title": "TANTRA",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": null
+        },
+        {
+          "title": "27",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": null
+        },
+        {
+          "title": "1=2",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": null
+        },
+        {
+          "title": "01010010 01001100",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": null
+        },
+        {
+          "title": "REVÉS",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": null
+        },
+        {
+          "title": "FEBRIL",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": null
+        },
+        {
+          "title": "FORTUNA feat. O'Brother",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": null
+        },
+        {
+          "title": "JARDIM",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": null
+        }
+      ]
+    }
+  ],
+  "pending": []
+}

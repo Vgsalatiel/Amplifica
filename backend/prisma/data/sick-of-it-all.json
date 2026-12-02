@@ -1,0 +1,1469 @@
+{
+  "generatedAt": "2026-12-02T12:19:35.040Z",
+  "source": "MusicBrainz (dados principais em CC0)",
+  "artist": {
+    "mbid": "e204ed91-3684-4561-b29b-d0b53f8459a7",
+    "name": "Sick of It All",
+    "slug": "sick-of-it-all",
+    "type": "BAND",
+    "country": "US",
+    "city": "Queens",
+    "formedYear": 1986,
+    "disbandedYear": null,
+    "bio": null,
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/artist/e204ed91-3684-4561-b29b-d0b53f8459a7"
+      }
+    ],
+    "genres": [
+      "hardcore"
+    ]
+  },
+  "releases": [
+    {
+      "mbid": "6f214e60-b1d8-3e79-8297-ed7ea762f10a",
+      "releaseMbid": "0110ae46-1433-407b-a451-417b08d64a81",
+      "title": "Sick of It All",
+      "type": "EP",
+      "releaseDate": "1987",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/6f214e60-b1d8-3e79-8297-ed7ea762f10a/front-1200",
+      "tracks": [
+        {
+          "title": "It’s Clobberin’ Time / Just Lies",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": null
+        },
+        {
+          "title": "Pete’s Sake",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": null
+        },
+        {
+          "title": "Friends Like You",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": null
+        },
+        {
+          "title": "Bullshit Justice",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": null
+        },
+        {
+          "title": "Pay the Price",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": null
+        },
+        {
+          "title": "Pushed Too Far / Give Respect",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": null
+        },
+        {
+          "title": "The Deal",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": null
+        },
+        {
+          "title": "N.S./My Revenge",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": null
+        }
+      ]
+    },
+    {
+      "mbid": "2982b044-7e29-383c-964e-b8d112f738c4",
+      "releaseMbid": "1cbc4b97-1b57-4262-8d56-72d915cea67d",
+      "title": "Blood, Sweat, and No Tears",
+      "type": "ALBUM",
+      "releaseDate": "1989-05",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/2982b044-7e29-383c-964e-b8d112f738c4/front-1200",
+      "tracks": [
+        {
+          "title": "The Blood & The Sweat",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 110306
+        },
+        {
+          "title": "Clobberin' Time / Pay the Price",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 97000
+        },
+        {
+          "title": "Give Respect",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 68000
+        },
+        {
+          "title": "Breeders of Hate",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 72000
+        },
+        {
+          "title": "Pushed Too Far",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 56000
+        },
+        {
+          "title": "Friends Like You",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 67000
+        },
+        {
+          "title": "B.S. Justice",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 90000
+        },
+        {
+          "title": "Rat Pack",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 44000
+        },
+        {
+          "title": "G.I. Joe Headstomp",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 79306
+        },
+        {
+          "title": "Alone",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 118000
+        },
+        {
+          "title": "My Life",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 42000
+        },
+        {
+          "title": "World Full of Hate",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 125333
+        },
+        {
+          "title": "My Revenge",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 72000
+        },
+        {
+          "title": "No Labels",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 59000
+        },
+        {
+          "title": "Disillusion",
+          "discNumber": 1,
+          "position": 15,
+          "durationMs": 124906
+        },
+        {
+          "title": "The Deal",
+          "discNumber": 1,
+          "position": 16,
+          "durationMs": 68000
+        },
+        {
+          "title": "Injustice System!",
+          "discNumber": 1,
+          "position": 17,
+          "durationMs": 127000
+        }
+      ]
+    },
+    {
+      "mbid": "d148f81c-29a2-3851-8d4a-2437b5d451a2",
+      "releaseMbid": "d006c4d3-f9fd-4b96-be79-4908dc60fee1",
+      "title": "We Stand Alone",
+      "type": "EP",
+      "releaseDate": "1991",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/d148f81c-29a2-3851-8d4a-2437b5d451a2/front-1200",
+      "tracks": [
+        {
+          "title": "What's Goin' On",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": null
+        },
+        {
+          "title": "We Stand Alone",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": null
+        },
+        {
+          "title": "Betray",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": null
+        },
+        {
+          "title": "My Revenge / World Full Of Hate",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": null
+        }
+      ]
+    },
+    {
+      "mbid": "1fd111b1-c52b-43b6-a502-1c6f11ab952f",
+      "releaseMbid": "17b0fa2c-c456-4850-b235-5da1863658fb",
+      "title": "Breaking Barriers",
+      "type": "EP",
+      "releaseDate": "1992",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/1fd111b1-c52b-43b6-a502-1c6f11ab952f/front-1200",
+      "tracks": [
+        {
+          "title": "Science Fiction Boy",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 165000
+        },
+        {
+          "title": "Tribe",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 259000
+        },
+        {
+          "title": "Self Immolation",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 164000
+        },
+        {
+          "title": "Necropolis",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 237000
+        },
+        {
+          "title": "Tranqhead",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 202000
+        },
+        {
+          "title": "Just Look Around",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 160000
+        }
+      ]
+    },
+    {
+      "mbid": "92293bbc-3b34-3f11-bb17-6695cd7c36b4",
+      "releaseMbid": "c36a7f12-6fc0-408a-87d4-6de56eaf7ec2",
+      "title": "Just Look Around",
+      "type": "ALBUM",
+      "releaseDate": "1992-10-06",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/92293bbc-3b34-3f11-bb17-6695cd7c36b4/front-1200",
+      "tracks": [
+        {
+          "title": "We Want the Truth",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 175066
+        },
+        {
+          "title": "Locomotive",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 132866
+        },
+        {
+          "title": "The Pain Strikes",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 186173
+        },
+        {
+          "title": "Shut Me Out",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 132493
+        },
+        {
+          "title": "What's Goin' On",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 130840
+        },
+        {
+          "title": "Never Measure Up",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 97933
+        },
+        {
+          "title": "Just Look Around",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 161666
+        },
+        {
+          "title": "Violent Generation",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 92066
+        },
+        {
+          "title": "The Shield",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 157733
+        },
+        {
+          "title": "Now It's Gone",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 130693
+        },
+        {
+          "title": "We Stand Alone",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 164600
+        },
+        {
+          "title": "Will We Survive",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 92240
+        },
+        {
+          "title": "Indust.",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 124000
+        }
+      ]
+    },
+    {
+      "mbid": "1c0b0250-fb7b-3fa9-b8b8-5d7e014d058d",
+      "releaseMbid": "ebfd8a90-ca45-3c39-a359-c91e7c5940c4",
+      "title": "Scratch the Surface",
+      "type": "ALBUM",
+      "releaseDate": "1994-10-18",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/1c0b0250-fb7b-3fa9-b8b8-5d7e014d058d/front-1200",
+      "tracks": [
+        {
+          "title": "No Cure",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 178266
+        },
+        {
+          "title": "Insurrection",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 110506
+        },
+        {
+          "title": "Consume",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 222426
+        },
+        {
+          "title": "Who Sets the Rules",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 165240
+        },
+        {
+          "title": "Goatless",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 80893
+        },
+        {
+          "title": "Step Down",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 189906
+        },
+        {
+          "title": "Maladjusted",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 144893
+        },
+        {
+          "title": "Scratch the Surface",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 171333
+        },
+        {
+          "title": "Free Spirit",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 113106
+        },
+        {
+          "title": "Force My Hand",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 148733
+        },
+        {
+          "title": "Desperate Fool",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 111093
+        },
+        {
+          "title": "Return to Reality",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 163373
+        },
+        {
+          "title": "Farm Team",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 142760
+        },
+        {
+          "title": "Cease Fire",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 178000
+        }
+      ]
+    },
+    {
+      "mbid": "7e64c718-006f-3161-a67a-3b5f5a80cdbd",
+      "releaseMbid": "baf632e5-84af-4d7e-b902-7200a5d81ffd",
+      "title": "Built to Last",
+      "type": "ALBUM",
+      "releaseDate": "1997-02-11",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/7e64c718-006f-3161-a67a-3b5f5a80cdbd/front-1200",
+      "tracks": [
+        {
+          "title": "Good Lookin’ Out",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 113440
+        },
+        {
+          "title": "Built to Last",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 121360
+        },
+        {
+          "title": "Closer",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 176333
+        },
+        {
+          "title": "One Step Ahead",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 127666
+        },
+        {
+          "title": "Us vs. Them",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 184640
+        },
+        {
+          "title": "Laughingstock",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 162493
+        },
+        {
+          "title": "Don't Follow",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 122106
+        },
+        {
+          "title": "Nice",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 161760
+        },
+        {
+          "title": "Busted",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 97640
+        },
+        {
+          "title": "Burn ’em Down",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 175533
+        },
+        {
+          "title": "End the Era",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 185626
+        },
+        {
+          "title": "Chip Away",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 122000
+        },
+        {
+          "title": "Too Late",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 120066
+        },
+        {
+          "title": "Jungle / Culo Con Cado",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 490440
+        }
+      ]
+    },
+    {
+      "mbid": "144acf07-0d65-370b-8111-1bb73784a528",
+      "releaseMbid": "251a197b-46f1-405e-a3cc-9d2bf23d9dd7",
+      "title": "Call to Arms",
+      "type": "ALBUM",
+      "releaseDate": "1999-02-23",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/144acf07-0d65-370b-8111-1bb73784a528/front-1200",
+      "tracks": [
+        {
+          "title": "Let Go",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 69333
+        },
+        {
+          "title": "Call to Arms",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 108200
+        },
+        {
+          "title": "Potential for a Fall",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 148800
+        },
+        {
+          "title": "Falter",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 73533
+        },
+        {
+          "title": "The Future Is Mine",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 124560
+        },
+        {
+          "title": "Guilty",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 92533
+        },
+        {
+          "title": "Falling Apart",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 123866
+        },
+        {
+          "title": "Sanctuary",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 115666
+        },
+        {
+          "title": "Morally Confused",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 110266
+        },
+        {
+          "title": "Hindsight",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 147373
+        },
+        {
+          "title": "Martin",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 166866
+        },
+        {
+          "title": "Pass the Buck",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 87893
+        },
+        {
+          "title": "Quiet Man",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 160573
+        },
+        {
+          "title": "Drastic",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 83800
+        },
+        {
+          "title": "(Just A) Patsy / Greezy Wheezy",
+          "discNumber": 1,
+          "position": 15,
+          "durationMs": 370533
+        }
+      ]
+    },
+    {
+      "mbid": "37b91439-4760-3d9f-a6d1-9309d918684d",
+      "releaseMbid": "70a944d6-ec5d-477c-bde9-88209f6d5792",
+      "title": "Yours Truly",
+      "type": "ALBUM",
+      "releaseDate": "2000-11-21",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/37b91439-4760-3d9f-a6d1-9309d918684d/front-1200",
+      "tracks": [
+        {
+          "title": "Blown Away",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 152906
+        },
+        {
+          "title": "Nails",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 107466
+        },
+        {
+          "title": "The Bland Within",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 130013
+        },
+        {
+          "title": "Hello Pricks",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 173613
+        },
+        {
+          "title": "District",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 206480
+        },
+        {
+          "title": "Disco Sucks Fuck Everything",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 132146
+        },
+        {
+          "title": "America",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 134906
+        },
+        {
+          "title": "Hands Tied Eyes Closed",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 137426
+        },
+        {
+          "title": "Turn My Back",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 126666
+        },
+        {
+          "title": "Broke Dick",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 48453
+        },
+        {
+          "title": "Souvenir",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 211613
+        },
+        {
+          "title": "Cruelty",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 149786
+        },
+        {
+          "title": "This Day and Age",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 90426
+        },
+        {
+          "title": "Ruin",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 173626
+        },
+        {
+          "title": "Cry for Help",
+          "discNumber": 1,
+          "position": 15,
+          "durationMs": 103346
+        },
+        {
+          "title": "No Apologies",
+          "discNumber": 1,
+          "position": 16,
+          "durationMs": 227080
+        }
+      ]
+    },
+    {
+      "mbid": "3b2e0e69-9e11-3ee2-a5da-09a9bd29377e",
+      "releaseMbid": "49f79e37-116b-46a2-9a48-f6bcdab4200b",
+      "title": "Life on the Ropes",
+      "type": "ALBUM",
+      "releaseDate": "2003-09-09",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/3b2e0e69-9e11-3ee2-a5da-09a9bd29377e/front-1200",
+      "tracks": [
+        {
+          "title": "Relentless",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 144760
+        },
+        {
+          "title": "All My Blessings",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 108666
+        },
+        {
+          "title": "The Land Increases",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 98573
+        },
+        {
+          "title": "Paper Tiger (Faking the Punk)",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 128226
+        },
+        {
+          "title": "The Innocent",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 171040
+        },
+        {
+          "title": "Silence",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 158626
+        },
+        {
+          "title": "For Now",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 165800
+        },
+        {
+          "title": "View From the Surface",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 152133
+        },
+        {
+          "title": "Going All Out",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 149933
+        },
+        {
+          "title": "Rewind",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 141640
+        },
+        {
+          "title": "Shit Sandwich",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 64893
+        },
+        {
+          "title": "Butting Heads",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 166106
+        },
+        {
+          "title": "Take Control",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 137760
+        },
+        {
+          "title": "Kept in Check",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 162533
+        },
+        {
+          "title": "On the Brink",
+          "discNumber": 1,
+          "position": 15,
+          "durationMs": 146706
+        },
+        {
+          "title": "Trenches",
+          "discNumber": 1,
+          "position": 16,
+          "durationMs": 213026
+        }
+      ]
+    },
+    {
+      "mbid": "69b3c762-38bb-3f5b-a8f7-b72bbe6eca46",
+      "releaseMbid": "96f25de4-83c8-44ef-a0d2-92c1bee301ce",
+      "title": "Death to Tyrants",
+      "type": "ALBUM",
+      "releaseDate": "2006-04-18",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/69b3c762-38bb-3f5b-a8f7-b72bbe6eca46/front-1200",
+      "tracks": [
+        {
+          "title": "Take the Night Off",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 162293
+        },
+        {
+          "title": "Machete",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 123906
+        },
+        {
+          "title": "Preamble",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 29040
+        },
+        {
+          "title": "Uprising Nation",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 145000
+        },
+        {
+          "title": "Always War",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 126320
+        },
+        {
+          "title": "Die Alone",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 153720
+        },
+        {
+          "title": "Evil Schemer",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 163200
+        },
+        {
+          "title": "Leader",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 73506
+        },
+        {
+          "title": "Make a Mark",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 191093
+        },
+        {
+          "title": "Forked Tongue",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 92146
+        },
+        {
+          "title": "Sodom",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 125106
+        },
+        {
+          "title": "Faithless",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 173720
+        },
+        {
+          "title": "Fred Army",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 163213
+        },
+        {
+          "title": "Thin Skin",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 134920
+        },
+        {
+          "title": "Maria White Trash",
+          "discNumber": 1,
+          "position": 15,
+          "durationMs": 173826
+        }
+      ]
+    },
+    {
+      "mbid": "1df1bac2-849a-4551-9d50-73138a70a2e0",
+      "releaseMbid": "c659455e-fe8b-4572-9c1c-6ca8cf24292d",
+      "title": "Based on a True Story",
+      "type": "ALBUM",
+      "releaseDate": "2010-04-20",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/1df1bac2-849a-4551-9d50-73138a70a2e0/front-1200",
+      "tracks": [
+        {
+          "title": "Death or Jail",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 170000
+        },
+        {
+          "title": "The Divide",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 170000
+        },
+        {
+          "title": "Dominated",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 129000
+        },
+        {
+          "title": "A Month of Sundays",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 154000
+        },
+        {
+          "title": "Braveheart",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 45000
+        },
+        {
+          "title": "Bent Outta Shape",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 113000
+        },
+        {
+          "title": "Lowest Common Denominator",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 135000
+        },
+        {
+          "title": "Good Cop",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 146000
+        },
+        {
+          "title": "Lifeline",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 151000
+        },
+        {
+          "title": "Watch It Burn",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 152000
+        },
+        {
+          "title": "Waiting for the Day",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 144000
+        },
+        {
+          "title": "Long as She's Standing",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 152000
+        },
+        {
+          "title": "Nobody Rules",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 158000
+        },
+        {
+          "title": "Dirty Money",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 177000
+        }
+      ]
+    },
+    {
+      "mbid": "504565f1-bca8-4bc2-be4f-0c9a63626886",
+      "releaseMbid": "13e3dd03-1b01-4685-9c6e-f59f04d0a340",
+      "title": "XXV Nonstop",
+      "type": "ALBUM",
+      "releaseDate": "2011-10-28",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/504565f1-bca8-4bc2-be4f-0c9a63626886/front-1200",
+      "tracks": [
+        {
+          "title": "Clobberin' Time",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 69840
+        },
+        {
+          "title": "Injustice System!",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 113973
+        },
+        {
+          "title": "Sanctuary",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 114573
+        },
+        {
+          "title": "Scratch the Surface",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 165720
+        },
+        {
+          "title": "Us vs. Them",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 212160
+        },
+        {
+          "title": "The Deal",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 76213
+        },
+        {
+          "title": "Just Look Around",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 146693
+        },
+        {
+          "title": "Ratpack",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 49813
+        },
+        {
+          "title": "World Full of Hate",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 133186
+        },
+        {
+          "title": "Pushed Too Far",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 58253
+        },
+        {
+          "title": "GI Joe Headstomp",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 89693
+        },
+        {
+          "title": "Never Measure Up",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 105106
+        },
+        {
+          "title": "Chip Away",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 124253
+        },
+        {
+          "title": "Busted",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 104960
+        },
+        {
+          "title": "Locomotive",
+          "discNumber": 1,
+          "position": 15,
+          "durationMs": 143093
+        },
+        {
+          "title": "My Life",
+          "discNumber": 1,
+          "position": 16,
+          "durationMs": 50453
+        },
+        {
+          "title": "Friends Like You",
+          "discNumber": 1,
+          "position": 17,
+          "durationMs": 74120
+        },
+        {
+          "title": "Relentless",
+          "discNumber": 1,
+          "position": 18,
+          "durationMs": 134920
+        },
+        {
+          "title": "No Labels",
+          "discNumber": 1,
+          "position": 19,
+          "durationMs": 68306
+        },
+        {
+          "title": "Built to Last",
+          "discNumber": 1,
+          "position": 20,
+          "durationMs": 128093
+        },
+        {
+          "title": "Clobberin' Time (KRS-One Civilisation mix)",
+          "discNumber": 1,
+          "position": 21,
+          "durationMs": 120173
+        }
+      ]
+    },
+    {
+      "mbid": "e7bf9ec5-90e5-4b95-8392-ca31a8664734",
+      "releaseMbid": "3b72624d-54a3-4109-a477-93fdc7a65e3f",
+      "title": "Last Act of Defiance",
+      "type": "ALBUM",
+      "releaseDate": "2014-09-26",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/e7bf9ec5-90e5-4b95-8392-ca31a8664734/front-1200",
+      "tracks": [
+        {
+          "title": "Sound the Alarm",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 107867
+        },
+        {
+          "title": "2061",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 139013
+        },
+        {
+          "title": "Road Less Traveled",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 149453
+        },
+        {
+          "title": "Get Bronx",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 133107
+        },
+        {
+          "title": "Part of History",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 100680
+        },
+        {
+          "title": "Losing War",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 146000
+        },
+        {
+          "title": "Never Back Down",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 127000
+        },
+        {
+          "title": "Facing the Abyss",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 144523
+        },
+        {
+          "title": "Act Your Rage",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 87000
+        },
+        {
+          "title": "Disconnect Your Flesh",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 150040
+        },
+        {
+          "title": "Beltway Getaway",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 118267
+        },
+        {
+          "title": "Sidelined",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 155000
+        },
+        {
+          "title": "Outgunned",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 127413
+        },
+        {
+          "title": "Dnc",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 164000
+        },
+        {
+          "title": "Stand Down",
+          "discNumber": 1,
+          "position": 15,
+          "durationMs": 136220
+        },
+        {
+          "title": "With All Disrespect",
+          "discNumber": 1,
+          "position": 16,
+          "durationMs": 151058
+        }
+      ]
+    },
+    {
+      "mbid": "1c2582f6-9b7f-430c-9b18-6f4ec2546a67",
+      "releaseMbid": "a3f7a1a0-ee28-4df8-94b6-5c1262cab782",
+      "title": "When The Smoke Clears",
+      "type": "EP",
+      "releaseDate": "2016-11-04",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/1c2582f6-9b7f-430c-9b18-6f4ec2546a67/front-1200",
+      "tracks": [
+        {
+          "title": "When the Smoke Clears",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 115467
+        },
+        {
+          "title": "Black Venom",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 143787
+        },
+        {
+          "title": "Doomed Campaign",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 133743
+        },
+        {
+          "title": "Blood & Steel",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 131256
+        },
+        {
+          "title": "Fortress",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 159473
+        }
+      ]
+    },
+    {
+      "mbid": "7a1c30ab-4e17-4971-adfb-d223d89a4f59",
+      "releaseMbid": "34f64d98-0f0d-479b-b580-7dcb70e0471c",
+      "title": "Wake the Sleeping Dragon!",
+      "type": "ALBUM",
+      "releaseDate": "2018-11-02",
+      "description": null,
+      "coverUrl": null,
+      "tracks": [
+        {
+          "title": "Inner Vision",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 114240
+        },
+        {
+          "title": "That Crazy White Boy Shit",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 125320
+        },
+        {
+          "title": "The Snake (Break Free)",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 117867
+        },
+        {
+          "title": "Bull’s Anthem",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 122320
+        },
+        {
+          "title": "Robert Moses Was a Racist",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 88280
+        },
+        {
+          "title": "Self Important Shithead",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 58093
+        },
+        {
+          "title": "To the Wolves",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 99680
+        },
+        {
+          "title": "Always With Us",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 146453
+        },
+        {
+          "title": "Wake the Sleeping Dragon",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 122360
+        },
+        {
+          "title": "2+2",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 109360
+        },
+        {
+          "title": "Beef Between Vegans",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 132053
+        },
+        {
+          "title": "Hardcore Horseshoe",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 112560
+        },
+        {
+          "title": "Mental Furlough",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 136947
+        },
+        {
+          "title": "Deep State",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 113000
+        },
+        {
+          "title": "Bad Hombres",
+          "discNumber": 1,
+          "position": 15,
+          "durationMs": 121320
+        },
+        {
+          "title": "Work the System",
+          "discNumber": 1,
+          "position": 16,
+          "durationMs": 106333
+        },
+        {
+          "title": "The New Slavery",
+          "discNumber": 1,
+          "position": 17,
+          "durationMs": 158600
+        }
+      ]
+    }
+  ],
+  "pending": []
+}

@@ -1,0 +1,656 @@
+{
+  "generatedAt": "2026-12-02T11:55:21.980Z",
+  "source": "MusicBrainz (dados principais em CC0)",
+  "artist": {
+    "mbid": "465a30ad-9523-4949-93fb-78df96e0bd0d",
+    "name": "Plebe Rude",
+    "slug": "plebe-rude",
+    "type": "BAND",
+    "country": "BR",
+    "city": "Brazil",
+    "formedYear": 1981,
+    "disbandedYear": null,
+    "bio": null,
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/artist/465a30ad-9523-4949-93fb-78df96e0bd0d"
+      }
+    ],
+    "genres": [
+      "punk-rock",
+      "rock-nacional"
+    ]
+  },
+  "releases": [
+    {
+      "mbid": "a9479c56-b5e6-4022-ab3e-454a89b82b42",
+      "releaseMbid": "bf66d4ad-5a44-43dd-ab4a-1cee27c4dae7",
+      "title": "Nunca Fomos Tão Brasileiros",
+      "type": "ALBUM",
+      "releaseDate": "1987",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/a9479c56-b5e6-4022-ab3e-454a89b82b42/front-1200",
+      "tracks": [
+        {
+          "title": "Bravo Mundo Novo",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": null
+        },
+        {
+          "title": "Nova Era Techno",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": null
+        },
+        {
+          "title": "48",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": null
+        },
+        {
+          "title": "Não Tema",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": null
+        },
+        {
+          "title": "Censura",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": null
+        },
+        {
+          "title": "Nada",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": null
+        },
+        {
+          "title": "Nunca Fomos Tão Brasileiros",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": null
+        },
+        {
+          "title": "A Ida",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": null
+        },
+        {
+          "title": "Consumo",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": null
+        },
+        {
+          "title": "Códigos",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": null
+        },
+        {
+          "title": "Mentiras Por Enquanto",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": null
+        }
+      ]
+    },
+    {
+      "mbid": "17b58bcf-ee00-4afe-a36a-f122c7e44883",
+      "releaseMbid": "5d701cf4-645a-4f51-a45f-4b6950b5eb62",
+      "title": "Plebe Rude III",
+      "type": "ALBUM",
+      "releaseDate": "1988",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/17b58bcf-ee00-4afe-a36a-f122c7e44883/front-1200",
+      "tracks": [
+        {
+          "title": "Plebiscito",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 188000
+        },
+        {
+          "title": "Um Outro Lugar",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 276000
+        },
+        {
+          "title": "Valor",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 301000
+        },
+        {
+          "title": "Longe",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 156000
+        },
+        {
+          "title": "Tempo a Tempo",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 176000
+        },
+        {
+          "title": "O Traço que Separa",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 228000
+        },
+        {
+          "title": "A Serra",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 192000
+        },
+        {
+          "title": "2ª feriado",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 60000
+        },
+        {
+          "title": "Repente",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 373000
+        },
+        {
+          "title": "Modifique o Verbo",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 186000
+        }
+      ]
+    },
+    {
+      "mbid": "1f44a3fb-e919-430a-80d5-066801d1d027",
+      "releaseMbid": "5816676d-9685-456a-a0a0-23f87dbdaa5c",
+      "title": "Mais Raiva Do Que Medo",
+      "type": "ALBUM",
+      "releaseDate": "1993",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/1f44a3fb-e919-430a-80d5-066801d1d027/front-1200",
+      "tracks": [
+        {
+          "title": "Não Nos Diz Nada",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 167826
+        },
+        {
+          "title": "Sem Deus Sem Lei",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 172333
+        },
+        {
+          "title": "Este Ano",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 264666
+        },
+        {
+          "title": "Se Lembra",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 175440
+        },
+        {
+          "title": "Quando a Música Terminar",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 185466
+        },
+        {
+          "title": "Mais Tempo Que Dinheiro",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 188666
+        },
+        {
+          "title": "Aurora",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 196466
+        },
+        {
+          "title": "Mundo Real",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 193000
+        },
+        {
+          "title": "Exceção da Regra",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 164466
+        },
+        {
+          "title": "Ação, Solidão, Adeus",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 233066
+        },
+        {
+          "title": "Pressão Social",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 209493
+        }
+      ]
+    },
+    {
+      "mbid": "1a61d4f8-af6b-47b2-97e8-799a28c56244",
+      "releaseMbid": "14be30db-4bc9-4003-8e6c-6c7321af3bbc",
+      "title": "O Concreto Já Rachou",
+      "type": "ALBUM",
+      "releaseDate": "1999",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/1a61d4f8-af6b-47b2-97e8-799a28c56244/front-1200",
+      "tracks": [
+        {
+          "title": "Até Quando Esperar",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 268000
+        },
+        {
+          "title": "Proteção",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 129000
+        },
+        {
+          "title": "Johnny Vai À Guerra",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 211000
+        },
+        {
+          "title": "Minha Renda",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 158000
+        },
+        {
+          "title": "Sexo E Karatê",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 121000
+        },
+        {
+          "title": "Seu Jogo",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 240000
+        },
+        {
+          "title": "Brasília",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 169000
+        }
+      ]
+    },
+    {
+      "mbid": "bc3d651f-e665-4d0d-a979-d35acf61ab0c",
+      "releaseMbid": "156603cc-a500-4000-8ab8-7b4748bd071b",
+      "title": "R ao Contrário",
+      "type": "ALBUM",
+      "releaseDate": "2006",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/bc3d651f-e665-4d0d-a979-d35acf61ab0c/front-1200",
+      "tracks": [
+        {
+          "title": "O que se faz",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": null
+        },
+        {
+          "title": "E Quanto a Você?",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": null
+        },
+        {
+          "title": "Discórdia",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": null
+        },
+        {
+          "title": "Mil Gatos no Telhado",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": null
+        },
+        {
+          "title": "Suficiente Por Um Dia (ou Dois)",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": null
+        },
+        {
+          "title": "Traçado Que Parece o Meu",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": null
+        },
+        {
+          "title": "Mero Plebeu",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": null
+        },
+        {
+          "title": "Katarina",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": null
+        },
+        {
+          "title": "R ao Contrário",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": null
+        },
+        {
+          "title": "Dançando no Vazio",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": null
+        },
+        {
+          "title": "Remota Possibilidade",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": null
+        },
+        {
+          "title": "Voto Em Branco",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": null
+        }
+      ]
+    },
+    {
+      "mbid": "7868cef2-a2c9-467b-957d-21e722c9e1cd",
+      "releaseMbid": "2850f437-b373-4787-8b47-733e9393dbf9",
+      "title": "Nação Daltônica",
+      "type": "ALBUM",
+      "releaseDate": "2014",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/7868cef2-a2c9-467b-957d-21e722c9e1cd/front-1200",
+      "tracks": [
+        {
+          "title": "Retaliação",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 189000
+        },
+        {
+          "title": "Anos de Luta",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 256000
+        },
+        {
+          "title": "Mais Um Ano Você",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 238000
+        },
+        {
+          "title": "Que Te Fez Você",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 206000
+        },
+        {
+          "title": "Sua História",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 250000
+        },
+        {
+          "title": "Rude Resiliência",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 184000
+        },
+        {
+          "title": "Quem Pode Culpá-lo?",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 222000
+        },
+        {
+          "title": "Tudo Que Poderia Ser",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 231000
+        },
+        {
+          "title": "(Go Ahead) Without Me",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 185000
+        },
+        {
+          "title": "Três Passos",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 198000
+        }
+      ]
+    },
+    {
+      "mbid": "8161040b-7f11-4099-a32c-0c81d45a84a4",
+      "releaseMbid": "b2edaebd-47c1-453f-83eb-c07286617a14",
+      "title": "Evolução, Vol. 1",
+      "type": "ALBUM",
+      "releaseDate": "2019-12-06",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/8161040b-7f11-4099-a32c-0c81d45a84a4/front-1200",
+      "tracks": [
+        {
+          "title": "Evolução",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 221924
+        },
+        {
+          "title": "O Início",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 37343
+        },
+        {
+          "title": "A Nova Espécie",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 199877
+        },
+        {
+          "title": "O Fogo Que Ilumina o Caminho",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 143217
+        },
+        {
+          "title": "A Janela pro Céu",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 314894
+        },
+        {
+          "title": "A Queda de Roma",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 350577
+        },
+        {
+          "title": "Bring Out Your Dead",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 142120
+        },
+        {
+          "title": "Nova Fronteira",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 212468
+        },
+        {
+          "title": "Descobrimento da América",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 634689
+        },
+        {
+          "title": "Um Belo Dia em Florença",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 266332
+        },
+        {
+          "title": "Luz no Fim das Trevas, Pt. 1",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 125952
+        },
+        {
+          "title": "Luz no Fim das Trevas, Pt. 2",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 205573
+        },
+        {
+          "title": "A História Deja Vu",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 182949
+        },
+        {
+          "title": "A Mesma Mensagem",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 325917
+        }
+      ]
+    },
+    {
+      "mbid": "b11deea1-d5bf-495b-87e7-67caa708c44b",
+      "releaseMbid": "2d646e85-5c67-4176-8988-7e21487fdc24",
+      "title": "Evolução, Vol. 2",
+      "type": "ALBUM",
+      "releaseDate": "2023-03-22",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/b11deea1-d5bf-495b-87e7-67caa708c44b/front-1200",
+      "tracks": [
+        {
+          "title": "Eletricidade pela Cidade",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 34632
+        },
+        {
+          "title": "A Engrenagem",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 100123
+        },
+        {
+          "title": "Marchando pelo Aparato",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 85996
+        },
+        {
+          "title": "Batik",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 43885
+        },
+        {
+          "title": "No Pásaran",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 157338
+        },
+        {
+          "title": "Vitória",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 141344
+        },
+        {
+          "title": "O Preço Que Todos Pagarão",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 90779
+        },
+        {
+          "title": "A Hora de Parar",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 142442
+        },
+        {
+          "title": "Nova Era Tecno",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 184830
+        },
+        {
+          "title": "A Quieta Desolação",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 178259
+        },
+        {
+          "title": "68",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 301235
+        },
+        {
+          "title": "Nosso Nome na Lua",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 223390
+        },
+        {
+          "title": "Não É Fácil Explicar para uma Criança",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 266726
+        },
+        {
+          "title": "O Fim",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 51263
+        },
+        {
+          "title": "O Pêndulo da História",
+          "discNumber": 1,
+          "position": 15,
+          "durationMs": 601538
+        }
+      ]
+    }
+  ],
+  "pending": []
+}

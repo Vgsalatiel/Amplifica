@@ -1,0 +1,977 @@
+{
+  "generatedAt": "2026-12-02T12:12:31.644Z",
+  "source": "MusicBrainz (dados principais em CC0)",
+  "artist": {
+    "mbid": "40b7efb7-1268-4a80-b354-600afdcbe9e2",
+    "name": "Hatebreed",
+    "slug": "hatebreed",
+    "type": "BAND",
+    "country": "US",
+    "city": "Bridgeport",
+    "formedYear": 1995,
+    "disbandedYear": null,
+    "bio": null,
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/artist/40b7efb7-1268-4a80-b354-600afdcbe9e2"
+      }
+    ],
+    "genres": [
+      "hardcore",
+      "metalcore"
+    ]
+  },
+  "releases": [
+    {
+      "mbid": "a1b31058-08d3-39bd-839c-3e17e705adca",
+      "releaseMbid": "26d93922-9a9c-49a9-a8eb-892827203972",
+      "title": "Under the Knife",
+      "type": "EP",
+      "releaseDate": "1996-11-13",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/a1b31058-08d3-39bd-839c-3e17e705adca/front-1200",
+      "tracks": [
+        {
+          "title": "Smash Your Enemies",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 132133
+        },
+        {
+          "title": "Kill an Addict",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 62253
+        },
+        {
+          "title": "Under the Knife",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 93466
+        },
+        {
+          "title": "Filth",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 102853
+        }
+      ]
+    },
+    {
+      "mbid": "939af3d8-1687-34be-9805-e371b93bb38e",
+      "releaseMbid": "a6fe0f2d-2a88-438e-bc55-2e32c576bfa8",
+      "title": "Satisfaction Is the Death of Desire",
+      "type": "ALBUM",
+      "releaseDate": "1997-11-11",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/939af3d8-1687-34be-9805-e371b93bb38e/front-1200",
+      "tracks": [
+        {
+          "title": "Empty Promises",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 78893
+        },
+        {
+          "title": "Burn the Lies",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 105840
+        },
+        {
+          "title": "Before Dishonor",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 158573
+        },
+        {
+          "title": "Puritan",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 131053
+        },
+        {
+          "title": "Conceived Through an Act of Violence",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 104093
+        },
+        {
+          "title": "Afflicted Past",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 101586
+        },
+        {
+          "title": "Prepare for War",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 120720
+        },
+        {
+          "title": "Not One Truth",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 122000
+        },
+        {
+          "title": "Betrayed by Life",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 99213
+        },
+        {
+          "title": "Mark My Words",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 111226
+        },
+        {
+          "title": "Last Breath",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 93426
+        },
+        {
+          "title": "Burial for the Living",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 100293
+        },
+        {
+          "title": "Worlds Apart",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 124413
+        },
+        {
+          "title": "Driven by Suffering",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 94213
+        }
+      ]
+    },
+    {
+      "mbid": "5e50a843-28d6-3b65-9df3-9d3d7a7119f0",
+      "releaseMbid": "c3484b8e-7b9c-3d87-bfcc-64986c7bf9ab",
+      "title": "Perseverance",
+      "type": "ALBUM",
+      "releaseDate": "2002-03-26",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/5e50a843-28d6-3b65-9df3-9d3d7a7119f0/front-1200",
+      "tracks": [
+        {
+          "title": "Proven",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 155866
+        },
+        {
+          "title": "Perseverance",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 140640
+        },
+        {
+          "title": "You're Never Alone",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 201600
+        },
+        {
+          "title": "I Will Be Heard",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 178666
+        },
+        {
+          "title": "A Call for Blood",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 185360
+        },
+        {
+          "title": "Below the Bottom",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 145973
+        },
+        {
+          "title": "We Still Fight",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 95093
+        },
+        {
+          "title": "Unloved",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 157866
+        },
+        {
+          "title": "Bloodsoaked Memories",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 172973
+        },
+        {
+          "title": "Hollow Ground",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 159560
+        },
+        {
+          "title": "Final Prayer",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 132706
+        },
+        {
+          "title": "Smash Your Enemies",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 129533
+        },
+        {
+          "title": "Healing to Suffer Again",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 169693
+        },
+        {
+          "title": "Judgement Strikes (Unbreakable)",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 85933
+        },
+        {
+          "title": "Remain Nameless",
+          "discNumber": 1,
+          "position": 15,
+          "durationMs": 170706
+        },
+        {
+          "title": "Outro",
+          "discNumber": 1,
+          "position": 16,
+          "durationMs": 38400
+        }
+      ]
+    },
+    {
+      "mbid": "4ec2bfa3-1dec-3f74-a4d6-c678086c973a",
+      "releaseMbid": "5dcadd78-4d53-3751-a96b-7911444e1934",
+      "title": "The Rise of Brutality",
+      "type": "ALBUM",
+      "releaseDate": "2003-03-11",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/4ec2bfa3-1dec-3f74-a4d6-c678086c973a/front-1200",
+      "tracks": [
+        {
+          "title": "Tear It Down",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 107786
+        },
+        {
+          "title": "Straight to Your Face",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 137400
+        },
+        {
+          "title": "Facing What Consumes You",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 209400
+        },
+        {
+          "title": "Live for This",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 170186
+        },
+        {
+          "title": "Doomsayer",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 203133
+        },
+        {
+          "title": "Another Day Another Vendetta",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 184280
+        },
+        {
+          "title": "A Lesson Lived Is a Lesson Learned",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 123853
+        },
+        {
+          "title": "Beholder of Justice",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 164200
+        },
+        {
+          "title": "This Is Now",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 216800
+        },
+        {
+          "title": "Voice of Contention",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 147693
+        },
+        {
+          "title": "Choose or Be Chosen",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 99013
+        },
+        {
+          "title": "Confide in No One",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 158840
+        }
+      ]
+    },
+    {
+      "mbid": "db318879-9caf-354c-b0dd-2e0f172d602d",
+      "releaseMbid": "32728f30-7977-3249-bcee-8401386ba33a",
+      "title": "Supremacy",
+      "type": "ALBUM",
+      "releaseDate": "2006-07-27",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/db318879-9caf-354c-b0dd-2e0f172d602d/front-1200",
+      "tracks": [
+        {
+          "title": "Defeatist",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 199413
+        },
+        {
+          "title": "Horrors of Self",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 149426
+        },
+        {
+          "title": "Mind Over All",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 119066
+        },
+        {
+          "title": "To the Threshold",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 169546
+        },
+        {
+          "title": "Give Wings to My Triumph",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 185666
+        },
+        {
+          "title": "Destroy Everything",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 209066
+        },
+        {
+          "title": "Divine Judgment",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 148533
+        },
+        {
+          "title": "Immortal Enemies",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 149520
+        },
+        {
+          "title": "The Most Truth",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 164240
+        },
+        {
+          "title": "Never Let It Die",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 219866
+        },
+        {
+          "title": "Spitting Venom",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 169586
+        },
+        {
+          "title": "As Diehard as They Come",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 136960
+        },
+        {
+          "title": "Supremacy of Self",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 167760
+        }
+      ]
+    },
+    {
+      "mbid": "219270c0-b7e4-393f-a4e1-a6eac5afbd95",
+      "releaseMbid": "933a00f6-5b15-35a6-8803-6336d2f81d04",
+      "title": "For the Lions",
+      "type": "ALBUM",
+      "releaseDate": "2009-05-05",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/219270c0-b7e4-393f-a4e1-a6eac5afbd95/front-1200",
+      "tracks": [
+        {
+          "title": "Ghosts of War",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 240160
+        },
+        {
+          "title": "Suicidal Maniac",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 186133
+        },
+        {
+          "title": "Escape",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 277920
+        },
+        {
+          "title": "Hatebreeders",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 171786
+        },
+        {
+          "title": "Set It Off",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 157080
+        },
+        {
+          "title": "Thirsty and Miserable",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 141373
+        },
+        {
+          "title": "All I Had I Gave",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 195520
+        },
+        {
+          "title": "Your Mistake",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 103226
+        },
+        {
+          "title": "I’m in Pain",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 251000
+        },
+        {
+          "title": "It’s the Limit",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 100733
+        },
+        {
+          "title": "Refuse/Resist",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 187880
+        },
+        {
+          "title": "Supertouch/Shitfit",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 141800
+        },
+        {
+          "title": "Evil Minds",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 57706
+        },
+        {
+          "title": "Shut Me Out",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 134253
+        },
+        {
+          "title": "Sick of Talk",
+          "discNumber": 1,
+          "position": 15,
+          "durationMs": 38506
+        },
+        {
+          "title": "Life Is Pain",
+          "discNumber": 1,
+          "position": 16,
+          "durationMs": 201440
+        },
+        {
+          "title": "Hear Me",
+          "discNumber": 1,
+          "position": 17,
+          "durationMs": 114760
+        },
+        {
+          "title": "Boxed In",
+          "discNumber": 1,
+          "position": 18,
+          "durationMs": 179333
+        }
+      ]
+    },
+    {
+      "mbid": "76d621cf-76ca-4abd-979e-d6b7536640e7",
+      "releaseMbid": "5d4b50b6-0afb-336e-972f-97ce90f89a25",
+      "title": "Hatebreed",
+      "type": "ALBUM",
+      "releaseDate": "2009-09-29",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/76d621cf-76ca-4abd-979e-d6b7536640e7/front-1200",
+      "tracks": [
+        {
+          "title": "Become the Fuse",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 147906
+        },
+        {
+          "title": "Not My Master",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 194693
+        },
+        {
+          "title": "Between Hell and a Heartbeat",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 174280
+        },
+        {
+          "title": "In Ashes They Shall Reap",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 201026
+        },
+        {
+          "title": "Hands of a Dying Man",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 168693
+        },
+        {
+          "title": "Everyone Bleeds Now",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 176773
+        },
+        {
+          "title": "No Halos for the Heartless",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 177093
+        },
+        {
+          "title": "Through the Thorns",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 204066
+        },
+        {
+          "title": "Every Lasting Scar",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 194053
+        },
+        {
+          "title": "As Damaged as Me",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 141280
+        },
+        {
+          "title": "Words Became Untruth",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 153493
+        },
+        {
+          "title": "Undiminished",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 259320
+        },
+        {
+          "title": "Merciless Tide",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 160973
+        },
+        {
+          "title": "Pollution of the Soul",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 165520
+        }
+      ]
+    },
+    {
+      "mbid": "f1ed76cb-d42f-475e-83af-9148292c9d9f",
+      "releaseMbid": "a1ed0685-cbde-40e0-8fa6-14c62a02cae8",
+      "title": "The Divinity of Purpose",
+      "type": "ALBUM",
+      "releaseDate": "2013-01-25",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/f1ed76cb-d42f-475e-83af-9148292c9d9f/front-1200",
+      "tracks": [
+        {
+          "title": "Put It to the Torch",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 132146
+        },
+        {
+          "title": "Honor Never Dies",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 192280
+        },
+        {
+          "title": "Own Your World",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 219453
+        },
+        {
+          "title": "The Language",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 194866
+        },
+        {
+          "title": "Before the Fight Ends You",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 197893
+        },
+        {
+          "title": "Indivisible",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 176133
+        },
+        {
+          "title": "Dead Man Breathing",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 199826
+        },
+        {
+          "title": "The Divinity of Purpose",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 219813
+        },
+        {
+          "title": "Nothing Scars Me",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 188173
+        },
+        {
+          "title": "Bitter Truth",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 160666
+        },
+        {
+          "title": "Boundless (Time to Murder It)",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 201320
+        }
+      ]
+    },
+    {
+      "mbid": "f02c8030-d797-449c-82ac-387f0978fd88",
+      "releaseMbid": "68d9934b-0bcd-46e4-96b6-2a94e842db3d",
+      "title": "The Concrete Confessional",
+      "type": "ALBUM",
+      "releaseDate": "2016-05-13",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/f02c8030-d797-449c-82ac-387f0978fd88/front-1200",
+      "tracks": [
+        {
+          "title": "A.D.",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 170866
+        },
+        {
+          "title": "Looking Down the Barrel of Today",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 161626
+        },
+        {
+          "title": "Seven Enemies",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 125493
+        },
+        {
+          "title": "In the Walls",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 130280
+        },
+        {
+          "title": "From Grace We’ve Fallen",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 161280
+        },
+        {
+          "title": "Us Against Us",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 124840
+        },
+        {
+          "title": "Something’s Off",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 229493
+        },
+        {
+          "title": "Remember When",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 160706
+        },
+        {
+          "title": "Slaughtered in Their Dreams",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 136506
+        },
+        {
+          "title": "The Apex Within",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 149413
+        },
+        {
+          "title": "Walking the Knife",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 156453
+        },
+        {
+          "title": "Dissonance",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 132906
+        },
+        {
+          "title": "Serve Your Masters",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 175146
+        }
+      ]
+    },
+    {
+      "mbid": "b1512b0a-9614-4308-b3e5-f9e74ae1c127",
+      "releaseMbid": "7f704e2b-c896-4cfe-b419-3db8d2b53f0c",
+      "title": "Weight of the False Self",
+      "type": "ALBUM",
+      "releaseDate": "2020-11-27",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/b1512b0a-9614-4308-b3e5-f9e74ae1c127/front-1200",
+      "tracks": [
+        {
+          "title": "Instinctive (Slaughterlust)",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 172000
+        },
+        {
+          "title": "Let Them All Rot",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 165000
+        },
+        {
+          "title": "Set It Right (Start with Yourself)",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 165000
+        },
+        {
+          "title": "Weight of the False Self",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 163000
+        },
+        {
+          "title": "Cling to Life",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 187000
+        },
+        {
+          "title": "A Stroke of Red",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 196000
+        },
+        {
+          "title": "Dig Your Way Out",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 135000
+        },
+        {
+          "title": "This I Earned",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 185000
+        },
+        {
+          "title": "Wings of the Vulture",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 161000
+        },
+        {
+          "title": "The Herd Will Scatter",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 186000
+        },
+        {
+          "title": "From Gold to Gray",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 173000
+        },
+        {
+          "title": "Invoking Dominance",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 198000
+        }
+      ]
+    },
+    {
+      "mbid": "b918751c-4ff4-453e-95df-9b1f86c9d928",
+      "releaseMbid": "662044a7-dfb3-45f1-a0c9-e4812822b546",
+      "title": "Fatal Paradox",
+      "type": "ALBUM",
+      "releaseDate": "2026-11-06",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/b918751c-4ff4-453e-95df-9b1f86c9d928/front-1200",
+      "tracks": [
+        {
+          "title": "Kill Count Increase",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 149000
+        },
+        {
+          "title": "The Carrion Choir",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 185000
+        },
+        {
+          "title": "Decisions Become Destinies",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 191000
+        },
+        {
+          "title": "Total Invincible",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 159000
+        },
+        {
+          "title": "Fatal Paradox",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 162000
+        },
+        {
+          "title": "Still a Threat",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 202000
+        },
+        {
+          "title": "Sacrifice Season",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 242000
+        },
+        {
+          "title": "Truth Is a Lion",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 175000
+        },
+        {
+          "title": "Make the Demons Obey",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 172000
+        },
+        {
+          "title": "None Left to Save",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 394000
+        },
+        {
+          "title": "Poison Planet",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 85000
+        }
+      ]
+    }
+  ],
+  "pending": []
+}

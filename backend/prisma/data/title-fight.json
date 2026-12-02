@@ -1,0 +1,475 @@
+{
+  "generatedAt": "2026-12-02T12:04:06.273Z",
+  "source": "MusicBrainz (dados principais em CC0)",
+  "artist": {
+    "mbid": "1154d345-8061-4d04-a52a-6214288523ac",
+    "name": "Title Fight",
+    "slug": "title-fight",
+    "type": "BAND",
+    "country": "US",
+    "city": "Kingston",
+    "formedYear": 2003,
+    "disbandedYear": 2018,
+    "bio": null,
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/artist/1154d345-8061-4d04-a52a-6214288523ac"
+      }
+    ],
+    "genres": [
+      "post-hardcore",
+      "emo"
+    ]
+  },
+  "releases": [
+    {
+      "mbid": "bd4020db-4098-4574-83c8-f9bc2bb0fcb4",
+      "releaseMbid": "5890a3cd-bf8b-4f43-98d2-008e11c65e43",
+      "title": "Down For The Count",
+      "type": "EP",
+      "releaseDate": "2003",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/bd4020db-4098-4574-83c8-f9bc2bb0fcb4/front-1200",
+      "tracks": [
+        {
+          "title": "Negative Nancy",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 104000
+        },
+        {
+          "title": "Major Gain",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 88000
+        },
+        {
+          "title": "Surf, Sand, and Hardcore",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 180000
+        },
+        {
+          "title": "Down for the Count",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 125000
+        },
+        {
+          "title": "Ignorant",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 113000
+        }
+      ]
+    },
+    {
+      "mbid": "77811e0f-45dc-4d2d-bc91-5a67ecaa971b",
+      "releaseMbid": "1b5dec4c-a5c0-4f5d-8da4-f416ad1872db",
+      "title": "Light Up the Eyes",
+      "type": "EP",
+      "releaseDate": "2006",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/77811e0f-45dc-4d2d-bc91-5a67ecaa971b/front-1200",
+      "tracks": [
+        {
+          "title": "Light Up the Eyes",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 175000
+        },
+        {
+          "title": "Hope",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 132000
+        },
+        {
+          "title": "53 Reynolds",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 125000
+        },
+        {
+          "title": "Call It Quits",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 120000
+        },
+        {
+          "title": "Let Down",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 188000
+        },
+        {
+          "title": "Flying Solo",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 194000
+        }
+      ]
+    },
+    {
+      "mbid": "a913e46e-aff8-4e1c-8edd-5727f02b62aa",
+      "releaseMbid": "a186117e-6571-4aa0-9953-4f34a074692b",
+      "title": "Kingston",
+      "type": "EP",
+      "releaseDate": "2008",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/a913e46e-aff8-4e1c-8edd-5727f02b62aa/front-1200",
+      "tracks": [
+        {
+          "title": "Memorial Field",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 135000
+        },
+        {
+          "title": "Loud and Clear",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 187000
+        },
+        {
+          "title": "Youreyeah",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 132000
+        }
+      ]
+    },
+    {
+      "mbid": "3a5d052a-ecf7-4c02-9836-3f7570ebb059",
+      "releaseMbid": "3070654a-4052-4a77-b0a1-81ee4b0d1e82",
+      "title": "The Last Thing You Forget",
+      "type": "EP",
+      "releaseDate": "2009-07-01",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/3a5d052a-ecf7-4c02-9836-3f7570ebb059/front-1200",
+      "tracks": [
+        {
+          "title": "Symmetry",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 134321
+        },
+        {
+          "title": "Introvert",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 122044
+        },
+        {
+          "title": "No One Stays at the Top Forever",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 131239
+        },
+        {
+          "title": "Western Haikus",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 121182
+        }
+      ]
+    },
+    {
+      "mbid": "abc44a88-a89a-4809-87f7-5064001b015d",
+      "releaseMbid": "fc3d4101-866a-4c1a-9b5e-4f21b80a50d3",
+      "title": "Shed",
+      "type": "ALBUM",
+      "releaseDate": "2011-05-03",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/abc44a88-a89a-4809-87f7-5064001b015d/front-1200",
+      "tracks": [
+        {
+          "title": "Coxton Yard",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 89613
+        },
+        {
+          "title": "Shed",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 136826
+        },
+        {
+          "title": "Flood of ’72",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 116600
+        },
+        {
+          "title": "Society",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 83360
+        },
+        {
+          "title": "You Can’t Say Kingston Doesn’t Love You",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 102773
+        },
+        {
+          "title": "Crescent-Shaped Depression",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 159653
+        },
+        {
+          "title": "Safe in Your Skin",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 154800
+        },
+        {
+          "title": "Where Am I?",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 186026
+        },
+        {
+          "title": "Your Screen Door",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 128613
+        },
+        {
+          "title": "27",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 147546
+        },
+        {
+          "title": "Stab",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 120706
+        },
+        {
+          "title": "GMT (Greenwich Mean Time)",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 217613
+        },
+        {
+          "title": "Dreamcatcher",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 87000
+        }
+      ]
+    },
+    {
+      "mbid": "fa2a6003-18d9-48d4-971a-f0608154f076",
+      "releaseMbid": "1ca6a3a4-c399-47dd-a8b4-2121f77b29b0",
+      "title": "Floral Green",
+      "type": "ALBUM",
+      "releaseDate": "2012-09-18",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/fa2a6003-18d9-48d4-971a-f0608154f076/front-1200",
+      "tracks": [
+        {
+          "title": "Numb, but I Still Feel It",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 185186
+        },
+        {
+          "title": "Leaf",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 154986
+        },
+        {
+          "title": "Like a Ritual",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 190053
+        },
+        {
+          "title": "Secret Society",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 188480
+        },
+        {
+          "title": "Head in the Ceiling Fan",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 241546
+        },
+        {
+          "title": "Make You Cry",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 175853
+        },
+        {
+          "title": "Sympathy",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 173626
+        },
+        {
+          "title": "Frown",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 141333
+        },
+        {
+          "title": "Calloused",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 124066
+        },
+        {
+          "title": "Lefty",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 242480
+        },
+        {
+          "title": "In‐Between",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 173613
+        }
+      ]
+    },
+    {
+      "mbid": "2277467b-e63b-49b9-8859-e026dcdd23df",
+      "releaseMbid": "6b60143d-5ad8-41ae-a319-eb2bf6d0edcf",
+      "title": "Crescent‐Shaped Depression / Faceghost",
+      "type": "EP",
+      "releaseDate": "2013-04-20",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/2277467b-e63b-49b9-8859-e026dcdd23df/front-1200",
+      "tracks": [
+        {
+          "title": "Crescent‐Shaped Depression",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 144692
+        },
+        {
+          "title": "Faceghost",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 142080
+        }
+      ]
+    },
+    {
+      "mbid": "09a068f3-5d87-46eb-b919-be18641917df",
+      "releaseMbid": "9db29abb-e0db-4ac4-beb6-5e64c421f63b",
+      "title": "Spring Songs",
+      "type": "EP",
+      "releaseDate": "2013-11-12",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/09a068f3-5d87-46eb-b919-be18641917df/front-1200",
+      "tracks": [
+        {
+          "title": "Blush",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 172645
+        },
+        {
+          "title": "Be a Toy",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 184864
+        },
+        {
+          "title": "Receiving Line",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 234204
+        },
+        {
+          "title": "Hypnotize",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 146065
+        }
+      ]
+    },
+    {
+      "mbid": "d3393fce-2571-4ae1-9ff0-c65f6af44b89",
+      "releaseMbid": "25da5e59-1f8c-4d2c-a172-818ca55a3b88",
+      "title": "Hyperview",
+      "type": "ALBUM",
+      "releaseDate": "2015-02-03",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/d3393fce-2571-4ae1-9ff0-c65f6af44b89/front-1200",
+      "tracks": [
+        {
+          "title": "Murder Your Memory",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 156720
+        },
+        {
+          "title": "Chlorine",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 188307
+        },
+        {
+          "title": "Hypernight",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 176307
+        },
+        {
+          "title": "Mrahc",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 131627
+        },
+        {
+          "title": "Your Pain Is Mine Now",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 243787
+        },
+        {
+          "title": "Rose of Sharon",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 170227
+        },
+        {
+          "title": "Trace Me Onto You",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 242827
+        },
+        {
+          "title": "Liar’s Love",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 206733
+        },
+        {
+          "title": "Dizzy",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 261466
+        },
+        {
+          "title": "New Vision",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 134427
+        }
+      ]
+    }
+  ],
+  "pending": []
+}

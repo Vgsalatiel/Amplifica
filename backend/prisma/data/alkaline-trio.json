@@ -1,0 +1,1301 @@
+{
+  "generatedAt": "2026-12-02T12:18:19.332Z",
+  "source": "MusicBrainz (dados principais em CC0)",
+  "artist": {
+    "mbid": "69421e11-e4c3-4854-951b-ceab4972e38e",
+    "name": "Alkaline Trio",
+    "slug": "alkaline-trio",
+    "type": "BAND",
+    "country": "US",
+    "city": "McHenry",
+    "formedYear": 1996,
+    "disbandedYear": null,
+    "bio": null,
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/artist/69421e11-e4c3-4854-951b-ceab4972e38e"
+      }
+    ],
+    "genres": [
+      "punk-rock",
+      "pop-punk"
+    ]
+  },
+  "releases": [
+    {
+      "mbid": "ae135e9b-fdf0-34e5-9c9b-caf58382ee3b",
+      "releaseMbid": "43fe91e6-a15f-4289-819c-fae58d7d4a76",
+      "title": "For Your Lungs Only",
+      "type": "EP",
+      "releaseDate": "1998",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/ae135e9b-fdf0-34e5-9c9b-caf58382ee3b/front-1200",
+      "tracks": [
+        {
+          "title": "Snake Oil Tanker",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 81000
+        },
+        {
+          "title": "Southern Rock",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 185000
+        },
+        {
+          "title": "Cooking Wine",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 139000
+        },
+        {
+          "title": "For Your Lungs Only",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 145000
+        }
+      ]
+    },
+    {
+      "mbid": "292893a7-e8c8-354f-b8c1-492071f2fc4f",
+      "releaseMbid": "ba91b80e-7008-44c1-8f46-62d4bb813e44",
+      "title": "Goddamnit",
+      "type": "ALBUM",
+      "releaseDate": "1998-10-02",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/292893a7-e8c8-354f-b8c1-492071f2fc4f/front-1200",
+      "tracks": [
+        {
+          "title": "Cringe",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 145946
+        },
+        {
+          "title": "Cop",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 140013
+        },
+        {
+          "title": "San Francisco",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 234706
+        },
+        {
+          "title": "Nose Over Tail",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 161746
+        },
+        {
+          "title": "As You Were",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 133400
+        },
+        {
+          "title": "Enjoy Your Day",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 139986
+        },
+        {
+          "title": "Clavicle",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 150880
+        },
+        {
+          "title": "My Little Needle",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 182440
+        },
+        {
+          "title": "Southern Rock",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 189386
+        },
+        {
+          "title": "Message From Kathlene",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 201253
+        },
+        {
+          "title": "Trouble Breathing",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 237706
+        },
+        {
+          "title": "Sorry About That",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 199266
+        }
+      ]
+    },
+    {
+      "mbid": "9e1a627f-8b36-3800-bdae-ca75b1c4cda7",
+      "releaseMbid": "67314649-5696-453d-b7f8-af9a494064b6",
+      "title": "I Lied My Face Off",
+      "type": "EP",
+      "releaseDate": "1999-07-20",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/9e1a627f-8b36-3800-bdae-ca75b1c4cda7/front-1200",
+      "tracks": [
+        {
+          "title": "Goodbye Forever",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 170360
+        },
+        {
+          "title": "This Is Getting Over You",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 287666
+        },
+        {
+          "title": "Bleeder",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 271066
+        },
+        {
+          "title": "I Lied My Face Off",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 247053
+        }
+      ]
+    },
+    {
+      "mbid": "edeb934b-6d1d-3822-b6d7-e4a1c841ff4e",
+      "releaseMbid": "ffd13b34-ca96-44d6-857d-22325c560189",
+      "title": "Maybe I’ll Catch Fire",
+      "type": "ALBUM",
+      "releaseDate": "2000-03-14",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/edeb934b-6d1d-3822-b6d7-e4a1c841ff4e/front-1200",
+      "tracks": [
+        {
+          "title": "Keep ’em Coming",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 250266
+        },
+        {
+          "title": "Madam Me",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 179853
+        },
+        {
+          "title": "You’ve Got So Far to Go",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 194786
+        },
+        {
+          "title": "Fuck You Aurora",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 289706
+        },
+        {
+          "title": "Sleepyhead",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 236173
+        },
+        {
+          "title": "Maybe I’ll Catch Fire",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 187480
+        },
+        {
+          "title": "Tuck Me In",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 159466
+        },
+        {
+          "title": "She Took Him to the Lake",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 160706
+        },
+        {
+          "title": "5‐3‐10‐4",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 176066
+        },
+        {
+          "title": "Radio",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 281040
+        }
+      ]
+    },
+    {
+      "mbid": "2dd61d00-3771-34cf-befa-a75ae2cfd5b8",
+      "releaseMbid": "c68488f7-2252-497b-973e-4f6113550104",
+      "title": "From Here to Infirmary",
+      "type": "ALBUM",
+      "releaseDate": "2001-04-03",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/2dd61d00-3771-34cf-befa-a75ae2cfd5b8/front-1200",
+      "tracks": [
+        {
+          "title": "Private Eye",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 210173
+        },
+        {
+          "title": "Mr. Chainsaw",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 185400
+        },
+        {
+          "title": "Take Lots With Alcohol",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 193826
+        },
+        {
+          "title": "Stupid Kid",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 143533
+        },
+        {
+          "title": "Another Innocent Girl",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 217773
+        },
+        {
+          "title": "Steamer Trunk",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 170133
+        },
+        {
+          "title": "You’re Dead",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 230693
+        },
+        {
+          "title": "Armageddon",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 169173
+        },
+        {
+          "title": "I’m Dying Tomorrow",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 138693
+        },
+        {
+          "title": "Bloodied Up",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 171800
+        },
+        {
+          "title": "Trucks and Trains",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 196533
+        },
+        {
+          "title": "Crawl",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 265266
+        }
+      ]
+    },
+    {
+      "mbid": "35bac29f-3c0b-3057-8607-f4c3bef9e287",
+      "releaseMbid": "d09eb97a-d4d9-4aec-ac81-524f4ee1c09d",
+      "title": "Good Mourning",
+      "type": "ALBUM",
+      "releaseDate": "2003-05-12",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/35bac29f-3c0b-3057-8607-f4c3bef9e287/front-1200",
+      "tracks": [
+        {
+          "title": "This Could Be Love",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 228733
+        },
+        {
+          "title": "We’ve Had Enough",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 171400
+        },
+        {
+          "title": "One Hundred Stories",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 219840
+        },
+        {
+          "title": "Continental",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 207826
+        },
+        {
+          "title": "All on Black",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 240133
+        },
+        {
+          "title": "Emma",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 162573
+        },
+        {
+          "title": "Fatally Yours",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 136000
+        },
+        {
+          "title": "Every Thug Needs a Lady",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 197866
+        },
+        {
+          "title": "Blue Carolina",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 207626
+        },
+        {
+          "title": "Donner Party (All Night)",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 163800
+        },
+        {
+          "title": "If We Never Go Inside",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 225733
+        },
+        {
+          "title": "Blue in the Face",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 182400
+        },
+        {
+          "title": "Dead End Road",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 188973
+        },
+        {
+          "title": "Old School Reasons",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 171933
+        }
+      ]
+    },
+    {
+      "mbid": "863b1278-77c1-334e-bd71-5daefec1069c",
+      "releaseMbid": "e12cd94d-9063-4285-8862-fff1d1214026",
+      "title": "Red Amendment",
+      "type": "EP",
+      "releaseDate": "2005",
+      "description": null,
+      "coverUrl": null,
+      "tracks": [
+        {
+          "title": "Time to Waste (Matt’s home demo)",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 208000
+        },
+        {
+          "title": "Dethbed (Matt’s home demo)",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 146000
+        },
+        {
+          "title": "I Was a Prayer (demo)",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 166000
+        },
+        {
+          "title": "Mercy Me (Matt’s home demo)",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 191000
+        }
+      ]
+    },
+    {
+      "mbid": "16521034-8046-39e2-b241-72ad50f7971d",
+      "releaseMbid": "f1baf215-560d-4515-8043-746790d969c4",
+      "title": "Crimson",
+      "type": "ALBUM",
+      "releaseDate": "2005-05-23",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/16521034-8046-39e2-b241-72ad50f7971d/front-1200",
+      "tracks": [
+        {
+          "title": "Time to Waste",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 251986
+        },
+        {
+          "title": "The Poison",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 124560
+        },
+        {
+          "title": "Burn",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 245373
+        },
+        {
+          "title": "Mercy Me",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 169573
+        },
+        {
+          "title": "Dethbed",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 183533
+        },
+        {
+          "title": "Settle for Satin",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 229320
+        },
+        {
+          "title": "Sadie",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 279560
+        },
+        {
+          "title": "Fall Victim",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 198266
+        },
+        {
+          "title": "I Was a Prayer",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 156853
+        },
+        {
+          "title": "Prevent This Tragedy",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 186800
+        },
+        {
+          "title": "Back to Hell",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 174440
+        },
+        {
+          "title": "Your Neck",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 195693
+        },
+        {
+          "title": "Smoke",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 179413
+        }
+      ]
+    },
+    {
+      "mbid": "7ae3b503-1216-3a8e-bf66-308d07e4ac67",
+      "releaseMbid": "428c37a5-cbbe-4d2b-b69d-465a7dc81c96",
+      "title": "Agony & Irony EP",
+      "type": "EP",
+      "releaseDate": "2008-04-22",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/7ae3b503-1216-3a8e-bf66-308d07e4ac67/front-1200",
+      "tracks": [
+        {
+          "title": "Help Me",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 226000
+        },
+        {
+          "title": "In Vein",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 238000
+        },
+        {
+          "title": "Into the Night",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 203000
+        }
+      ]
+    },
+    {
+      "mbid": "42da9847-9961-4e7c-b26b-b4f76c14ad0f",
+      "releaseMbid": "1cdaeaa8-09a4-47bd-bccc-68b28ad1264d",
+      "title": "Agony & Irony",
+      "type": "ALBUM",
+      "releaseDate": "2008-07-01",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/42da9847-9961-4e7c-b26b-b4f76c14ad0f/front-1200",
+      "tracks": [
+        {
+          "title": "Calling All Skeletons",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 198800
+        },
+        {
+          "title": "Help Me",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 224480
+        },
+        {
+          "title": "In Vein",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 236600
+        },
+        {
+          "title": "Over and Out",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 193680
+        },
+        {
+          "title": "I Found Away",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 240813
+        },
+        {
+          "title": "Do You Wanna Know",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 216507
+        },
+        {
+          "title": "Live Young, Die Fast",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 253760
+        },
+        {
+          "title": "Love, Love, Kiss, Kiss",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 205320
+        },
+        {
+          "title": "Lost and Rendered",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 202600
+        },
+        {
+          "title": "Ruin It",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 216067
+        },
+        {
+          "title": "Into the Night",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 202547
+        },
+        {
+          "title": "In My Stomach",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 233080
+        }
+      ]
+    },
+    {
+      "mbid": "1daf7391-ee16-4a05-9dce-6edc46f3538d",
+      "releaseMbid": "7e190ecc-b705-4eba-9dd5-f163a949d520",
+      "title": "This Addiction",
+      "type": "ALBUM",
+      "releaseDate": "2010-02-19",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/1daf7391-ee16-4a05-9dce-6edc46f3538d/front-1200",
+      "tracks": [
+        {
+          "title": "This Addiction",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 154866
+        },
+        {
+          "title": "Dine, Dine My Darling",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 178026
+        },
+        {
+          "title": "Lead Poisoning",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 157440
+        },
+        {
+          "title": "Dead on the Floor",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 260013
+        },
+        {
+          "title": "The American Scream",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 179866
+        },
+        {
+          "title": "Off the Map",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 195946
+        },
+        {
+          "title": "Draculina",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 213773
+        },
+        {
+          "title": "Eating Me Alive",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 173160
+        },
+        {
+          "title": "Piss and Vinegar",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 147733
+        },
+        {
+          "title": "Dorothy",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 211560
+        },
+        {
+          "title": "Fine",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 199560
+        },
+        {
+          "title": "Kick Rocks",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 164706
+        },
+        {
+          "title": "Those Lungs",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 229453
+        },
+        {
+          "title": "This Addiction (acoustic)",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 157533
+        },
+        {
+          "title": "Dine, Dine My Darling (acoustic)",
+          "discNumber": 1,
+          "position": 15,
+          "durationMs": 179586
+        },
+        {
+          "title": "Dead on the Floor (acoustic)",
+          "discNumber": 1,
+          "position": 16,
+          "durationMs": 247826
+        },
+        {
+          "title": "Fine (acoustic)",
+          "discNumber": 1,
+          "position": 17,
+          "durationMs": 192093
+        },
+        {
+          "title": "Calling All the Skeletons",
+          "discNumber": 2,
+          "position": 1,
+          "durationMs": 194000
+        },
+        {
+          "title": "Nose Over Tail",
+          "discNumber": 2,
+          "position": 2,
+          "durationMs": 157000
+        },
+        {
+          "title": "I Lied My Face Off",
+          "discNumber": 2,
+          "position": 3,
+          "durationMs": 235000
+        },
+        {
+          "title": "I Found a Way",
+          "discNumber": 2,
+          "position": 4,
+          "durationMs": 233000
+        },
+        {
+          "title": "In Vein",
+          "discNumber": 2,
+          "position": 5,
+          "durationMs": 238000
+        },
+        {
+          "title": "Private Eye",
+          "discNumber": 2,
+          "position": 6,
+          "durationMs": 237000
+        },
+        {
+          "title": "Mercy Me",
+          "discNumber": 2,
+          "position": 7,
+          "durationMs": 185000
+        },
+        {
+          "title": "Warbrain",
+          "discNumber": 2,
+          "position": 8,
+          "durationMs": 144000
+        },
+        {
+          "title": "Blue Carolina",
+          "discNumber": 2,
+          "position": 9,
+          "durationMs": 220000
+        },
+        {
+          "title": "Time to Waste",
+          "discNumber": 2,
+          "position": 10,
+          "durationMs": 255000
+        },
+        {
+          "title": "Armageddon",
+          "discNumber": 2,
+          "position": 11,
+          "durationMs": 174000
+        },
+        {
+          "title": "Love Love, Kiss Kiss",
+          "discNumber": 2,
+          "position": 12,
+          "durationMs": 200000
+        },
+        {
+          "title": "Goodbye Forever",
+          "discNumber": 2,
+          "position": 13,
+          "durationMs": 169000
+        },
+        {
+          "title": "My Little Needle",
+          "discNumber": 2,
+          "position": 14,
+          "durationMs": 182000
+        },
+        {
+          "title": "Crawl",
+          "discNumber": 2,
+          "position": 15,
+          "durationMs": 182000
+        },
+        {
+          "title": "Help Me",
+          "discNumber": 2,
+          "position": 16,
+          "durationMs": 256000
+        },
+        {
+          "title": "My Friend Peter",
+          "discNumber": 2,
+          "position": 17,
+          "durationMs": 231000
+        },
+        {
+          "title": "This Could Be Love",
+          "discNumber": 2,
+          "position": 18,
+          "durationMs": 139000
+        }
+      ]
+    },
+    {
+      "mbid": "c3d15a1c-9764-44a8-824a-33dc83867007",
+      "releaseMbid": "007a530c-9ae4-446b-8235-73aab1d0c4bb",
+      "title": "Damnesia",
+      "type": "ALBUM",
+      "releaseDate": "2011-07-12",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/c3d15a1c-9764-44a8-824a-33dc83867007/front-1200",
+      "tracks": [
+        {
+          "title": "Calling All Skeletons",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 211053
+        },
+        {
+          "title": "Nose Over Tail",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 162000
+        },
+        {
+          "title": "This Could Be Love",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 266200
+        },
+        {
+          "title": "Every Thug Needs a Lady",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 221960
+        },
+        {
+          "title": "Clavicle",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 158960
+        },
+        {
+          "title": "Mercy Me",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 182466
+        },
+        {
+          "title": "The American Scream",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 195893
+        },
+        {
+          "title": "We’ve Had Enough",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 168666
+        },
+        {
+          "title": "Olde English 800",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 97413
+        },
+        {
+          "title": "I Held Her in My Arms",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 163920
+        },
+        {
+          "title": "Blue in the Face",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 220560
+        },
+        {
+          "title": "I Remember a Rooftop",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 218733
+        },
+        {
+          "title": "Private Eye",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 227360
+        },
+        {
+          "title": "You’ve Got So Far to Go",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 192213
+        },
+        {
+          "title": "Radio",
+          "discNumber": 1,
+          "position": 15,
+          "durationMs": 323186
+        }
+      ]
+    },
+    {
+      "mbid": "b8faa52e-c48a-4241-922d-c60bcef29a4a",
+      "releaseMbid": "d471aa87-82b5-40ee-b0b1-24c639548ddb",
+      "title": "Broken Wing",
+      "type": "EP",
+      "releaseDate": "2013-04-02",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/b8faa52e-c48a-4241-922d-c60bcef29a4a/front-1200",
+      "tracks": [
+        {
+          "title": "Balanced on a Shelf",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 246000
+        },
+        {
+          "title": "Pocket Knife",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 163000
+        },
+        {
+          "title": "Broken Wing",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 208000
+        },
+        {
+          "title": "Sun Bursts",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 221000
+        }
+      ]
+    },
+    {
+      "mbid": "ea0560b4-67d4-4900-8a6c-7c7acd7b4c8a",
+      "releaseMbid": "f7e823c0-20d9-44a3-a24c-1ccfc69a9300",
+      "title": "My Shame Is True",
+      "type": "ALBUM",
+      "releaseDate": "2013-04-02",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/ea0560b4-67d4-4900-8a6c-7c7acd7b4c8a/front-1200",
+      "tracks": [
+        {
+          "title": "She Lied to the FBI",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 168893
+        },
+        {
+          "title": "I Wanna Be a Warhol",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 187480
+        },
+        {
+          "title": "I’m Only Here to Disappoint",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 166333
+        },
+        {
+          "title": "Kiss You to Death",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 201320
+        },
+        {
+          "title": "The Temptation of St. Anthony",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 214933
+        },
+        {
+          "title": "I, Pessimist",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 130720
+        },
+        {
+          "title": "Only Love",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 275546
+        },
+        {
+          "title": "The Torture Doctor",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 217973
+        },
+        {
+          "title": "Midnight Blue",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 164560
+        },
+        {
+          "title": "One Last Dance",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 208906
+        },
+        {
+          "title": "Young Lovers",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 211466
+        },
+        {
+          "title": "Until Death Do Us Part",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 251053
+        }
+      ]
+    },
+    {
+      "mbid": "bd8d5803-e279-4e02-9b74-db0246a6ca27",
+      "releaseMbid": "24f2e506-22b7-4f54-ae24-c29000e121b5",
+      "title": "Is This Thing Cursed?",
+      "type": "ALBUM",
+      "releaseDate": "2018-08-31",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/bd8d5803-e279-4e02-9b74-db0246a6ca27/front-1200",
+      "tracks": [
+        {
+          "title": "Is This Thing Cursed?",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 163507
+        },
+        {
+          "title": "Blackbird",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 200240
+        },
+        {
+          "title": "Demon and Division",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 196360
+        },
+        {
+          "title": "Little Help?",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 143107
+        },
+        {
+          "title": "I Can’t Believe",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 241320
+        },
+        {
+          "title": "Sweet Vampires",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 203480
+        },
+        {
+          "title": "Pale Blue Ribbon",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 120240
+        },
+        {
+          "title": "Goodbye Fire Island",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 211773
+        },
+        {
+          "title": "Stay",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 209000
+        },
+        {
+          "title": "Heart Attacks",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 140293
+        },
+        {
+          "title": "Worn So Thin",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 155000
+        },
+        {
+          "title": "Throw Me to the Lions",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 198267
+        },
+        {
+          "title": "Krystalline",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 209987
+        }
+      ]
+    },
+    {
+      "mbid": "ad7bcce0-033e-41ce-9192-d71173eadada",
+      "releaseMbid": "65ade3c6-d004-4af6-8b3d-dd7dd0c44daa",
+      "title": "E.P.",
+      "type": "EP",
+      "releaseDate": "2020-03-19",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/ad7bcce0-033e-41ce-9192-d71173eadada/front-1200",
+      "tracks": [
+        {
+          "title": "Minds Like Minefields",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 195000
+        },
+        {
+          "title": "Radio Violence",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 186000
+        },
+        {
+          "title": "Smokestack",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 156000
+        }
+      ]
+    },
+    {
+      "mbid": "93ef59cf-24f2-4b63-9065-b6d02adf56ad",
+      "releaseMbid": "ad74a531-fe8f-4de7-9880-7d1ba5fdc59f",
+      "title": "Blood, Hair, and Eyeballs",
+      "type": "ALBUM",
+      "releaseDate": "2024-01-26",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/93ef59cf-24f2-4b63-9065-b6d02adf56ad/front-1200",
+      "tracks": [
+        {
+          "title": "Hot for Preacher",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 225000
+        },
+        {
+          "title": "Meet Me",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 234000
+        },
+        {
+          "title": "Versions of You",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 193000
+        },
+        {
+          "title": "Bad Time",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 175000
+        },
+        {
+          "title": "Scars",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 208000
+        },
+        {
+          "title": "Break",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 203000
+        },
+        {
+          "title": "Shake With Me",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 238000
+        },
+        {
+          "title": "Blood, Hair, and Eyeballs",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 180000
+        },
+        {
+          "title": "Hinterlude",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 65000
+        },
+        {
+          "title": "Broken Down in a Time Machine",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 183000
+        },
+        {
+          "title": "Teenage Heart",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 244000
+        }
+      ]
+    }
+  ],
+  "pending": []
+}

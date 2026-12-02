@@ -1,0 +1,1689 @@
+{
+  "generatedAt": "2026-12-02T12:02:46.528Z",
+  "source": "MusicBrainz (dados principais em CC0)",
+  "artist": {
+    "mbid": "6acb932e-840d-47ac-8e0d-725ad8a6e52c",
+    "name": "New Found Glory",
+    "slug": "new-found-glory",
+    "type": "BAND",
+    "country": "US",
+    "city": "Coral Springs",
+    "formedYear": 1997,
+    "disbandedYear": null,
+    "bio": null,
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/artist/6acb932e-840d-47ac-8e0d-725ad8a6e52c"
+      }
+    ],
+    "genres": [
+      "pop-punk"
+    ]
+  },
+  "releases": [
+    {
+      "mbid": "59aba434-266f-375a-bba6-b268807815a3",
+      "releaseMbid": "5ff8a845-23d8-4f96-8cb1-5d7cc53b0773",
+      "title": "It’s All About the Girls",
+      "type": "EP",
+      "releaseDate": "1997-12-20",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/59aba434-266f-375a-bba6-b268807815a3/front-1200",
+      "tracks": [
+        {
+          "title": "Shadow",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 152866
+        },
+        {
+          "title": "My Solution",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 200426
+        },
+        {
+          "title": "Scraped Knees",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 236266
+        },
+        {
+          "title": "JB",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 236333
+        },
+        {
+          "title": "Standstill / [untitled]",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 919000
+        }
+      ]
+    },
+    {
+      "mbid": "3eee570e-dddd-4d8f-a528-0c8e77045e6d",
+      "releaseMbid": "dd77ee7c-bf26-49f1-8b24-b528fb39e34e",
+      "title": "Waiting",
+      "type": "ALBUM",
+      "releaseDate": "1998-08-01",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/3eee570e-dddd-4d8f-a528-0c8e77045e6d/front-1200",
+      "tracks": [
+        {
+          "title": "Passing Time",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 173000
+        },
+        {
+          "title": "Certain",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 156000
+        },
+        {
+          "title": "The Goodbye Song",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 235000
+        },
+        {
+          "title": "Intro (live)",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 46000
+        },
+        {
+          "title": "My Solution (live)",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 252000
+        },
+        {
+          "title": "Passing Time (live)",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 213000
+        },
+        {
+          "title": "Certain (live)",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 233000
+        },
+        {
+          "title": "Scraped Knees (live)",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 293000
+        },
+        {
+          "title": "Nacho Abalafa (live)",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 274000
+        },
+        {
+          "title": "Pussy Ass (live)",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 313000
+        },
+        {
+          "title": "Shadow (live)",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 203000
+        },
+        {
+          "title": "My Heart Will Go On (live)",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 187000
+        }
+      ]
+    },
+    {
+      "mbid": "3e8fd760-489f-3ebc-8d44-39e77630f848",
+      "releaseMbid": "add1511c-8f81-382f-a74e-6616ad8349d4",
+      "title": "Nothing Gold Can Stay",
+      "type": "ALBUM",
+      "releaseDate": "1999-05-01",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/3e8fd760-489f-3ebc-8d44-39e77630f848/front-1200",
+      "tracks": [
+        {
+          "title": "Hit or Miss",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 195733
+        },
+        {
+          "title": "It Never Snows in Florida",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 167293
+        },
+        {
+          "title": "3rd and Long",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 166266
+        },
+        {
+          "title": "You’ve Got a Friend in Pennsylvania",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 239906
+        },
+        {
+          "title": "The Blue Stare",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 156760
+        },
+        {
+          "title": "2’s & 3’s",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 227066
+        },
+        {
+          "title": "Tell Tale Heart",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 198906
+        },
+        {
+          "title": "Winter of ’95",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 149933
+        },
+        {
+          "title": "Passing Time",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 177266
+        },
+        {
+          "title": "Broken Sound",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 139466
+        },
+        {
+          "title": "Never Sometimes",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 171066
+        },
+        {
+          "title": "The Goodbye Song / [untitled]",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 871960
+        }
+      ]
+    },
+    {
+      "mbid": "4bd7deb2-5d6d-383c-bea9-0eb4c31b7cfe",
+      "releaseMbid": "2b3d9bef-c686-4656-a19e-d46040af1db5",
+      "title": "From the Screen to Your Stereo",
+      "type": "EP",
+      "releaseDate": "2000-03-28",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/4bd7deb2-5d6d-383c-bea9-0eb4c31b7cfe/front-1200",
+      "tracks": [
+        {
+          "title": "That Thing You Do",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 118360
+        },
+        {
+          "title": "Never Ending Story Theme Song",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 138560
+        },
+        {
+          "title": "I Don’t Want to Miss a Thing",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 150480
+        },
+        {
+          "title": "The Goonies ’r’ Good Enough",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 152933
+        },
+        {
+          "title": "The Glory of Love",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 199226
+        },
+        {
+          "title": "(Everything I Do) I Do It for You",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 175106
+        },
+        {
+          "title": "My Heart Will Go On",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 183293
+        }
+      ]
+    },
+    {
+      "mbid": "f292fe71-e6ec-31fd-8439-cf382e67edb8",
+      "releaseMbid": "d37c2a17-2f86-4995-84d4-323df49700a7",
+      "title": "New Found Glory",
+      "type": "ALBUM",
+      "releaseDate": "2000-09-26",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/f292fe71-e6ec-31fd-8439-cf382e67edb8/front-1200",
+      "tracks": [
+        {
+          "title": "Better Off Dead",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 168400
+        },
+        {
+          "title": "Dressed to Kill",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 208026
+        },
+        {
+          "title": "Sincerely Me",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 168973
+        },
+        {
+          "title": "Hit or Miss",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 202733
+        },
+        {
+          "title": "Second to Last",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 164466
+        },
+        {
+          "title": "Eyesore",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 226160
+        },
+        {
+          "title": "Vegas",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 149973
+        },
+        {
+          "title": "Sucker",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 173960
+        },
+        {
+          "title": "Black & Blue",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 129640
+        },
+        {
+          "title": "Boy Crazy",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 199026
+        },
+        {
+          "title": "All About Her",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 182906
+        },
+        {
+          "title": "Ballad for the Lost Romantics",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 206000
+        }
+      ]
+    },
+    {
+      "mbid": "ddd1788b-ff0f-360f-9190-c333488d7f65",
+      "releaseMbid": "2af4d07e-71c6-45ac-a8db-195d6349fcfe",
+      "title": "Sticks and Stones",
+      "type": "ALBUM",
+      "releaseDate": "2002-06-11",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/ddd1788b-ff0f-360f-9190-c333488d7f65/front-1200",
+      "tracks": [
+        {
+          "title": "Understatement",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 191000
+        },
+        {
+          "title": "My Friends Over You",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 220000
+        },
+        {
+          "title": "Sonny",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 208000
+        },
+        {
+          "title": "Something I Call Personality",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 160000
+        },
+        {
+          "title": "Head On Collision",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 227000
+        },
+        {
+          "title": "It’s Been a Summer",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 213000
+        },
+        {
+          "title": "Forget My Name",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 190000
+        },
+        {
+          "title": "Never Give Up",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 192000
+        },
+        {
+          "title": "The Great Houdini",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 167000
+        },
+        {
+          "title": "Singled Out",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 200000
+        },
+        {
+          "title": "Belated",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 186000
+        },
+        {
+          "title": "The Story So Far / The Toothpick Song",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 1596586
+        }
+      ]
+    },
+    {
+      "mbid": "99ae5723-00ac-3fbb-9bd7-0d5b7d6ee370",
+      "releaseMbid": "ece7ea2d-c3b2-41ee-a688-97d241c34b8e",
+      "title": "Catalyst",
+      "type": "ALBUM",
+      "releaseDate": "2004-05-18",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/99ae5723-00ac-3fbb-9bd7-0d5b7d6ee370/front-1200",
+      "tracks": [
+        {
+          "title": "Intro",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 37240
+        },
+        {
+          "title": "All Downhill From Here",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 192426
+        },
+        {
+          "title": "This Disaster",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 188253
+        },
+        {
+          "title": "Truth of My Youth",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 183613
+        },
+        {
+          "title": "I Don’t Wanna Know",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 210093
+        },
+        {
+          "title": "Your Biggest Mistake",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 166480
+        },
+        {
+          "title": "Doubt Full",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 215600
+        },
+        {
+          "title": "Failure’s Not Flattering",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 231240
+        },
+        {
+          "title": "Over the Head, Below the Knees",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 219680
+        },
+        {
+          "title": "Ending in Tragedy",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 210973
+        },
+        {
+          "title": "At Least I’m Known for Something",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 211920
+        },
+        {
+          "title": "I’d Kill to Fall Asleep",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 191280
+        },
+        {
+          "title": "No News Is Good News",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 179680
+        },
+        {
+          "title": "Radio Adelaide",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 162426
+        },
+        {
+          "title": "Who Am I",
+          "discNumber": 1,
+          "position": 15,
+          "durationMs": 200720
+        }
+      ]
+    },
+    {
+      "mbid": "18e8e4f0-1d8b-3677-a4c1-b996502974cd",
+      "releaseMbid": "dda1a7ce-e4d3-453f-a0ae-28602406991e",
+      "title": "Coming Home",
+      "type": "ALBUM",
+      "releaseDate": "2006-09-18",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/18e8e4f0-1d8b-3677-a4c1-b996502974cd/front-1200",
+      "tracks": [
+        {
+          "title": "Oxygen",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 195026
+        },
+        {
+          "title": "Hold My Hand",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 222840
+        },
+        {
+          "title": "It's Not Your Fault",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 217413
+        },
+        {
+          "title": "On My Mind",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 236586
+        },
+        {
+          "title": "Coming Home",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 249826
+        },
+        {
+          "title": "Make Your Move",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 242186
+        },
+        {
+          "title": "Taken Back by You",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 205693
+        },
+        {
+          "title": "Too Good to Be",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 179160
+        },
+        {
+          "title": "Love and Pain",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 183426
+        },
+        {
+          "title": "Familiar Landscapes",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 199080
+        },
+        {
+          "title": "When I Die",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 223533
+        },
+        {
+          "title": "Connected",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 218666
+        },
+        {
+          "title": "Boulders",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 322106
+        }
+      ]
+    },
+    {
+      "mbid": "ec654599-54ce-3edf-aea9-eab89be865cf",
+      "releaseMbid": "697282ed-13f8-46b3-8614-3bccd5330adc",
+      "title": "From the Screen to Your Stereo Part II",
+      "type": "EP",
+      "releaseDate": "2007-09-18",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/ec654599-54ce-3edf-aea9-eab89be865cf/front-1200",
+      "tracks": [
+        {
+          "title": "Kiss Me",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 175173
+        },
+        {
+          "title": "It Ain't Me Babe",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 167946
+        },
+        {
+          "title": "The Promise",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 220413
+        },
+        {
+          "title": "The King of Wishful Thinking",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 220653
+        },
+        {
+          "title": "Stay (I Missed You)",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 162360
+        },
+        {
+          "title": "Love Fool",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 176866
+        },
+        {
+          "title": "Iris",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 195826
+        },
+        {
+          "title": "Don't You (Forget About Me)",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 242160
+        },
+        {
+          "title": "J'y suis jamais allé",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 92800
+        },
+        {
+          "title": "Crazy for You",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 200906
+        },
+        {
+          "title": "Head Over Heels",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 209826
+        }
+      ]
+    },
+    {
+      "mbid": "f8bc769b-ab57-39a3-ba31-ad58aebd8a9c",
+      "releaseMbid": "7bdca82a-daac-4f6c-b204-2e1a48b0224f",
+      "title": "Tip of the Iceberg",
+      "type": "EP",
+      "releaseDate": "2008-04-28",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/f8bc769b-ab57-39a3-ba31-ad58aebd8a9c/front-1200",
+      "tracks": [
+        {
+          "title": "Tip of the Iceberg",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 85000
+        },
+        {
+          "title": "Dig My Own Grave",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 141000
+        },
+        {
+          "title": "If You Don't Love Me",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 116000
+        },
+        {
+          "title": "No Reason Why",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 124000
+        },
+        {
+          "title": "Here We Go Again",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 149000
+        },
+        {
+          "title": "Cut the Tension",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 114000
+        }
+      ]
+    },
+    {
+      "mbid": "e36dc134-6f69-3f70-8d6b-0d2d7e3758e0",
+      "releaseMbid": "c60f3526-2302-3f9a-8dd9-feb14eb2f557",
+      "title": "Not Without a Fight",
+      "type": "ALBUM",
+      "releaseDate": "2009-03-09",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/e36dc134-6f69-3f70-8d6b-0d2d7e3758e0/front-1200",
+      "tracks": [
+        {
+          "title": "Right Where We Left Off",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 186000
+        },
+        {
+          "title": "Don’t Let Her Pull You Down",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 209000
+        },
+        {
+          "title": "Listen to Your Friends",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 200000
+        },
+        {
+          "title": "47",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 172000
+        },
+        {
+          "title": "Truck Stop Blues",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 136000
+        },
+        {
+          "title": "Tangled Up",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 194000
+        },
+        {
+          "title": "I’ll Never Love Again",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 159000
+        },
+        {
+          "title": "Reasons",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 180000
+        },
+        {
+          "title": "Such a Mess",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 163000
+        },
+        {
+          "title": "Heartless at Best",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 225000
+        },
+        {
+          "title": "This Isn’t You",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 169000
+        },
+        {
+          "title": "Don’t Let This Be the End",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 182000
+        }
+      ]
+    },
+    {
+      "mbid": "27ac4965-c74a-40b1-9927-8b9bf87096da",
+      "releaseMbid": "cead6099-c8c0-45f7-9ca6-98e3efa1e0bc",
+      "title": "Not Without a Heart Once Nourished by Sticks and Stones Within Blood Ill-Tempered Misanthropy Pure Gold Can Stay",
+      "type": "EP",
+      "releaseDate": "2009-03-25",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/27ac4965-c74a-40b1-9927-8b9bf87096da/front-1200",
+      "tracks": [
+        {
+          "title": "Truck Stop Blues",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": null
+        },
+        {
+          "title": "Misanthropy Pure",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": null
+        }
+      ]
+    },
+    {
+      "mbid": "930a6b57-020b-4ec8-9bc4-b9deefffd6fb",
+      "releaseMbid": "d138b343-c8ee-4c52-86ac-04c6ed2ac6f1",
+      "title": "Swiss Army Bro-Mance",
+      "type": "EP",
+      "releaseDate": "2010-02-01",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/930a6b57-020b-4ec8-9bc4-b9deefffd6fb/front-1200",
+      "tracks": [
+        {
+          "title": "The Swiss Army Romance",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 165562
+        },
+        {
+          "title": "Saints and Sailors",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 156647
+        },
+        {
+          "title": "Better Off Dead",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 186165
+        },
+        {
+          "title": "All About Her",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 206994
+        }
+      ]
+    },
+    {
+      "mbid": "244020c7-3a18-4d81-af10-05e93c2f71e9",
+      "releaseMbid": "864dc528-91c3-44df-ad1b-963558b0c68f",
+      "title": "Radiosurgery",
+      "type": "ALBUM",
+      "releaseDate": "2011-10-03",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/244020c7-3a18-4d81-af10-05e93c2f71e9/front-1200",
+      "tracks": [
+        {
+          "title": "Radiosurgery",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 175000
+        },
+        {
+          "title": "Anthem for the Unwanted",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 193000
+        },
+        {
+          "title": "Drill It in My Brain",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 188000
+        },
+        {
+          "title": "I’m Not the One",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 202000
+        },
+        {
+          "title": "Ready, Aim, Fire!",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 185000
+        },
+        {
+          "title": "Dumped",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 186000
+        },
+        {
+          "title": "Summer Fling, Don’t Mean a Thing",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 177000
+        },
+        {
+          "title": "Caught in the Act",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 180000
+        },
+        {
+          "title": "Memories and Battle Scars",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 160000
+        },
+        {
+          "title": "Trainwreck",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 178000
+        },
+        {
+          "title": "Map of Your Body",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 208000
+        },
+        {
+          "title": "Separate Beds",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 150000
+        },
+        {
+          "title": "Over Again",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 152000
+        },
+        {
+          "title": "Sadness",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 188000
+        },
+        {
+          "title": "Blitzkrieg Bop",
+          "discNumber": 1,
+          "position": 15,
+          "durationMs": 123000
+        }
+      ]
+    },
+    {
+      "mbid": "75ddf212-de81-457b-93d2-ee4fc12bba20",
+      "releaseMbid": "8505104f-d3f3-43e3-8fcb-2b41b6b6feda",
+      "title": "A Very New Found Glory Christmas",
+      "type": "EP",
+      "releaseDate": "2012-12-22",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/75ddf212-de81-457b-93d2-ee4fc12bba20/front-1200",
+      "tracks": [
+        {
+          "title": "Nothing For Christmas",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 223000
+        },
+        {
+          "title": "White Christmas",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 97000
+        },
+        {
+          "title": "Ex-Miss",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 227000
+        },
+        {
+          "title": "The Christmas Song",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 126000
+        },
+        {
+          "title": "We Wish You A Merry Christmas",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 85000
+        }
+      ]
+    },
+    {
+      "mbid": "2afeaf48-a77d-42e6-97ae-19731576a922",
+      "releaseMbid": "fa440da0-8f02-4d44-8c53-b7dfc9c80020",
+      "title": "Mania",
+      "type": "EP",
+      "releaseDate": "2013-04-29",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/2afeaf48-a77d-42e6-97ae-19731576a922/front-1200",
+      "tracks": [
+        {
+          "title": "I Wanna Be Sedated",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 148000
+        },
+        {
+          "title": "Rockaway Beach",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 124000
+        },
+        {
+          "title": "Rock 'n' Roll High School",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 138000
+        },
+        {
+          "title": "Do You Remember Rock 'N' Roll Radio?",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 203000
+        },
+        {
+          "title": "Judy Is a Punk",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 91000
+        },
+        {
+          "title": "The KKK Took My Baby Away",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 149000
+        }
+      ]
+    },
+    {
+      "mbid": "512d6750-055e-425c-8e03-1ae824832bc7",
+      "releaseMbid": "34fdfa6f-6099-47b4-8f7e-71252f72d097",
+      "title": "Resurrection",
+      "type": "ALBUM",
+      "releaseDate": "2014-10-07",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/512d6750-055e-425c-8e03-1ae824832bc7/front-1200",
+      "tracks": [
+        {
+          "title": "Selfless",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 227749
+        },
+        {
+          "title": "Resurrection",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 181934
+        },
+        {
+          "title": "The Worst Person",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 210753
+        },
+        {
+          "title": "Ready & Willing",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 202726
+        },
+        {
+          "title": "One More Round",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 183569
+        },
+        {
+          "title": "Vicious Love",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 203383
+        },
+        {
+          "title": "Persistent",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 186157
+        },
+        {
+          "title": "Stories of a Different Kind",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 186910
+        },
+        {
+          "title": "Degenerate",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 204038
+        },
+        {
+          "title": "Angel",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 224775
+        },
+        {
+          "title": "Stubborn",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 210972
+        },
+        {
+          "title": "Living Hell",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 161153
+        },
+        {
+          "title": "On My Own",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 184935
+        }
+      ]
+    },
+    {
+      "mbid": "e1b016db-ad4d-4bbf-a277-3aaab71bf42a",
+      "releaseMbid": "8efa7dcb-8d6e-4d73-863c-d30f4900a72a",
+      "title": "Makes Me Sick",
+      "type": "ALBUM",
+      "releaseDate": "2017-04-28",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/e1b016db-ad4d-4bbf-a277-3aaab71bf42a/front-1200",
+      "tracks": [
+        {
+          "title": "Your Jokes Aren't Funny",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 188379
+        },
+        {
+          "title": "Party on Apocalypse",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 203869
+        },
+        {
+          "title": "Call Me Anti-Social",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 208381
+        },
+        {
+          "title": "Happy Being Miserable",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 180656
+        },
+        {
+          "title": "The Sound of Two Voices",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 178990
+        },
+        {
+          "title": "Blurred Vision",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 220373
+        },
+        {
+          "title": "Say It Don't Spray It",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 207238
+        },
+        {
+          "title": "Barbed Wire",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 227726
+        },
+        {
+          "title": "Short and Sweet",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 209477
+        },
+        {
+          "title": "The Cheapest Thrill",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 223909
+        }
+      ]
+    },
+    {
+      "mbid": "2e0d1294-fa27-4cb4-bf37-40a3be8839b7",
+      "releaseMbid": "d3685b81-f3e9-475f-ac2e-38126526bdb9",
+      "title": "From the Screen to Your Stereo 3",
+      "type": "EP",
+      "releaseDate": "2019-05-03",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/2e0d1294-fa27-4cb4-bf37-40a3be8839b7/front-1200",
+      "tracks": [
+        {
+          "title": "Cups",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 111000
+        },
+        {
+          "title": "This Is Me",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 208000
+        },
+        {
+          "title": "The Power of Love",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 209000
+        },
+        {
+          "title": "Let It Go",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 197000
+        },
+        {
+          "title": "Accidentally in Love",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 179000
+        },
+        {
+          "title": "A Thousand Years",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 241000
+        },
+        {
+          "title": "Eye of the Tiger",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 205000
+        }
+      ]
+    },
+    {
+      "mbid": "53e15b40-71fa-44a1-9375-b230c1433b89",
+      "releaseMbid": "21ecc69b-e716-4a53-b8ce-90c2956c6cc6",
+      "title": "Forever + Ever x Infinity",
+      "type": "ALBUM",
+      "releaseDate": "2020-06-19",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/53e15b40-71fa-44a1-9375-b230c1433b89/front-1200",
+      "tracks": [
+        {
+          "title": "Shook by Your Shaved Head",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 163000
+        },
+        {
+          "title": "Greatest of All Time",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 177000
+        },
+        {
+          "title": "Double Chin for the Win",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 158000
+        },
+        {
+          "title": "Nothing to Say",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 121000
+        },
+        {
+          "title": "Stay Awhile",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 204000
+        },
+        {
+          "title": "Himalaya",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 181000
+        },
+        {
+          "title": "Same Side Sitters",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 194000
+        },
+        {
+          "title": "Like I Never Existed",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 197000
+        },
+        {
+          "title": "More and More",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 250000
+        },
+        {
+          "title": "Do You Want to Settle Down?",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 160000
+        },
+        {
+          "title": "The Way You Deserve",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 229000
+        },
+        {
+          "title": "Trophy",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 174000
+        },
+        {
+          "title": "Scarier Than Jason Voorhees at a Campfire",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 177000
+        },
+        {
+          "title": "Birthday Song but Not Really",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 178000
+        },
+        {
+          "title": "Slipping Away",
+          "discNumber": 1,
+          "position": 15,
+          "durationMs": 314000
+        }
+      ]
+    },
+    {
+      "mbid": "5ccd0927-d5f0-4ea9-871f-e14fc877d1d6",
+      "releaseMbid": "4128bfe8-a169-405f-a3c6-d65977caccf4",
+      "title": "December’s Here",
+      "type": "ALBUM",
+      "releaseDate": "2021-12-03",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/5ccd0927-d5f0-4ea9-871f-e14fc877d1d6/front-1200",
+      "tracks": [
+        {
+          "title": "December’s Here",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 179000
+        },
+        {
+          "title": "Somber Christmas",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 184000
+        },
+        {
+          "title": "Holiday Records",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 183000
+        },
+        {
+          "title": "Nothing for Christmas",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 216866
+        },
+        {
+          "title": "Christmas Card",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 127133
+        },
+        {
+          "title": "Santa Forgive Me",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 199200
+        },
+        {
+          "title": "Our First Christmas",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 161000
+        },
+        {
+          "title": "Snow",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 227200
+        },
+        {
+          "title": "Don’t Fight It’s Christmas",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 138000
+        },
+        {
+          "title": "It Never Snows in Florida (Holiday version)",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 200400
+        },
+        {
+          "title": "For Christmas Sake",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 198200
+        }
+      ]
+    },
+    {
+      "mbid": "671f7dc6-903b-433e-b9f4-59a67788da2c",
+      "releaseMbid": "1a442069-a4e2-4bf1-b4e8-f0220fc62a95",
+      "title": "Make the Most of It",
+      "type": "ALBUM",
+      "releaseDate": "2023-01-20",
+      "description": null,
+      "coverUrl": null,
+      "tracks": [
+        {
+          "title": "Dream Born Again",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 261000
+        },
+        {
+          "title": "Mouth to Mouth",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 252000
+        },
+        {
+          "title": "Get Me Home",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 210000
+        },
+        {
+          "title": "Watch the Lilies Grow",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 273000
+        },
+        {
+          "title": "More Than Enough",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 222000
+        },
+        {
+          "title": "Kiss the Floor",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 307000
+        },
+        {
+          "title": "Bloom",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 214000
+        },
+        {
+          "title": "Understatement",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 259000
+        },
+        {
+          "title": "All Downhill From Here",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 226000
+        },
+        {
+          "title": "Dressed to Kill",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 217000
+        },
+        {
+          "title": "The Story So Far",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 236000
+        },
+        {
+          "title": "Failures Not Flattering",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 236000
+        },
+        {
+          "title": "My Friends Over You",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 233000
+        },
+        {
+          "title": "Hit or Miss",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 254000
+        }
+      ]
+    },
+    {
+      "mbid": "2f3a6975-53b1-45b3-aacd-e5a2bb8deb8e",
+      "releaseMbid": "f5e986ad-f840-4821-9430-413625bd5b60",
+      "title": "Beer and Blood Stains",
+      "type": "EP",
+      "releaseDate": "2026-01-14",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/2f3a6975-53b1-45b3-aacd-e5a2bb8deb8e/front-1200",
+      "tracks": [
+        {
+          "title": "Beer and Blood Stains",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 199747
+        },
+        {
+          "title": "Treat Yourself",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 218509
+        },
+        {
+          "title": "Laugh It Off",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 218975
+        },
+        {
+          "title": "100%",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 210722
+        }
+      ]
+    },
+    {
+      "mbid": "35752ad2-1e5c-4a63-9e83-8a13b25cc965",
+      "releaseMbid": "66b5c3da-dbd1-4d93-a585-13688565f6d7",
+      "title": "Listen Up!",
+      "type": "ALBUM",
+      "releaseDate": "2026-02-20",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/35752ad2-1e5c-4a63-9e83-8a13b25cc965/front-1200",
+      "tracks": [
+        {
+          "title": "Boom Roasted",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 163480
+        },
+        {
+          "title": "100%",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 210720
+        },
+        {
+          "title": "Laugh It Off",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 218973
+        },
+        {
+          "title": "A Love Song",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 204813
+        },
+        {
+          "title": "Beer and Blood Stains",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 199746
+        },
+        {
+          "title": "Medicine",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 253226
+        },
+        {
+          "title": "Treat Yourself",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 218506
+        },
+        {
+          "title": "Dream Born Again",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 265373
+        },
+        {
+          "title": "You Got This",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 196026
+        },
+        {
+          "title": "Frankenstein’s Monster",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 237280
+        }
+      ]
+    }
+  ],
+  "pending": []
+}

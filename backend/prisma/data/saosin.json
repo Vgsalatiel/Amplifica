@@ -1,0 +1,465 @@
+{
+  "generatedAt": "2026-12-02T11:59:07.619Z",
+  "source": "MusicBrainz (dados principais em CC0)",
+  "artist": {
+    "mbid": "47b8b42a-96e8-46fa-9ea6-70c5136ae971",
+    "name": "Saosin",
+    "slug": "saosin",
+    "type": "BAND",
+    "country": "US",
+    "city": "Newport Beach",
+    "formedYear": 2003,
+    "disbandedYear": null,
+    "bio": null,
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/artist/47b8b42a-96e8-46fa-9ea6-70c5136ae971"
+      }
+    ],
+    "genres": [
+      "post-hardcore",
+      "emo"
+    ]
+  },
+  "releases": [
+    {
+      "mbid": "21294645-f916-43ee-99c4-8bd0c51445f3",
+      "releaseMbid": "286975ba-7067-4f52-9520-2fc216a58d21",
+      "title": "We Seem So Far Away From",
+      "type": "EP",
+      "releaseDate": "2003",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/21294645-f916-43ee-99c4-8bd0c51445f3/front-1200",
+      "tracks": [
+        {
+          "title": "No Angel (demo)",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 162013
+        },
+        {
+          "title": "Translating the Name (instrumental demo)",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 192013
+        },
+        {
+          "title": "Seven Years (instrumental demo)",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 198513
+        },
+        {
+          "title": "They Perched on Their Stilts (instrumental demo)",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 193013
+        },
+        {
+          "title": "Lost Symphonies (demo)",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 173013
+        },
+        {
+          "title": "3rd Measurement In C (instrumental demo)",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 170013
+        },
+        {
+          "title": "Untitled (instrumental demo)",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 158013
+        },
+        {
+          "title": "Seven Years (Second Version) (instrumental demo)",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 166913
+        }
+      ]
+    },
+    {
+      "mbid": "ee4b2905-97c9-3b52-8b67-3cc9accf091e",
+      "releaseMbid": "f3d0ebf2-5300-40d1-899d-80b2b8bee172",
+      "title": "Translating the Name",
+      "type": "EP",
+      "releaseDate": "2003-06-17",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/ee4b2905-97c9-3b52-8b67-3cc9accf091e/front-1200",
+      "tracks": [
+        {
+          "title": "Seven Years",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 192786
+        },
+        {
+          "title": "Translating the Name",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 206320
+        },
+        {
+          "title": "3rd Measurement in C",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 158360
+        },
+        {
+          "title": "Lost Symphonies",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 175066
+        },
+        {
+          "title": "They Perched on Their Stilts, Pointing and Daring Me to Break Custom",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 171173
+        }
+      ]
+    },
+    {
+      "mbid": "f090e0f1-0e43-3b76-9b2e-b42c09a33ebd",
+      "releaseMbid": "609b451b-b99b-45fb-8930-d56c3d47469b",
+      "title": "Saosin",
+      "type": "EP",
+      "releaseDate": "2005-08-02",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/f090e0f1-0e43-3b76-9b2e-b42c09a33ebd/front-1200",
+      "tracks": [
+        {
+          "title": "Bury Your Head",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 212253
+        },
+        {
+          "title": "I Wanna Hear Another Fast Song",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 164493
+        },
+        {
+          "title": "New Angel",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 176386
+        },
+        {
+          "title": "Lost Symphonies (live)",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 180493
+        },
+        {
+          "title": "Bury Your Head (acoustic)",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 254226
+        }
+      ]
+    },
+    {
+      "mbid": "9f9d5c31-d65c-3144-be9a-9c6bb8d6e88c",
+      "releaseMbid": "9a97d97b-336c-4993-b6f1-0af8d4abc5fc",
+      "title": "Saosin",
+      "type": "ALBUM",
+      "releaseDate": "2006-09-26",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/9f9d5c31-d65c-3144-be9a-9c6bb8d6e88c/front-1200",
+      "tracks": [
+        {
+          "title": "It’s Far Better to Learn",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 234000
+        },
+        {
+          "title": "Sleepers",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 171000
+        },
+        {
+          "title": "It’s So Simple",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 168000
+        },
+        {
+          "title": "Voices",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 217000
+        },
+        {
+          "title": "Finding Home",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 189000
+        },
+        {
+          "title": "Follow and Feel",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 199000
+        },
+        {
+          "title": "Come Close",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 195000
+        },
+        {
+          "title": "I Never Wanted To",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 209000
+        },
+        {
+          "title": "Collapse",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 195000
+        },
+        {
+          "title": "You’re Not Alone",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 238000
+        },
+        {
+          "title": "Bury Your Head",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 214000
+        },
+        {
+          "title": "Some Sense of Security",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 240000
+        }
+      ]
+    },
+    {
+      "mbid": "3feea89d-4a68-355b-a876-d1faf415711b",
+      "releaseMbid": "f3775f49-2a2b-4097-a087-5efb0625ab79",
+      "title": "The Grey",
+      "type": "EP",
+      "releaseDate": "2008-10-14",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/3feea89d-4a68-355b-a876-d1faf415711b/front-1200",
+      "tracks": [
+        {
+          "title": "Keep Secrets",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 224306
+        },
+        {
+          "title": "Love Maker",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 199053
+        },
+        {
+          "title": "Why Can’t You See",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 170280
+        },
+        {
+          "title": "Come Close (acoustic)",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 243226
+        },
+        {
+          "title": "Love Maker (acoustic)",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 244093
+        }
+      ]
+    },
+    {
+      "mbid": "aad0da02-c435-4f65-8a37-07d636384241",
+      "releaseMbid": "bb074f23-d362-4c9b-9d7e-0bb7487e97aa",
+      "title": "In Search of Solid Ground",
+      "type": "ALBUM",
+      "releaseDate": "2009-09-02",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/aad0da02-c435-4f65-8a37-07d636384241/front-1200",
+      "tracks": [
+        {
+          "title": "I Keep My Secrets Safe",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 234493
+        },
+        {
+          "title": "Deep Down",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 205493
+        },
+        {
+          "title": "Why Can’t You See",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 159066
+        },
+        {
+          "title": "Changing",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 226813
+        },
+        {
+          "title": "On My Own",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 317546
+        },
+        {
+          "title": "The Alarming Sound of a Still Small Voice",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 282866
+        },
+        {
+          "title": "Say Goodbye",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 304293
+        },
+        {
+          "title": "The Worst of Me",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 214866
+        },
+        {
+          "title": "It’s All Over Now",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 227133
+        },
+        {
+          "title": "What Were We Made For?",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 214920
+        },
+        {
+          "title": "Is This Real",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 238746
+        },
+        {
+          "title": "Nothing Is What It Seems (Without You)",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 265013
+        },
+        {
+          "title": "Fireflies (Light Messengers)",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 510226
+        },
+        {
+          "title": "You Never Noticed Me",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 220946
+        }
+      ]
+    },
+    {
+      "mbid": "4d381894-d014-4a3e-bccf-1471fc3036f8",
+      "releaseMbid": "51e0dafa-94b7-4c93-b32b-29aaca5090e2",
+      "title": "Along the Shadow",
+      "type": "ALBUM",
+      "releaseDate": "2016-05-20",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/4d381894-d014-4a3e-bccf-1471fc3036f8/front-1200",
+      "tracks": [
+        {
+          "title": "The Silver String",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 237226
+        },
+        {
+          "title": "Ideology Is Theft",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 213493
+        },
+        {
+          "title": "Racing Toward a Red Light",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 174506
+        },
+        {
+          "title": "Second Guesses",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 248000
+        },
+        {
+          "title": "Count Back From TEN",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 186746
+        },
+        {
+          "title": "The Stutter Says a Lot",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 173000
+        },
+        {
+          "title": "Sore Distress",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 239253
+        },
+        {
+          "title": "The Secret Meaning of Freedom",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 164493
+        },
+        {
+          "title": "Old Friends",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 254000
+        },
+        {
+          "title": "Illusion & Control",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 207280
+        },
+        {
+          "title": "Control and the Urge to Pray",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 277226
+        }
+      ]
+    }
+  ],
+  "pending": []
+}

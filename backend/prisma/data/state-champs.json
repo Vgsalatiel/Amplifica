@@ -1,0 +1,741 @@
+{
+  "generatedAt": "2026-12-02T12:06:10.602Z",
+  "source": "MusicBrainz (dados principais em CC0)",
+  "artist": {
+    "mbid": "e2e9df76-a950-4b8b-b3d1-981624470657",
+    "name": "State Champs",
+    "slug": "state-champs",
+    "type": "BAND",
+    "country": "US",
+    "city": "Albany",
+    "formedYear": 2010,
+    "disbandedYear": null,
+    "bio": null,
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/artist/e2e9df76-a950-4b8b-b3d1-981624470657"
+      }
+    ],
+    "genres": [
+      "pop-punk"
+    ]
+  },
+  "releases": [
+    {
+      "mbid": "8ae081b7-6787-4205-bef0-fce915873742",
+      "releaseMbid": "a669e913-d44e-48e1-9de2-d45171b0bd6c",
+      "title": "2010 EP",
+      "type": "EP",
+      "releaseDate": "2010-07-27",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/8ae081b7-6787-4205-bef0-fce915873742/front-1200",
+      "tracks": [
+        {
+          "title": "The Record",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 181000
+        },
+        {
+          "title": "Shades of Gray",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 194000
+        },
+        {
+          "title": "Rooftops",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 148000
+        },
+        {
+          "title": "Small Talk",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 259000
+        },
+        {
+          "title": "Stick Around",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 217000
+        }
+      ]
+    },
+    {
+      "mbid": "66d0b32f-e1b3-4d5a-accb-10e71809fe45",
+      "releaseMbid": "b58a1fea-eebb-4d77-b92b-d915d8351608",
+      "title": "Apparently, I'm Nothing",
+      "type": "EP",
+      "releaseDate": "2011-04-27",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/66d0b32f-e1b3-4d5a-accb-10e71809fe45/front-1200",
+      "tracks": [
+        {
+          "title": "How It Used to Be",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 151000
+        },
+        {
+          "title": "Hot and Bothered",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 183000
+        },
+        {
+          "title": "I Would Try",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 139000
+        },
+        {
+          "title": "If It Helps You Focus",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 192000
+        },
+        {
+          "title": "The Record",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 181000
+        },
+        {
+          "title": "Shades of Gray",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 193000
+        },
+        {
+          "title": "Rooftops",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 147000
+        },
+        {
+          "title": "Small Talk",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 257000
+        },
+        {
+          "title": "Stick Around",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 216000
+        }
+      ]
+    },
+    {
+      "mbid": "5f07ff7a-abe4-43f6-bad0-33843c499de0",
+      "releaseMbid": "7a4e27e5-48c4-4e33-87e2-8e4c65e4e2df",
+      "title": "Overslept",
+      "type": "EP",
+      "releaseDate": "2012-09-11",
+      "description": null,
+      "coverUrl": null,
+      "tracks": [
+        {
+          "title": "Tonsil Hockey",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 40000
+        },
+        {
+          "title": "Critical",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 203000
+        },
+        {
+          "title": "We Are the Brave",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 211000
+        },
+        {
+          "title": "Remedy",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 224000
+        }
+      ]
+    },
+    {
+      "mbid": "f6981d4c-7dfe-49a0-911b-af5c1c7067b4",
+      "releaseMbid": "2e69e107-3e22-427a-bf57-2dd329f08f7f",
+      "title": "The Finer Things",
+      "type": "ALBUM",
+      "releaseDate": "2013-10-08",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/f6981d4c-7dfe-49a0-911b-af5c1c7067b4/front-1200",
+      "tracks": [
+        {
+          "title": "Elevated",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 209040
+        },
+        {
+          "title": "Deadly Conversation",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 188266
+        },
+        {
+          "title": "Hard to Please",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 182853
+        },
+        {
+          "title": "Prepare to Be Noticed",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 187280
+        },
+        {
+          "title": "Over the Line",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 204240
+        },
+        {
+          "title": "Simple Existence",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 224653
+        },
+        {
+          "title": "Remedy",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 203546
+        },
+        {
+          "title": "Nothing’s Wrong",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 198026
+        },
+        {
+          "title": "Mind Bottled",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 174146
+        },
+        {
+          "title": "Critical",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 203493
+        },
+        {
+          "title": "Easy Enough",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 180546
+        }
+      ]
+    },
+    {
+      "mbid": "c07fa616-936f-40b6-8563-a2cf15d9658f",
+      "releaseMbid": "d1733cbc-eb9f-44b9-8ba7-2c267fd50872",
+      "title": "The Acoustic Things",
+      "type": "EP",
+      "releaseDate": "2014-10-07",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/c07fa616-936f-40b6-8563-a2cf15d9658f/front-1200",
+      "tracks": [
+        {
+          "title": "Elevated",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 229000
+        },
+        {
+          "title": "Deadly Conversation",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 190000
+        },
+        {
+          "title": "Hard to Please",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 203000
+        },
+        {
+          "title": "Simple Existence",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 235000
+        },
+        {
+          "title": "Easy Enough",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 204000
+        },
+        {
+          "title": "Leave You in the Dark",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 204000
+        },
+        {
+          "title": "If I'm Lucky",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 221000
+        }
+      ]
+    },
+    {
+      "mbid": "b5c5a5d9-5f6a-471f-90dc-0b1cd4b5a9a9",
+      "releaseMbid": "d7d9c89f-1505-40ef-b723-37e9a698b6ae",
+      "title": "Around the World and Back",
+      "type": "ALBUM",
+      "releaseDate": "2015-10-16",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/b5c5a5d9-5f6a-471f-90dc-0b1cd4b5a9a9/front-1200",
+      "tracks": [
+        {
+          "title": "Eyes Closed",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 189000
+        },
+        {
+          "title": "Secrets",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 224000
+        },
+        {
+          "title": "Losing Myself",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 197000
+        },
+        {
+          "title": "All You Are Is History",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 182000
+        },
+        {
+          "title": "Perfect Score",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 198000
+        },
+        {
+          "title": "All or Nothing",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 219000
+        },
+        {
+          "title": "Shape Up",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 163000
+        },
+        {
+          "title": "Back and Forth",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 172000
+        },
+        {
+          "title": "Around the World and Back",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 230000
+        },
+        {
+          "title": "Breaking Ground",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 222000
+        },
+        {
+          "title": "Tooth and Nail",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 177000
+        }
+      ]
+    },
+    {
+      "mbid": "57d495bf-f4fe-4514-9354-0e4a8503c952",
+      "releaseMbid": "911f71b9-c4e5-48a3-8976-2736c9cf5b31",
+      "title": "Living Proof",
+      "type": "ALBUM",
+      "releaseDate": "2018-06-15",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/57d495bf-f4fe-4514-9354-0e4a8503c952/front-1200",
+      "tracks": [
+        {
+          "title": "Criminal",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 202000
+        },
+        {
+          "title": "Frozen",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 179000
+        },
+        {
+          "title": "Crystal Ball",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 192000
+        },
+        {
+          "title": "Dead and Gone",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 191000
+        },
+        {
+          "title": "Lightning",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 176000
+        },
+        {
+          "title": "Our Time to Go",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 224000
+        },
+        {
+          "title": "Safe Haven",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 217000
+        },
+        {
+          "title": "Something About You",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 172000
+        },
+        {
+          "title": "The Fix Up",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 207000
+        },
+        {
+          "title": "Cut Through the Static",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 179000
+        },
+        {
+          "title": "Mine Is Gold",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 164000
+        },
+        {
+          "title": "Time Machine",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 209000
+        },
+        {
+          "title": "Sidelines",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 205000
+        }
+      ]
+    },
+    {
+      "mbid": "10d9c1a0-e641-466c-aa53-422fbcd1cb8c",
+      "releaseMbid": "26241ea2-fbd4-465f-be5b-04d912f2b6f2",
+      "title": "Unplugged",
+      "type": "EP",
+      "releaseDate": "2020-08-14",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/10d9c1a0-e641-466c-aa53-422fbcd1cb8c/front-1200",
+      "tracks": [
+        {
+          "title": "A Thousand Hearts",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 292481
+        },
+        {
+          "title": "The Recipe",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 211191
+        },
+        {
+          "title": "10 AM",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 214275
+        },
+        {
+          "title": "Crying Out Loud",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 223603
+        },
+        {
+          "title": "Criminal (Acoustic)",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 220074
+        },
+        {
+          "title": "Dead & Gone (Acoustic)",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 209869
+        }
+      ]
+    },
+    {
+      "mbid": "60849d69-1ae4-4e00-8166-7abd19121717",
+      "releaseMbid": "8891c01b-22c6-413f-b0f5-64cdd5b34942",
+      "title": "Everybody but You",
+      "type": "EP",
+      "releaseDate": "2022-02-23",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/60849d69-1ae4-4e00-8166-7abd19121717/front-1200",
+      "tracks": [
+        {
+          "title": "Everybody But You",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 227393
+        },
+        {
+          "title": "Outta My Head",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 176247
+        },
+        {
+          "title": "Just Sound",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 202579
+        },
+        {
+          "title": "Chicago is so Two Years Ago",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 197070
+        }
+      ]
+    },
+    {
+      "mbid": "6adc5b25-1f55-4a8f-9ad6-e7a3dd1beb2a",
+      "releaseMbid": "4db0786f-8122-4af9-83a7-1ffd415d7802",
+      "title": "Kings of the New Age",
+      "type": "ALBUM",
+      "releaseDate": "2022-05-13",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/6adc5b25-1f55-4a8f-9ad6-e7a3dd1beb2a/front-1200",
+      "tracks": [
+        {
+          "title": "Here to Stay",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 176000
+        },
+        {
+          "title": "Eventually",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 217000
+        },
+        {
+          "title": "Everybody but You",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 227000
+        },
+        {
+          "title": "Outta My Head",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 176000
+        },
+        {
+          "title": "Fake It",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 182000
+        },
+        {
+          "title": "Half Empty",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 211000
+        },
+        {
+          "title": "Just Sound",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 202000
+        },
+        {
+          "title": "Act Like That",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 183000
+        },
+        {
+          "title": "Where Were You",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 167000
+        },
+        {
+          "title": "Sundress",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 191000
+        },
+        {
+          "title": "Some Minds Don’t Change",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 166000
+        }
+      ]
+    },
+    {
+      "mbid": "a0a20f95-3c44-43f7-a316-9accfd373223",
+      "releaseMbid": "71da9b97-4dc4-4ef2-a5aa-a0a8e405f624",
+      "title": "State Champs",
+      "type": "ALBUM",
+      "releaseDate": "2024-11-08",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/a0a20f95-3c44-43f7-a316-9accfd373223/front-1200",
+      "tracks": [
+        {
+          "title": "The Constant",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 203706
+        },
+        {
+          "title": "Silver Cloud",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 188386
+        },
+        {
+          "title": "Clueless",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 189706
+        },
+        {
+          "title": "Light Blue",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 188866
+        },
+        {
+          "title": "Too Late to Say",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 196026
+        },
+        {
+          "title": "Hell of It",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 142093
+        },
+        {
+          "title": "Sobering",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 166773
+        },
+        {
+          "title": "Tight Grip",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 164773
+        },
+        {
+          "title": "I Still Want To",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 161320
+        },
+        {
+          "title": "Just a Dream",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 205120
+        },
+        {
+          "title": "Save Face Story",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 199800
+        },
+        {
+          "title": "Golden Years",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 207666
+        }
+      ]
+    },
+    {
+      "mbid": "7e898f57-6ca6-4291-974f-04a524bcb0ed",
+      "releaseMbid": "f98df949-bfc2-4254-9fce-5e31685bc52c",
+      "title": "Around The World and Back 10 - EP",
+      "type": "EP",
+      "releaseDate": "2025-10-22",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/7e898f57-6ca6-4291-974f-04a524bcb0ed/front-1200",
+      "tracks": [
+        {
+          "title": "Stitches",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 183000
+        },
+        {
+          "title": "Stay The Night",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 218000
+        },
+        {
+          "title": "The Sharpest Lives",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 200000
+        },
+        {
+          "title": "Welcome to Paradise",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 219000
+        }
+      ]
+    }
+  ],
+  "pending": []
+}

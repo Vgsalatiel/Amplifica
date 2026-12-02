@@ -1,0 +1,2451 @@
+{
+  "generatedAt": "2026-12-02T12:16:25.105Z",
+  "source": "MusicBrainz (dados principais em CC0)",
+  "artist": {
+    "mbid": "dcaa4f81-bfb7-44eb-8594-4e74f004b6e4",
+    "name": "NOFX",
+    "slug": "nofx",
+    "type": "BAND",
+    "country": "US",
+    "city": "Los Angeles",
+    "formedYear": 1983,
+    "disbandedYear": 2024,
+    "bio": null,
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/artist/dcaa4f81-bfb7-44eb-8594-4e74f004b6e4"
+      }
+    ],
+    "genres": [
+      "punk-rock"
+    ]
+  },
+  "releases": [
+    {
+      "mbid": "5acefc8c-3eb5-4400-85db-d495b046a768",
+      "releaseMbid": "4bc6e800-a1f6-4353-8560-1690955a4354",
+      "title": "NO F‐X",
+      "type": "EP",
+      "releaseDate": "1985",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/5acefc8c-3eb5-4400-85db-d495b046a768/front-1200",
+      "tracks": [
+        {
+          "title": "Live Your Life",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 140000
+        },
+        {
+          "title": "My Friends",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 137000
+        },
+        {
+          "title": "Six Pack Girls",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 35000
+        },
+        {
+          "title": "Bang Gang",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 90000
+        },
+        {
+          "title": "Hit It",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 113000
+        },
+        {
+          "title": "Hold It Back",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 74000
+        },
+        {
+          "title": "ID",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 120000
+        }
+      ]
+    },
+    {
+      "mbid": "e07c0955-0f6d-33fb-b3b3-5b7232bad805",
+      "releaseMbid": "92a1dcf5-1c13-46cc-92bf-bb70248ef1cc",
+      "title": "So What If We’re on Mystic! EP",
+      "type": "EP",
+      "releaseDate": "1986",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/e07c0955-0f6d-33fb-b3b3-5b7232bad805/front-1200",
+      "tracks": [
+        {
+          "title": "Mom’s Rules",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": null
+        },
+        {
+          "title": "On My Mind",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": null
+        },
+        {
+          "title": "Drain Bramage",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": null
+        },
+        {
+          "title": "Bob Turkee",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": null
+        },
+        {
+          "title": "Shitting Bricks",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": null
+        },
+        {
+          "title": "Lager in the Dark",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": null
+        },
+        {
+          "title": "Too Mixed Up",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": null
+        },
+        {
+          "title": "White Bread",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": null
+        }
+      ]
+    },
+    {
+      "mbid": "a0af6ee6-0cfc-3379-8024-2efba0d1de66",
+      "releaseMbid": "c2b17b41-d425-4848-8af8-d50b2efcb55c",
+      "title": "The P.M.R.C. Can Suck on This",
+      "type": "EP",
+      "releaseDate": "1987",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/a0af6ee6-0cfc-3379-8024-2efba0d1de66/front-1200",
+      "tracks": [
+        {
+          "title": "Dueling Retards",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": null
+        },
+        {
+          "title": "On the Rag",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": null
+        },
+        {
+          "title": "A200 Club",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": null
+        },
+        {
+          "title": "Shut Up Already",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": null
+        },
+        {
+          "title": "The Punk Song",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": null
+        },
+        {
+          "title": "Johnny B. Goode",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": null
+        }
+      ]
+    },
+    {
+      "mbid": "774ab29f-1593-3188-bf08-cc31af0a798c",
+      "releaseMbid": "bbcdf1e2-a5d6-4a4d-8c50-d92ef2ab55bb",
+      "title": "Liberal Animation",
+      "type": "ALBUM",
+      "releaseDate": "1988",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/774ab29f-1593-3188-bf08-cc31af0a798c/front-1200",
+      "tracks": [
+        {
+          "title": "Shutup Already",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 168906
+        },
+        {
+          "title": "Freedumb",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 47666
+        },
+        {
+          "title": "Here Comes the Neighborhood",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 180133
+        },
+        {
+          "title": "A200 Club",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 117333
+        },
+        {
+          "title": "Sloppy English",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 82693
+        },
+        {
+          "title": "You Put Your Chocolate in My Peanut Butter",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 153600
+        },
+        {
+          "title": "Mr. Jones",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 200426
+        },
+        {
+          "title": "Vegetarian Mumbo Jumbo",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 214333
+        },
+        {
+          "title": "Beer Bong",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 154333
+        },
+        {
+          "title": "Piece",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 97360
+        },
+        {
+          "title": "I Live in a Cake",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 71493
+        },
+        {
+          "title": "No Problems",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 82026
+        },
+        {
+          "title": "On the Rag",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 104426
+        },
+        {
+          "title": "Truck Stop Blues",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 185893
+        }
+      ]
+    },
+    {
+      "mbid": "5570d790-346e-37b2-a7b9-ab23c4c7d16c",
+      "releaseMbid": "2394cb54-5f5b-367f-a999-1f2c89bb4d55",
+      "title": "S&M Airlines",
+      "type": "ALBUM",
+      "releaseDate": "1989-06-13",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/5570d790-346e-37b2-a7b9-ab23c4c7d16c/front-1200",
+      "tracks": [
+        {
+          "title": "Day to Daze",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 118160
+        },
+        {
+          "title": "Five Feet Under",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 162400
+        },
+        {
+          "title": "Professional Crastination",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 166933
+        },
+        {
+          "title": "Mean People Suck",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 122733
+        },
+        {
+          "title": "Vanilla Sex",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 155666
+        },
+        {
+          "title": "S&M Airlines",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 281906
+        },
+        {
+          "title": "Drug Free America",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 221293
+        },
+        {
+          "title": "Life O’Riley",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 113506
+        },
+        {
+          "title": "You Drink You Drive You Spill",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 142760
+        },
+        {
+          "title": "Scream for Change",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 174600
+        },
+        {
+          "title": "Jaundiced Eye",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 230866
+        },
+        {
+          "title": "Go Your Own Way",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 138466
+        }
+      ]
+    },
+    {
+      "mbid": "cef1a725-70e1-3884-924a-b1bb87dbdf7a",
+      "releaseMbid": "18517127-ef55-3c1c-8a84-56d8b7c56525",
+      "title": "Ribbed",
+      "type": "ALBUM",
+      "releaseDate": "1991-02-13",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/cef1a725-70e1-3884-924a-b1bb87dbdf7a/front-1200",
+      "tracks": [
+        {
+          "title": "Green Corn",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 104466
+        },
+        {
+          "title": "The Moron Brothers",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 146933
+        },
+        {
+          "title": "Showerdays",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 130826
+        },
+        {
+          "title": "Food, Sex & Ewe",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 107400
+        },
+        {
+          "title": "Just the Flu",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 123933
+        },
+        {
+          "title": "El Lay",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 74040
+        },
+        {
+          "title": "New Boobs",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 207733
+        },
+        {
+          "title": "Cheese/Where’s My Slice?",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 136760
+        },
+        {
+          "title": "Together on the Sand",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 72373
+        },
+        {
+          "title": "Nowhere",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 94426
+        },
+        {
+          "title": "Brain Constipation",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 144666
+        },
+        {
+          "title": "Gonoherpasyphlaids",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 103573
+        },
+        {
+          "title": "I Don’t Want You Around",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 99333
+        },
+        {
+          "title": "The Malachi Crunch",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 173400
+        }
+      ]
+    },
+    {
+      "mbid": "a0e2df4d-de60-3b42-a987-03d1abec7c4b",
+      "releaseMbid": "a41c56c2-5292-42a5-83fa-fe5b6df93a1c",
+      "title": "The Longest Line",
+      "type": "EP",
+      "releaseDate": "1992-05-01",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/a0e2df4d-de60-3b42-a987-03d1abec7c4b/front-1200",
+      "tracks": [
+        {
+          "title": "The Death of John Smith",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 231000
+        },
+        {
+          "title": "The Longest Line",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 124026
+        },
+        {
+          "title": "Stranded",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 128573
+        },
+        {
+          "title": "Remnants",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 179693
+        },
+        {
+          "title": "Kill All the White Man",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 168266
+        }
+      ]
+    },
+    {
+      "mbid": "fa8d1e47-c317-3a6b-9c61-a13beb1c9d27",
+      "releaseMbid": "0d360976-7930-3403-a119-f4b06edd6bf2",
+      "title": "White Trash, Two Heebs and a Bean",
+      "type": "ALBUM",
+      "releaseDate": "1992-12-30",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/fa8d1e47-c317-3a6b-9c61-a13beb1c9d27/front-1200",
+      "tracks": [
+        {
+          "title": "Soul Doubt",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 166333
+        },
+        {
+          "title": "Stickin in My Eye",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 144466
+        },
+        {
+          "title": "Bob",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 122160
+        },
+        {
+          "title": "You’re Bleeding",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 132133
+        },
+        {
+          "title": "Straight Edge",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 131200
+        },
+        {
+          "title": "Liza and Louise",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 142466
+        },
+        {
+          "title": "The Bag",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 166000
+        },
+        {
+          "title": "Please Play This Song on the Radio",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 136666
+        },
+        {
+          "title": "Warm",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 210866
+        },
+        {
+          "title": "I Wanna Be Your Baby",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 176333
+        },
+        {
+          "title": "Johnny Appleseed",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 157973
+        },
+        {
+          "title": "She’s Gone",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 176666
+        },
+        {
+          "title": "Buggley Eyes",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 81960
+        }
+      ]
+    },
+    {
+      "mbid": "e45567d0-0c20-3936-a49f-1b42901f89fd",
+      "releaseMbid": "2a60f9af-5a02-353d-b63e-8e7764fc7ffa",
+      "title": "Punk in Drublic",
+      "type": "ALBUM",
+      "releaseDate": "1994-07-19",
+      "description": null,
+      "coverUrl": null,
+      "tracks": [
+        {
+          "title": "Linoleum",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 130266
+        },
+        {
+          "title": "Leave It Alone",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 124426
+        },
+        {
+          "title": "Dig",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 136266
+        },
+        {
+          "title": "The Cause",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 97973
+        },
+        {
+          "title": "Don’t Call Me White",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 153426
+        },
+        {
+          "title": "My Heart Is Yearning",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 143640
+        },
+        {
+          "title": "Perfect Government",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 126026
+        },
+        {
+          "title": "The Brews",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 160706
+        },
+        {
+          "title": "The Quass",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 78093
+        },
+        {
+          "title": "Dying Degree",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 110973
+        },
+        {
+          "title": "Fleas",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 108093
+        },
+        {
+          "title": "Lori Meyers",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 141200
+        },
+        {
+          "title": "Jeff Wears Birkenstocks",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 86973
+        },
+        {
+          "title": "Punk Guy",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 68960
+        },
+        {
+          "title": "Happy Guy",
+          "discNumber": 1,
+          "position": 15,
+          "durationMs": 118973
+        },
+        {
+          "title": "Reeko",
+          "discNumber": 1,
+          "position": 16,
+          "durationMs": 185426
+        },
+        {
+          "title": "Scavenger Type",
+          "discNumber": 1,
+          "position": 17,
+          "durationMs": 432906
+        }
+      ]
+    },
+    {
+      "mbid": "6db8434e-b6a3-335f-97c3-6d364e69f459",
+      "releaseMbid": "21c71162-9167-427c-99f5-f612fd452deb",
+      "title": "Leave It Alone",
+      "type": "EP",
+      "releaseDate": "1995-08-04",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/6db8434e-b6a3-335f-97c3-6d364e69f459/front-1200",
+      "tracks": [
+        {
+          "title": "Leave It Alone",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 127333
+        },
+        {
+          "title": "Don't Call Me White",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 155093
+        },
+        {
+          "title": "Soul Doubt (live)",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 163266
+        },
+        {
+          "title": "Drugs Are Good",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 140666
+        }
+      ]
+    },
+    {
+      "mbid": "e48b8e90-6efc-4731-ba86-76bab4b4d768",
+      "releaseMbid": "ac5f7b35-e306-4be0-8bf0-48cd3c572d19",
+      "title": "All of Me",
+      "type": "EP",
+      "releaseDate": "1996",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/e48b8e90-6efc-4731-ba86-76bab4b4d768/front-1200",
+      "tracks": [
+        {
+          "title": "All of Me",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 127000
+        },
+        {
+          "title": "The Desperation's Gone",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 144000
+        }
+      ]
+    },
+    {
+      "mbid": "9ed4de73-5d61-3007-afe0-254188dfcbe9",
+      "releaseMbid": "2cf6d5d3-5886-4058-9c7f-f65e51ea8d9f",
+      "title": "Heavy Petting Zoo",
+      "type": "ALBUM",
+      "releaseDate": "1996-01-31",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/9ed4de73-5d61-3007-afe0-254188dfcbe9/front-1200",
+      "tracks": [
+        {
+          "title": "Hobophobic (Scared of Bums)",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 49066
+        },
+        {
+          "title": "Philthy Phil Philanthropist",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 190226
+        },
+        {
+          "title": "Freedom Lika Shopping Cart",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 223306
+        },
+        {
+          "title": "Bleeding Heart Disease",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 216693
+        },
+        {
+          "title": "Hot Dog in a Hallway",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 171600
+        },
+        {
+          "title": "Release the Hostages",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 149306
+        },
+        {
+          "title": "Liza",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 175626
+        },
+        {
+          "title": "What’s the Matter With Kids Today?",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 73973
+        },
+        {
+          "title": "Love Story",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 157426
+        },
+        {
+          "title": "The Black and White",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 216800
+        },
+        {
+          "title": "Whatever Didi Wants",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 182306
+        },
+        {
+          "title": "August 8th",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 95933
+        },
+        {
+          "title": "Drop the World",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 202293
+        }
+      ]
+    },
+    {
+      "mbid": "e889dc5f-ff24-34fa-8a1d-cc0b344a3ac8",
+      "releaseMbid": "93c3bfd6-b2e7-30cf-8883-7e8b30aba22e",
+      "title": "Fuck the Kids",
+      "type": "EP",
+      "releaseDate": "1996-08-26",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/e889dc5f-ff24-34fa-8a1d-cc0b344a3ac8/front-1200",
+      "tracks": [
+        {
+          "title": "Fuck the Kids",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 5000
+        },
+        {
+          "title": "Fuck the Kids II",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 6000
+        },
+        {
+          "title": "I’m Telling Tim",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 62000
+        },
+        {
+          "title": "Reagan Sucks",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 81000
+        },
+        {
+          "title": "Posuer",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 34000
+        },
+        {
+          "title": "My Name’s Bud",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 50000
+        },
+        {
+          "title": "Two on Glue",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 69000
+        },
+        {
+          "title": "Please Stop Fucking My Mom",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 57000
+        },
+        {
+          "title": "Murder the Government",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 40000
+        },
+        {
+          "title": "Stranger Than Fishin",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 52000
+        },
+        {
+          "title": "Stupid Canadians",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 42000
+        },
+        {
+          "title": "Eric Melvin Vs. PCP",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 30000
+        },
+        {
+          "title": "Always Hate Hippies",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 49000
+        }
+      ]
+    },
+    {
+      "mbid": "4484ec47-a2c2-3a7d-a607-86fce199f2cb",
+      "releaseMbid": "2efcc415-1308-4ced-99a1-917d060532fa",
+      "title": "So Long and Thanks for All the Shoes",
+      "type": "ALBUM",
+      "releaseDate": "1997-10-21",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/4484ec47-a2c2-3a7d-a607-86fce199f2cb/front-1200",
+      "tracks": [
+        {
+          "title": "It’s My Job to Keep Punk Rock Elite",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 80800
+        },
+        {
+          "title": "Kids of the K‐Hole",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 136800
+        },
+        {
+          "title": "Murder the Government",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 45960
+        },
+        {
+          "title": "Monosyllabic Girl",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 54600
+        },
+        {
+          "title": "180 Degrees",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 130373
+        },
+        {
+          "title": "All His Suits Are Torn",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 138533
+        },
+        {
+          "title": "All Outta Angst",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 112493
+        },
+        {
+          "title": "I’m Telling Tim",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 77066
+        },
+        {
+          "title": "Champs Elysees",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 121973
+        },
+        {
+          "title": "Dad’s Bad News",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 121733
+        },
+        {
+          "title": "Kill Rock Stars",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 92933
+        },
+        {
+          "title": "Eat the Meek",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 211666
+        },
+        {
+          "title": "The Desperation’s Gone",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 144466
+        },
+        {
+          "title": "Flossing a Dead Horse",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 106066
+        },
+        {
+          "title": "Quart in Session",
+          "discNumber": 1,
+          "position": 15,
+          "durationMs": 98293
+        },
+        {
+          "title": "Falling in Love",
+          "discNumber": 1,
+          "position": 16,
+          "durationMs": 313333
+        }
+      ]
+    },
+    {
+      "mbid": "826859eb-1608-3ef4-ac4d-86c57f50c493",
+      "releaseMbid": "2e5d0c29-9460-46e1-a775-ba37db84e48c",
+      "title": "The Decline",
+      "type": "EP",
+      "releaseDate": "1999-11-23",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/826859eb-1608-3ef4-ac4d-86c57f50c493/front-1200",
+      "tracks": [
+        {
+          "title": "The Decline",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 1107733
+        }
+      ]
+    },
+    {
+      "mbid": "a6b6254a-59ed-3667-b5e2-c11fe7811bf6",
+      "releaseMbid": "79a43631-a6cf-430f-848f-50950440b307",
+      "title": "Pump Up the Valuum",
+      "type": "ALBUM",
+      "releaseDate": "2000-05-30",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/a6b6254a-59ed-3667-b5e2-c11fe7811bf6/front-1200",
+      "tracks": [
+        {
+          "title": "And Now for Something Completely Similar",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 58000
+        },
+        {
+          "title": "Take Two Placebos and Call Me Lame",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 145466
+        },
+        {
+          "title": "What’s the Matter With Parents Today?",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 118000
+        },
+        {
+          "title": "Dinosaurs Will Die",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 178573
+        },
+        {
+          "title": "Thank God It’s Monday",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 99333
+        },
+        {
+          "title": "Clams Have Feelings Too (Actually They Don’t)",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 152426
+        },
+        {
+          "title": "Louise",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 109640
+        },
+        {
+          "title": "Stranger Than Fishin",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 65560
+        },
+        {
+          "title": "Pharmacist’s Daughter",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 118506
+        },
+        {
+          "title": "Bottles to the Ground",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 140333
+        },
+        {
+          "title": "Total Bummer",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 133200
+        },
+        {
+          "title": "My Vagina",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 156666
+        },
+        {
+          "title": "Herojuana",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 166266
+        },
+        {
+          "title": "Theme From a NOFX Album",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 259000
+        }
+      ]
+    },
+    {
+      "mbid": "ec86046f-7e09-362a-bf75-c5dff112d8ee",
+      "releaseMbid": "dbc82bcc-6a2e-4b55-ad8d-293cb5d83c34",
+      "title": "Pods and Gods",
+      "type": "EP",
+      "releaseDate": "2000-05-30",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/ec86046f-7e09-362a-bf75-c5dff112d8ee/front-1200",
+      "tracks": [
+        {
+          "title": "Pods and Gods",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 165000
+        },
+        {
+          "title": "What’s the Matter With Parents Today?",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 114000
+        }
+      ]
+    },
+    {
+      "mbid": "e30de855-7692-343d-9b51-23595dcfe1a9",
+      "releaseMbid": "b2e1e38f-1e53-4b51-9682-bc0390d0ac43",
+      "title": "Bottles to the Ground",
+      "type": "EP",
+      "releaseDate": "2000-11-21",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/e30de855-7692-343d-9b51-23595dcfe1a9/front-1200",
+      "tracks": [
+        {
+          "title": "Bottles to the Ground",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 142533
+        },
+        {
+          "title": "Lower",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 167400
+        },
+        {
+          "title": "My Name Is Bud",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 51106
+        },
+        {
+          "title": "Dinosaurs Will Die",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 168466
+        }
+      ]
+    },
+    {
+      "mbid": "c4090674-4800-3cce-a6da-23e11a8df946",
+      "releaseMbid": "7a165e16-c18f-4a7f-a574-4d1b2d3009a6",
+      "title": "Surfer",
+      "type": "EP",
+      "releaseDate": "2001-04-10",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/c4090674-4800-3cce-a6da-23e11a8df946/front-1200",
+      "tracks": [
+        {
+          "title": "Fun Things to Fuck (If You're a Winner)",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 60000
+        },
+        {
+          "title": "Juice Head",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 22000
+        },
+        {
+          "title": "Three on Speed",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 79000
+        },
+        {
+          "title": "New Happy Birthday Song?",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 43000
+        },
+        {
+          "title": "Talking 'Bout Yo Momma",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 43000
+        },
+        {
+          "title": "Party Enema",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 78000
+        },
+        {
+          "title": "Can't Get the Stink Out",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 67000
+        },
+        {
+          "title": "Go to Work Wasted",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 60000
+        },
+        {
+          "title": "Fuck da Kids",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 37000
+        },
+        {
+          "title": "Whoa on the Whoas",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 39000
+        },
+        {
+          "title": "Three Shits to the Wind",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 61000
+        },
+        {
+          "title": "Puke on Cops",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 55000
+        },
+        {
+          "title": "I Gotta Pee",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 40000
+        },
+        {
+          "title": "Totally Fucked",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 121000
+        }
+      ]
+    },
+    {
+      "mbid": "d620ef3b-c8df-3f2a-b55f-e0c60dff018a",
+      "releaseMbid": "9811db4b-a406-4c2d-a3af-4fbbb8fca531",
+      "title": "Regaining Unconsciousness",
+      "type": "EP",
+      "releaseDate": "2003-03-25",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/d620ef3b-c8df-3f2a-b55f-e0c60dff018a/front-1200",
+      "tracks": [
+        {
+          "title": "Idiots Are Taking Over",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": null
+        },
+        {
+          "title": "Franco Un-American",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": null
+        },
+        {
+          "title": "Hardcore 84",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": null
+        }
+      ]
+    },
+    {
+      "mbid": "5694c92c-b074-32a1-8770-1a216d3110c3",
+      "releaseMbid": "9ac4554c-a055-4979-84ae-a01f73a4107f",
+      "title": "The War on Errorism",
+      "type": "ALBUM",
+      "releaseDate": "2003-05-06",
+      "description": null,
+      "coverUrl": null,
+      "tracks": [
+        {
+          "title": "The Separation of Church and Skate",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 189733
+        },
+        {
+          "title": "The Irrationality of Rationality",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 152066
+        },
+        {
+          "title": "Franco Un‐American",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 145466
+        },
+        {
+          "title": "Idiots Are Taking Over",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 202533
+        },
+        {
+          "title": "She’s Nubs",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 125000
+        },
+        {
+          "title": "Mattersville",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 148960
+        },
+        {
+          "title": "Decom‐Posuer",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 174466
+        },
+        {
+          "title": "Medio‐Core",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 185040
+        },
+        {
+          "title": "Anarchy Camp",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 173693
+        },
+        {
+          "title": "American Errorist (I Hate Hate Haters)",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 111533
+        },
+        {
+          "title": "We Got Two Jealous Agains",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 123506
+        },
+        {
+          "title": "13 Stitches",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 115426
+        },
+        {
+          "title": "Re‐Gaining Unconsciousness",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 159133
+        },
+        {
+          "title": "Whoops, I OD’d",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 169533
+        }
+      ]
+    },
+    {
+      "mbid": "c15632bd-c8d2-34b3-9255-2d3f4afecb5b",
+      "releaseMbid": "a8667a3c-7da0-42c0-ad0d-04918216b1b7",
+      "title": "Never Trust a Hippy",
+      "type": "EP",
+      "releaseDate": "2006-03-14",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/c15632bd-c8d2-34b3-9255-2d3f4afecb5b/front-1200",
+      "tracks": [
+        {
+          "title": "Seeing Double at the Triple Rock",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 129866
+        },
+        {
+          "title": "The Marxist Brothers",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 167000
+        },
+        {
+          "title": "Golden Boys",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 167026
+        },
+        {
+          "title": "You’re Wrong",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 126773
+        },
+        {
+          "title": "Everything in Moderation (Especially Moderation)",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 83800
+        },
+        {
+          "title": "I’m Going to Hell for This One",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 113533
+        }
+      ]
+    },
+    {
+      "mbid": "690277b0-a632-3575-86f7-7261d388ea88",
+      "releaseMbid": "3dc134f9-7a06-36b6-90e3-ab8023685a25",
+      "title": "Wolves in Wolves’ Clothing",
+      "type": "ALBUM",
+      "releaseDate": "2006-04-18",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/690277b0-a632-3575-86f7-7261d388ea88/front-1200",
+      "tracks": [
+        {
+          "title": "60%",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 145360
+        },
+        {
+          "title": "USA‐Holes",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 133000
+        },
+        {
+          "title": "Seeing Double at the Triple Rock",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 129000
+        },
+        {
+          "title": "We March to the Beat of Indifferent Drum",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 158106
+        },
+        {
+          "title": "The Marxist Brothers",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 163960
+        },
+        {
+          "title": "The Man I Killed",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 78000
+        },
+        {
+          "title": "Benny Got Blowed Up",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 65040
+        },
+        {
+          "title": "Leaving Jesusland",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 174226
+        },
+        {
+          "title": "Getting High on the Down Low",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 73000
+        },
+        {
+          "title": "Cool and Unusual Punishment",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 125133
+        },
+        {
+          "title": "Wolves in Wolves’ Clothing",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 117200
+        },
+        {
+          "title": "Cantando en español",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 86000
+        },
+        {
+          "title": "100 Times Fuckeder",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 117466
+        },
+        {
+          "title": "Instant Crassic",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 34000
+        },
+        {
+          "title": "You Will Lose Faith",
+          "discNumber": 1,
+          "position": 15,
+          "durationMs": 151000
+        },
+        {
+          "title": "One Celled Creature",
+          "discNumber": 1,
+          "position": 16,
+          "durationMs": 91000
+        },
+        {
+          "title": "Doornails",
+          "discNumber": 1,
+          "position": 17,
+          "durationMs": 134000
+        },
+        {
+          "title": "60% (reprise)",
+          "discNumber": 1,
+          "position": 18,
+          "durationMs": 114066
+        }
+      ]
+    },
+    {
+      "mbid": "0a9d86f8-7cc5-414a-8783-7d5ebd53aa5e",
+      "releaseMbid": "e4f3fdf7-552e-465a-b35b-8482acf375ba",
+      "title": "Backstage Passport",
+      "type": "ALBUM",
+      "releaseDate": "2009-03-17",
+      "description": null,
+      "coverUrl": null,
+      "tracks": [
+        {
+          "title": "Episode 1: Brazil / Chile",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 1261000
+        },
+        {
+          "title": "Episode 2: Argentina / Ecuador / Peru",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 1262000
+        },
+        {
+          "title": "Episode 3: Japan / Singapore",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 1261000
+        },
+        {
+          "title": "Episode 4: Malaysia / South Korea / Taiwan / China",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 1261000
+        },
+        {
+          "title": "Episode 5: Indonesia",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 1260000
+        },
+        {
+          "title": "Episode 6: Israel",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 1261000
+        },
+        {
+          "title": "Episode 7: Russia",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 1260000
+        },
+        {
+          "title": "Episode 8: South Africa",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 1262000
+        },
+        {
+          "title": "The Set Up",
+          "discNumber": 2,
+          "position": 1,
+          "durationMs": 440000
+        },
+        {
+          "title": "Giant Baby",
+          "discNumber": 2,
+          "position": 2,
+          "durationMs": 543000
+        },
+        {
+          "title": "Peru Redux",
+          "discNumber": 2,
+          "position": 3,
+          "durationMs": 1392000
+        },
+        {
+          "title": "A Couple of Songs",
+          "discNumber": 2,
+          "position": 4,
+          "durationMs": 538000
+        },
+        {
+          "title": "Cool and Unusual",
+          "discNumber": 2,
+          "position": 5,
+          "durationMs": 159000
+        },
+        {
+          "title": "Photosynthesis",
+          "discNumber": 2,
+          "position": 6,
+          "durationMs": 823000
+        },
+        {
+          "title": "Big Mike",
+          "discNumber": 2,
+          "position": 7,
+          "durationMs": 295000
+        },
+        {
+          "title": "Chinese Rock",
+          "discNumber": 2,
+          "position": 8,
+          "durationMs": 686000
+        },
+        {
+          "title": "Chaos Situation",
+          "discNumber": 2,
+          "position": 9,
+          "durationMs": 378000
+        },
+        {
+          "title": "Orlando",
+          "discNumber": 2,
+          "position": 10,
+          "durationMs": 775000
+        },
+        {
+          "title": "Surfing the Dead Sea",
+          "discNumber": 2,
+          "position": 11,
+          "durationMs": 445000
+        },
+        {
+          "title": "Holy Crap",
+          "discNumber": 2,
+          "position": 12,
+          "durationMs": 633000
+        },
+        {
+          "title": "Boat People",
+          "discNumber": 2,
+          "position": 13,
+          "durationMs": 679000
+        },
+        {
+          "title": "Train Wrecked",
+          "discNumber": 2,
+          "position": 14,
+          "durationMs": 1000000
+        },
+        {
+          "title": "Witchever",
+          "discNumber": 2,
+          "position": 15,
+          "durationMs": 309000
+        },
+        {
+          "title": "Discount Loan Safari",
+          "discNumber": 2,
+          "position": 16,
+          "durationMs": 487000
+        }
+      ]
+    },
+    {
+      "mbid": "88051570-4130-386e-b1dd-2b3c808dfeb0",
+      "releaseMbid": "2109dc19-1081-4827-8246-85f81bf833e2",
+      "title": "Coaster",
+      "type": "ALBUM",
+      "releaseDate": "2009-04-28",
+      "description": null,
+      "coverUrl": null,
+      "tracks": [
+        {
+          "title": "We Called it America",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 127853
+        },
+        {
+          "title": "The Quitter",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 111960
+        },
+        {
+          "title": "First Call",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 153640
+        },
+        {
+          "title": "My Orphan Year",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 179413
+        },
+        {
+          "title": "Blasphemy (The Victimless Crime)",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 173986
+        },
+        {
+          "title": "Creeping Out Sara",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 165653
+        },
+        {
+          "title": "Eddie, Bruce and Paul",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 233226
+        },
+        {
+          "title": "Best God in Show",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 209546
+        },
+        {
+          "title": "Suits and Ladders",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 145800
+        },
+        {
+          "title": "The Agony of Victory",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 127613
+        },
+        {
+          "title": "I Am an Alcoholic",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 156746
+        },
+        {
+          "title": "One Million Coasters",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 189093
+        }
+      ]
+    },
+    {
+      "mbid": "6ea91041-2647-4351-accb-7cf530af96a3",
+      "releaseMbid": "0adb4480-ed45-4036-9949-f50fcdb09944",
+      "title": "Cokie the Clown",
+      "type": "EP",
+      "releaseDate": "2009-11-24",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/6ea91041-2647-4351-accb-7cf530af96a3/front-1200",
+      "tracks": [
+        {
+          "title": "Cokie the Clown",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": null
+        },
+        {
+          "title": "Codependence Day",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": null
+        },
+        {
+          "title": "Straight Outta Massachusetts",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": null
+        }
+      ]
+    },
+    {
+      "mbid": "ed67dab5-868a-4f0a-905c-c8d53c21468a",
+      "releaseMbid": "3bf05bfb-01cc-4ae9-9064-cbc4e3be8653",
+      "title": "NOFX",
+      "type": "EP",
+      "releaseDate": "2011-08-02",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/ed67dab5-868a-4f0a-905c-c8d53c21468a/front-1200",
+      "tracks": [
+        {
+          "title": "Friend or Foe",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": null
+        },
+        {
+          "title": "IQ32",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": null
+        },
+        {
+          "title": "Police Brutality",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": null
+        },
+        {
+          "title": "Mental Breakdown",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": null
+        },
+        {
+          "title": "No More Lies",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": null
+        },
+        {
+          "title": "Race Riot",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": null
+        },
+        {
+          "title": "Say We Suck",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": null
+        },
+        {
+          "title": "Child Hosts the Parasite",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": null
+        },
+        {
+          "title": "Professional Punk",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": null
+        }
+      ]
+    },
+    {
+      "mbid": "f5a8e2ca-787e-4fea-a999-22fe59aadcd4",
+      "releaseMbid": "0238dd4f-959d-4e1d-9351-88d146a3b08a",
+      "title": "My Stepdad's a Cop and My Stepmom's a Domme",
+      "type": "EP",
+      "releaseDate": "2012-06-19",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/f5a8e2ca-787e-4fea-a999-22fe59aadcd4/front-1200",
+      "tracks": [
+        {
+          "title": "My Stepdad’s a Cop and My Stepmom’s a Domme",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 132000
+        },
+        {
+          "title": "She Didn’t Lose Her Baby",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 163000
+        }
+      ]
+    },
+    {
+      "mbid": "a13430d0-1f2f-4188-a7b6-325db90abf6f",
+      "releaseMbid": "94f09740-2394-43c6-b4ff-2f5f1ab18e03",
+      "title": "Self/Entitled",
+      "type": "ALBUM",
+      "releaseDate": "2012-09-11",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/a13430d0-1f2f-4188-a7b6-325db90abf6f/front-1200",
+      "tracks": [
+        {
+          "title": "72 Hookers",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 216160
+        },
+        {
+          "title": "I Believe in Goddess",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 94733
+        },
+        {
+          "title": "Ronnie & Mags",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 129240
+        },
+        {
+          "title": "She Didn’t Lose Her Baby",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 176453
+        },
+        {
+          "title": "Secret Society",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 173213
+        },
+        {
+          "title": "I, Fatty",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 95933
+        },
+        {
+          "title": "Cell Out",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 122747
+        },
+        {
+          "title": "Down With the Ship",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 143333
+        },
+        {
+          "title": "My Sycophant Others",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 166453
+        },
+        {
+          "title": "This Machine Is 4",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 127040
+        },
+        {
+          "title": "I’ve Got One Jealous Again, Again",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 182453
+        },
+        {
+          "title": "Xmas Has Been X’ed",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 163947
+        }
+      ]
+    },
+    {
+      "mbid": "a170e806-a8ef-482a-b23d-b26cdbba84b8",
+      "releaseMbid": "46059e84-7690-4f3b-8176-07d092395e81",
+      "title": "Stoke Extinguisher",
+      "type": "EP",
+      "releaseDate": "2013-11-26",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/a170e806-a8ef-482a-b23d-b26cdbba84b8/front-1200",
+      "tracks": [
+        {
+          "title": "Stoke Extinguisher",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 178466
+        },
+        {
+          "title": "The Shortest Pier",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 133653
+        }
+      ]
+    },
+    {
+      "mbid": "1855db45-9bf5-47e5-a01d-2ba3a27ef6dc",
+      "releaseMbid": "0235e635-93e4-4208-8562-64cf8a5ac327",
+      "title": "First Ditch Effort",
+      "type": "ALBUM",
+      "releaseDate": "2016-10-07",
+      "description": null,
+      "coverUrl": null,
+      "tracks": [
+        {
+          "title": "Six Years on Dope",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 92360
+        },
+        {
+          "title": "Happy Father’s Day",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 74786
+        },
+        {
+          "title": "Sid and Nancy",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 142160
+        },
+        {
+          "title": "California Drought",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 194373
+        },
+        {
+          "title": "Oxy Moronic",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 236026
+        },
+        {
+          "title": "I Don’t Like Me Anymore",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 150053
+        },
+        {
+          "title": "I’m a Transvest‐Lite",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 136946
+        },
+        {
+          "title": "Ditch Effort",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 107013
+        },
+        {
+          "title": "Dead Beat Mom",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 138240
+        },
+        {
+          "title": "Bye Bye Biopsy Girl",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 120186
+        },
+        {
+          "title": "It Ain’t Lonely at the Bottom",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 93973
+        },
+        {
+          "title": "I’m So Sorry Tony",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 198240
+        },
+        {
+          "title": "Generation Z",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 307973
+        }
+      ]
+    },
+    {
+      "mbid": "4e683596-9ccb-4891-93b5-ad6af8fa7d24",
+      "releaseMbid": "3e85ccf8-7093-4a3b-abc7-c9dd0dc5f34b",
+      "title": "West Coast vs. Wessex",
+      "type": "ALBUM",
+      "releaseDate": "2020-07-31",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/4e683596-9ccb-4891-93b5-ad6af8fa7d24/front-1200",
+      "tracks": [
+        {
+          "title": "Substitute",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 165858
+        },
+        {
+          "title": "Worse Things Happen at Sea",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 199899
+        },
+        {
+          "title": "Thatcher Fucked the Kids",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 187505
+        },
+        {
+          "title": "Ballad of Me and My Friends",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 110467
+        },
+        {
+          "title": "Glory Hallelujah",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 207163
+        },
+        {
+          "title": "Scavenger Type",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 103628
+        },
+        {
+          "title": "Bob",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 188953
+        },
+        {
+          "title": "Eat the Meek",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 237093
+        },
+        {
+          "title": "Perfect Government",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 146129
+        },
+        {
+          "title": "Falling in Love",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 248792
+        }
+      ]
+    },
+    {
+      "mbid": "2aeea6ba-7722-4065-8dbe-40b74aafdffa",
+      "releaseMbid": "1e34c631-31c7-4ae9-b769-a5ef13031d1d",
+      "title": "Single Album",
+      "type": "ALBUM",
+      "releaseDate": "2021-02-26",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/2aeea6ba-7722-4065-8dbe-40b74aafdffa/front-1200",
+      "tracks": [
+        {
+          "title": "The Big Drag",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 348000
+        },
+        {
+          "title": "I Love You More Than I Hate Me",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 156000
+        },
+        {
+          "title": "Fuck Euphemism",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 134000
+        },
+        {
+          "title": "Fish in a Gun Barrel",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 215000
+        },
+        {
+          "title": "Birmingham",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 214000
+        },
+        {
+          "title": "Linewleum",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 200000
+        },
+        {
+          "title": "My Bro Cancervive Cancer",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 148000
+        },
+        {
+          "title": "Grieve Soto",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 237000
+        },
+        {
+          "title": "Doors and Fours",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 289000
+        },
+        {
+          "title": "Your Last Resort",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 239000
+        }
+      ]
+    },
+    {
+      "mbid": "2e4b0024-5a2e-4baa-8f75-59e52d740f7e",
+      "releaseMbid": "afa6250e-a8eb-4f8b-83df-688a1f3f6493",
+      "title": "Double Album",
+      "type": "ALBUM",
+      "releaseDate": "2022-12-02",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/2e4b0024-5a2e-4baa-8f75-59e52d740f7e/front-1200",
+      "tracks": [
+        {
+          "title": "Darby Crashing Your Party",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 144960
+        },
+        {
+          "title": "My Favorite Enemy",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 154213
+        },
+        {
+          "title": "Don’t Count on Me",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 258959
+        },
+        {
+          "title": "Johanna Constant Teen",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 79146
+        },
+        {
+          "title": "Punk Rock Cliche",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 202546
+        },
+        {
+          "title": "Fuck Day Six",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 142066
+        },
+        {
+          "title": "Is It Too Soon If Time Is Relative",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 138640
+        },
+        {
+          "title": "Alcopollack",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 147706
+        },
+        {
+          "title": "Three Against Me",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 148866
+        },
+        {
+          "title": "Gone With the Heroined",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 212493
+        }
+      ]
+    },
+    {
+      "mbid": "fdbbc78e-18e5-4942-94fe-578e9156cc52",
+      "releaseMbid": "57a6c45a-62e3-4677-b0c7-3ba3c12a6b01",
+      "title": "Half Album",
+      "type": "EP",
+      "releaseDate": "2024-04-19",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/fdbbc78e-18e5-4942-94fe-578e9156cc52/front-1200",
+      "tracks": [
+        {
+          "title": "Fake‐A‐Wish Foundation",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 86546
+        },
+        {
+          "title": "I’m a Rat",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 130653
+        },
+        {
+          "title": "The Queen Is Dead",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 175346
+        },
+        {
+          "title": "The Humblest Man in the World",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 122866
+        },
+        {
+          "title": "The Last Drag",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 370933
+        }
+      ]
+    },
+    {
+      "mbid": "a45817d9-2ff9-41e4-8a54-fd92fcba8111",
+      "releaseMbid": "70d1fd23-c4ac-4f35-8df4-e5a4f63cc708",
+      "title": "Clay Pigeon",
+      "type": "EP",
+      "releaseDate": "2024-08",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/a45817d9-2ff9-41e4-8a54-fd92fcba8111/front-1200",
+      "tracks": [
+        {
+          "title": "Cokie The Clown",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 145000
+        },
+        {
+          "title": "Codependance Day",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 76000
+        },
+        {
+          "title": "Eddie, Bruce and Paul",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 136000
+        },
+        {
+          "title": "One Million Coasters",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 148000
+        },
+        {
+          "title": "I've Become Cliche",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 185000
+        },
+        {
+          "title": "First Call",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 150000
+        }
+      ]
+    }
+  ],
+  "pending": []
+}

@@ -1,0 +1,672 @@
+{
+  "generatedAt": "2026-12-02T12:09:09.952Z",
+  "source": "MusicBrainz (dados principais em CC0)",
+  "artist": {
+    "mbid": "4b0dd5e7-c795-42bd-8311-bc9f71fabd0a",
+    "name": "Counterparts",
+    "slug": "counterparts",
+    "type": "BAND",
+    "country": "CA",
+    "city": "Hamilton",
+    "formedYear": 2007,
+    "disbandedYear": null,
+    "bio": null,
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/artist/4b0dd5e7-c795-42bd-8311-bc9f71fabd0a"
+      }
+    ],
+    "genres": [
+      "metalcore",
+      "melodic-hardcore"
+    ]
+  },
+  "releases": [
+    {
+      "mbid": "2a9ef28e-c71c-4606-80f7-10ee267f07c5",
+      "releaseMbid": "f838085c-7294-4632-8e6a-54851bef0176",
+      "title": "Counterparts",
+      "type": "EP",
+      "releaseDate": "2008",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/2a9ef28e-c71c-4606-80f7-10ee267f07c5/front-1200",
+      "tracks": [
+        {
+          "title": "Isolation",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 196000
+        },
+        {
+          "title": "Concurrence",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 176000
+        },
+        {
+          "title": "Rory Calhoun Packs One Hell Of A Punch",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 206000
+        },
+        {
+          "title": "Manufactured",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 239000
+        }
+      ]
+    },
+    {
+      "mbid": "0b659e11-5790-40de-b9b6-a41d54fa502b",
+      "releaseMbid": "6c5676ab-b086-44b9-b0ae-8ecf41765005",
+      "title": "Prophets",
+      "type": "ALBUM",
+      "releaseDate": "2010-02-23",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/0b659e11-5790-40de-b9b6-a41d54fa502b/front-1200",
+      "tracks": [
+        {
+          "title": "The Reflex Tester",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": null
+        },
+        {
+          "title": "Isolation",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": null
+        },
+        {
+          "title": "The Sanctuary",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": null
+        },
+        {
+          "title": "Goodbye, Megaton",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 243427
+        },
+        {
+          "title": "Prophets",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": null
+        },
+        {
+          "title": "A Plea: A Promise",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": null
+        },
+        {
+          "title": "Carpe Diem",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": null
+        },
+        {
+          "title": "Only Anchors",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 200213
+        },
+        {
+          "title": "Dark Ages",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": null
+        },
+        {
+          "title": "Sturdy Wings",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 216920
+        },
+        {
+          "title": "Digression",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": null
+        }
+      ]
+    },
+    {
+      "mbid": "2492ded6-c2cb-45b9-adaa-b6359328da17",
+      "releaseMbid": "0f3289b0-f144-427b-98d2-cd75e932469d",
+      "title": "The Current Will Carry Us",
+      "type": "ALBUM",
+      "releaseDate": "2011-10-24",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/2492ded6-c2cb-45b9-adaa-b6359328da17/front-1200",
+      "tracks": [
+        {
+          "title": "The Disconnect",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 236000
+        },
+        {
+          "title": "I Am No One",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 107000
+        },
+        {
+          "title": "The Constant",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 221013
+        },
+        {
+          "title": "MMVII",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 200387
+        },
+        {
+          "title": "Optimist",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 158000
+        },
+        {
+          "title": "Jumping Ship",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 191000
+        },
+        {
+          "title": "Pedestal",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 198187
+        },
+        {
+          "title": "Thank God",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 163160
+        },
+        {
+          "title": "Uncertainty",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 198000
+        },
+        {
+          "title": "Sinking",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 208253
+        },
+        {
+          "title": "Reflection",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 196173
+        }
+      ]
+    },
+    {
+      "mbid": "d2eeddc4-8ac8-47f3-86ad-464bd1e0685e",
+      "releaseMbid": "73f1a71e-34a8-45d9-b905-a40a798ac01d",
+      "title": "The Difference Between Hell and Home",
+      "type": "ALBUM",
+      "releaseDate": "2013-07-23",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/d2eeddc4-8ac8-47f3-86ad-464bd1e0685e/front-1200",
+      "tracks": [
+        {
+          "title": "Lost",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 126173
+        },
+        {
+          "title": "Ghost",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 182026
+        },
+        {
+          "title": "Debris",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 165826
+        },
+        {
+          "title": "Outlier",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 186040
+        },
+        {
+          "title": "Witness",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 174293
+        },
+        {
+          "title": "Decay",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 184733
+        },
+        {
+          "title": "Compass",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 274973
+        },
+        {
+          "title": "Wither",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 193653
+        },
+        {
+          "title": "Cursed",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 237640
+        },
+        {
+          "title": "Slave",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 121133
+        },
+        {
+          "title": "Soil",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 343240
+        }
+      ]
+    },
+    {
+      "mbid": "15a9a2e3-fa7a-43da-9392-62bceacd6e6d",
+      "releaseMbid": "603c2822-d19e-4023-92b1-8a919a763a55",
+      "title": "Tragedy Will Find Us",
+      "type": "ALBUM",
+      "releaseDate": "2015-07-24",
+      "description": null,
+      "coverUrl": null,
+      "tracks": [
+        {
+          "title": "Stillborn",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 146000
+        },
+        {
+          "title": "Thread",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 187000
+        },
+        {
+          "title": "Resonate",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 192000
+        },
+        {
+          "title": "Stranger",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 191000
+        },
+        {
+          "title": "Burn",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 210000
+        },
+        {
+          "title": "Tragedy",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 212000
+        },
+        {
+          "title": "Withdrawal",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 180000
+        },
+        {
+          "title": "Choke",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 120000
+        },
+        {
+          "title": "Collapse",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 161000
+        },
+        {
+          "title": "Drown",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 219000
+        },
+        {
+          "title": "Solace",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 225000
+        }
+      ]
+    },
+    {
+      "mbid": "dd3f7fd8-9968-4cb3-85f3-9b30b82e3698",
+      "releaseMbid": "6a13f9bb-ffde-4593-aa1e-97f7154019a7",
+      "title": "You’re Not You Anymore",
+      "type": "ALBUM",
+      "releaseDate": "2017-09-22",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/dd3f7fd8-9968-4cb3-85f3-9b30b82e3698/front-1200",
+      "tracks": [
+        {
+          "title": "Walk Away Slowly",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 38186
+        },
+        {
+          "title": "Bouquet",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 150600
+        },
+        {
+          "title": "Arms Like Teeth",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 158400
+        },
+        {
+          "title": "No Servant of Mine",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 160493
+        },
+        {
+          "title": "Haunt Me",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 197000
+        },
+        {
+          "title": "Swim Beneath My Skin",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 174680
+        },
+        {
+          "title": "Thieves",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 76106
+        },
+        {
+          "title": "Rope",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 140146
+        },
+        {
+          "title": "A Memory Misread",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 146800
+        },
+        {
+          "title": "Fragile Limbs",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 185880
+        },
+        {
+          "title": "You’re Not You Anymore",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 237960
+        }
+      ]
+    },
+    {
+      "mbid": "602a6246-09fc-4f6f-b484-7c7648f32f64",
+      "releaseMbid": "5949fd95-4675-4222-b206-52028b5ab07c",
+      "title": "Private Room",
+      "type": "EP",
+      "releaseDate": "2018-09-07",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/602a6246-09fc-4f6f-b484-7c7648f32f64/front-1200",
+      "tracks": [
+        {
+          "title": "Monument",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 110000
+        },
+        {
+          "title": "Selfishly I Sink",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 151000
+        },
+        {
+          "title": "We Forgive",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 137000
+        }
+      ]
+    },
+    {
+      "mbid": "2fe6377f-c172-4bd5-8279-1445c3657d6e",
+      "releaseMbid": "6f182d4d-d042-45aa-9fdf-8fd214e89a71",
+      "title": "Nothing Left to Love",
+      "type": "ALBUM",
+      "releaseDate": "2019-11-01",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/2fe6377f-c172-4bd5-8279-1445c3657d6e/front-1200",
+      "tracks": [
+        {
+          "title": "Love Me",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 100533
+        },
+        {
+          "title": "Wings of Nightmares",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 176106
+        },
+        {
+          "title": "Paradise and Plague",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 173066
+        },
+        {
+          "title": "The Hands That Used to Hold Me",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 175320
+        },
+        {
+          "title": "Separate Wounds",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 204306
+        },
+        {
+          "title": "Your Own Knife",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 171640
+        },
+        {
+          "title": "Cherished",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 233800
+        },
+        {
+          "title": "Imprints",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 212426
+        },
+        {
+          "title": "Ocean of Another",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 232826
+        },
+        {
+          "title": "Nothing Left to Love",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 277960
+        }
+      ]
+    },
+    {
+      "mbid": "a958272c-62b6-4d7d-ae7a-ef40c416c57d",
+      "releaseMbid": "3df396ab-a994-4d9c-a8b1-39ffe89e2a4d",
+      "title": "A Eulogy for Those Still Here",
+      "type": "ALBUM",
+      "releaseDate": "2022-10-07",
+      "description": null,
+      "coverUrl": null,
+      "tracks": [
+        {
+          "title": "07/26/2020",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 38413
+        },
+        {
+          "title": "Whispers of Your Death",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 174213
+        },
+        {
+          "title": "Bound to the Burn",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 183213
+        },
+        {
+          "title": "Unwavering Vow",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 187373
+        },
+        {
+          "title": "A Eulogy for Those Still Here",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 236893
+        },
+        {
+          "title": "Skin Beneath a Scar",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 158573
+        },
+        {
+          "title": "Sworn to Silence",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 181667
+        },
+        {
+          "title": "What Mirrors Might Reflect",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 198973
+        },
+        {
+          "title": "Soil II",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 145560
+        },
+        {
+          "title": "Flesh to Fill Your Wounds",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 222493
+        },
+        {
+          "title": "A Mass Grave of Saints",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 293040
+        }
+      ]
+    },
+    {
+      "mbid": "05aa543e-d2c8-4bfd-9544-19920a7a243a",
+      "releaseMbid": "f590a100-abb2-4bfd-9967-2f1fcafbf5a5",
+      "title": "Heaven Let Them Die",
+      "type": "EP",
+      "releaseDate": "2024-11-07",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/05aa543e-d2c8-4bfd-9544-19920a7a243a/front-1200",
+      "tracks": [
+        {
+          "title": "A Martyr Left Alive",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 220000
+        },
+        {
+          "title": "With Loving Arms Disfigured",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 184000
+        },
+        {
+          "title": "To Hear of War",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 210000
+        },
+        {
+          "title": "No Lamb Was Lost",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 136000
+        },
+        {
+          "title": "Praise No Artery Intact",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 136000
+        },
+        {
+          "title": "Heaven Let Them Die",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 125000
+        }
+      ]
+    }
+  ],
+  "pending": []
+}

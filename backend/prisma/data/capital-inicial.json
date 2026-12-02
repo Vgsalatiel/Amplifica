@@ -1,0 +1,1182 @@
+{
+  "generatedAt": "2026-12-02T11:57:47.466Z",
+  "source": "MusicBrainz (dados principais em CC0)",
+  "artist": {
+    "mbid": "f168e033-2d59-401a-a9b1-2d704b24c17d",
+    "name": "Capital Inicial",
+    "slug": "capital-inicial",
+    "type": "BAND",
+    "country": "BR",
+    "city": "Brasília",
+    "formedYear": 1982,
+    "disbandedYear": null,
+    "bio": null,
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/artist/f168e033-2d59-401a-a9b1-2d704b24c17d"
+      }
+    ],
+    "genres": [
+      "rock-nacional"
+    ]
+  },
+  "releases": [
+    {
+      "mbid": "e363851f-0ba8-31b2-8139-19352c59a0c0",
+      "releaseMbid": "971adae4-0f4d-4736-ad52-3f40fc2b6b92",
+      "title": "Capital Inicial",
+      "type": "ALBUM",
+      "releaseDate": "1986",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/e363851f-0ba8-31b2-8139-19352c59a0c0/front-1200",
+      "tracks": [
+        {
+          "title": "Música urbana",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 210560
+        },
+        {
+          "title": "No cinema",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 176000
+        },
+        {
+          "title": "Psicopata",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 169000
+        },
+        {
+          "title": "Tudo mal",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 193000
+        },
+        {
+          "title": "Sob controle",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 212000
+        },
+        {
+          "title": "Veraneio vascaína",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 135000
+        },
+        {
+          "title": "Gritos",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 207000
+        },
+        {
+          "title": "Leve desespero",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 233000
+        },
+        {
+          "title": "Linhas cruzadas",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 216000
+        },
+        {
+          "title": "Cavalheiros",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 205000
+        },
+        {
+          "title": "Fátima",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 229000
+        }
+      ]
+    },
+    {
+      "mbid": "147baa3e-87e9-36e6-91c2-a92da1850327",
+      "releaseMbid": "1dc8e1c6-9e72-4d11-8b24-d80e50684da6",
+      "title": "Independência",
+      "type": "ALBUM",
+      "releaseDate": "1987",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/147baa3e-87e9-36e6-91c2-a92da1850327/front-1200",
+      "tracks": [
+        {
+          "title": "Independência",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 184693
+        },
+        {
+          "title": "Autoridades",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 231573
+        },
+        {
+          "title": "Palavras ao vento",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 202626
+        },
+        {
+          "title": "Porquê nós ficamos juntos",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 320240
+        },
+        {
+          "title": "Arrepio",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 232960
+        },
+        {
+          "title": "Espelho no elevador",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 201400
+        },
+        {
+          "title": "Fantasmas",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 231173
+        },
+        {
+          "title": "Descendo o Rio Nilo",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 231626
+        },
+        {
+          "title": "Prova",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 263506
+        },
+        {
+          "title": "Vem bater no meu tambor",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 216693
+        }
+      ]
+    },
+    {
+      "mbid": "e7a75227-aa27-3761-af96-15165e48ee32",
+      "releaseMbid": "98a8a799-92e7-4712-be52-d1c4e3d034c9",
+      "title": "Você Não Precisa Entender",
+      "type": "ALBUM",
+      "releaseDate": "1989",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/e7a75227-aa27-3761-af96-15165e48ee32/front-1200",
+      "tracks": [
+        {
+          "title": "A portas fechadas",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 216266
+        },
+        {
+          "title": "Blecaute",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 239666
+        },
+        {
+          "title": "Movimento",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 219360
+        },
+        {
+          "title": "Pedra na mão",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 244866
+        },
+        {
+          "title": "Ficção científica",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 199640
+        },
+        {
+          "title": "Limite",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 209866
+        },
+        {
+          "title": "Rita",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 277693
+        },
+        {
+          "title": "Fogo",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 280133
+        },
+        {
+          "title": "O céu",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 253507
+        }
+      ]
+    },
+    {
+      "mbid": "99347c8a-8b10-3e5a-8cd0-c8338f69d45e",
+      "releaseMbid": "2a63699e-c8e6-400f-9593-5b313c0c6b65",
+      "title": "Todos os lados",
+      "type": "ALBUM",
+      "releaseDate": "1989-11-07",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/99347c8a-8b10-3e5a-8cd0-c8338f69d45e/front-1200",
+      "tracks": [
+        {
+          "title": "Mambo Club",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 211066
+        },
+        {
+          "title": "Mickey Mouse em Moscou",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 200040
+        },
+        {
+          "title": "Vênus em pedaços",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 292266
+        },
+        {
+          "title": "Olhos abertos",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 265800
+        },
+        {
+          "title": "Belos e malditos",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 266200
+        },
+        {
+          "title": "Todos os lados",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 236026
+        },
+        {
+          "title": "Sem direção",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 227133
+        },
+        {
+          "title": "Abismo",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 216906
+        },
+        {
+          "title": "Onde começa você",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 166360
+        },
+        {
+          "title": "Passáros de guerra",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 252173
+        },
+        {
+          "title": "2001",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 192027
+        }
+      ]
+    },
+    {
+      "mbid": "3c9b81c4-591d-3b75-be69-2a295837afe3",
+      "releaseMbid": "0af319fe-219a-44a9-b1a5-d468b6f4f60b",
+      "title": "Eletricidade",
+      "type": "ALBUM",
+      "releaseDate": "1991",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/3c9b81c4-591d-3b75-be69-2a295837afe3/front-1200",
+      "tracks": [
+        {
+          "title": "21",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 179973
+        },
+        {
+          "title": "O passageiro (The Passenger)",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 257066
+        },
+        {
+          "title": "Eletricidade",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 209266
+        },
+        {
+          "title": "Noite e dia (é sempre assim)",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 162960
+        },
+        {
+          "title": "Kamikaze",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 189866
+        },
+        {
+          "title": "Nosso fim",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 226933
+        },
+        {
+          "title": "O profeta",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 177840
+        },
+        {
+          "title": "Cai a noite",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 210733
+        },
+        {
+          "title": "Chuva",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 282826
+        },
+        {
+          "title": "Todas as noites",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 260640
+        },
+        {
+          "title": "Dance Animal Dance",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 144266
+        },
+        {
+          "title": "Terra prometida",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 215093
+        },
+        {
+          "title": "Chamando todos os carros",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 183200
+        },
+        {
+          "title": "Auá-Auá!!!",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 65907
+        }
+      ]
+    },
+    {
+      "mbid": "3dd3ce4c-85a8-3e9a-a494-2ceaba209604",
+      "releaseMbid": "5c55d42e-a719-46cf-bb63-15627db4d893",
+      "title": "Rua 47",
+      "type": "ALBUM",
+      "releaseDate": "1995",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/3dd3ce4c-85a8-3e9a-a494-2ceaba209604/front-1200",
+      "tracks": [
+        {
+          "title": "Rua 47",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 284200
+        },
+        {
+          "title": "Lei da metralhadora",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 219400
+        },
+        {
+          "title": "Pique esconde",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 269400
+        },
+        {
+          "title": "Desdêmona",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 210200
+        },
+        {
+          "title": "Mil vezes",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 267226
+        },
+        {
+          "title": "A saga do homo babaca",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 288466
+        },
+        {
+          "title": "Soltem os leões",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 248506
+        },
+        {
+          "title": "Separação",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 354426
+        },
+        {
+          "title": "Projetos engavetados",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 184133
+        },
+        {
+          "title": "Danação",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 193266
+        },
+        {
+          "title": "Pele vermelha",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 191373
+        }
+      ]
+    },
+    {
+      "mbid": "5be03f8f-84cf-3509-9d48-6b4a65e7c7f6",
+      "releaseMbid": "ea33955d-2ab2-4786-956d-2b685b8942d1",
+      "title": "Atrás dos olhos",
+      "type": "ALBUM",
+      "releaseDate": "1998",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/5be03f8f-84cf-3509-9d48-6b4a65e7c7f6/front-1200",
+      "tracks": [
+        {
+          "title": "1999",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 158226
+        },
+        {
+          "title": "O mundo",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 269040
+        },
+        {
+          "title": "Estranha e linda",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 254000
+        },
+        {
+          "title": "Atrás dos olhos",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 191400
+        },
+        {
+          "title": "Terceiro mundo digital",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 176400
+        },
+        {
+          "title": "Eu vou estar",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 204826
+        },
+        {
+          "title": "Assim assado",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 168400
+        },
+        {
+          "title": "Hotel Jean Genet",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 210066
+        },
+        {
+          "title": "Paz no matadouro",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 300533
+        },
+        {
+          "title": "Religião",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 200640
+        },
+        {
+          "title": "Amiga triste",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 302600
+        },
+        {
+          "title": "Giulia",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 190867
+        }
+      ]
+    },
+    {
+      "mbid": "72fc2c1c-c086-3948-9d36-c22d798fc0fd",
+      "releaseMbid": "8636f692-2718-49c0-a393-4afe5fdaaba8",
+      "title": "Rosas e vinho tinto",
+      "type": "ALBUM",
+      "releaseDate": "2002-04-14",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/72fc2c1c-c086-3948-9d36-c22d798fc0fd/front-1200",
+      "tracks": [
+        {
+          "title": "220 volts",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 162120
+        },
+        {
+          "title": "À sua maneira",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 301466
+        },
+        {
+          "title": "Como devia estar",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 224440
+        },
+        {
+          "title": "Inocente",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 245533
+        },
+        {
+          "title": "Enquanto eu falo",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 213960
+        },
+        {
+          "title": "Algum dia",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 199480
+        },
+        {
+          "title": "Quatro vezes você",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 270480
+        },
+        {
+          "title": "Pra ninguém",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 217000
+        },
+        {
+          "title": "Olhos vermelhos",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 215053
+        },
+        {
+          "title": "Mais",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 183440
+        },
+        {
+          "title": "Incondicionalmente",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 232746
+        },
+        {
+          "title": "Falar de amor não é amar",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 177013
+        },
+        {
+          "title": "Rosas e vinho tinto",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 170626
+        },
+        {
+          "title": "Isabel",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 183933
+        }
+      ]
+    },
+    {
+      "mbid": "cd1a1a48-25b2-34fe-a5b5-a96795f85d21",
+      "releaseMbid": "f5a0372b-03db-4d1f-9aae-d3e4074f4b1b",
+      "title": "Gigante",
+      "type": "ALBUM",
+      "releaseDate": "2004",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/cd1a1a48-25b2-34fe-a5b5-a96795f85d21/front-1200",
+      "tracks": [
+        {
+          "title": "Instinto selvagem",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 160053
+        },
+        {
+          "title": "Respirar você",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 208600
+        },
+        {
+          "title": "Sem Cansar (C'est Comme Ça)",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 234466
+        },
+        {
+          "title": "Seus olhos",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 177520
+        },
+        {
+          "title": "Não olhe pra trás",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 262253
+        },
+        {
+          "title": "Sexo & drogas",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 180466
+        },
+        {
+          "title": "Perguntas sem respostas",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 198040
+        },
+        {
+          "title": "Insônia",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 204520
+        },
+        {
+          "title": "Maria Antonieta",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 223693
+        },
+        {
+          "title": "Vendetta",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 168400
+        },
+        {
+          "title": "Sorte",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 184506
+        },
+        {
+          "title": "Gratidão",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 245213
+        }
+      ]
+    },
+    {
+      "mbid": "0db7a1a5-b415-320f-be4e-d60db94f0340",
+      "releaseMbid": "63ce4e46-46d1-4c07-be89-461385c57fbd",
+      "title": "Eu nunca disse adeus",
+      "type": "ALBUM",
+      "releaseDate": "2007-03-01",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/0db7a1a5-b415-320f-be4e-d60db94f0340/front-1200",
+      "tracks": [
+        {
+          "title": "A vida é minha (Eu faço o que eu quiser)",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 189040
+        },
+        {
+          "title": "Eu nunca disse adeus",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 209453
+        },
+        {
+          "title": "Aqui",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 235333
+        },
+        {
+          "title": "Eu e minha estupidez",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 202160
+        },
+        {
+          "title": "Diferente",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 208946
+        },
+        {
+          "title": "O imperador",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 227800
+        },
+        {
+          "title": "Altos e baixos",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 272453
+        },
+        {
+          "title": "18",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 208760
+        },
+        {
+          "title": "Dormir",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 225320
+        },
+        {
+          "title": "Boa companhia",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 178226
+        },
+        {
+          "title": "Má companhia",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 171866
+        },
+        {
+          "title": "Eu adoro a minha televisão",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 219280
+        },
+        {
+          "title": "Um homem só",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 223640
+        }
+      ]
+    },
+    {
+      "mbid": "11e511aa-625c-4e3e-b602-da4da4c53de2",
+      "releaseMbid": "d0cdb7fb-5422-45f3-b441-b2e0b9c89e24",
+      "title": "Das Kapital",
+      "type": "ALBUM",
+      "releaseDate": "2010-06-02",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/11e511aa-625c-4e3e-b602-da4da4c53de2/front-1200",
+      "tracks": [
+        {
+          "title": "Ressurreição",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 236200
+        },
+        {
+          "title": "Depois da meia noite",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 200266
+        },
+        {
+          "title": "Como se sente",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 175000
+        },
+        {
+          "title": "Eu quero ser como você",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 184653
+        },
+        {
+          "title": "A menina que não tem nada",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 168853
+        },
+        {
+          "title": "Não sei porquê",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 195440
+        },
+        {
+          "title": "Melhor",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 138413
+        },
+        {
+          "title": "Vamos comemorar",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 225013
+        },
+        {
+          "title": "Eu sei quem eu sou",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 232600
+        },
+        {
+          "title": "Marte em Capricórnio",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 180973
+        },
+        {
+          "title": "Vivendo e aprendendo",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 181586
+        }
+      ]
+    },
+    {
+      "mbid": "873ee175-7ddf-47ad-8efd-35f2649c9878",
+      "releaseMbid": "0b7c2c56-03a2-4351-bd83-c60c44ff4576",
+      "title": "Saturno",
+      "type": "ALBUM",
+      "releaseDate": "2012",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/873ee175-7ddf-47ad-8efd-35f2649c9878/front-1200",
+      "tracks": [
+        {
+          "title": "O bem, o mal e o indiferente",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 239000
+        },
+        {
+          "title": "Água e vinho",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 200000
+        },
+        {
+          "title": "O lado escuro da lua",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 224000
+        },
+        {
+          "title": "Saquear Brasília",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 171000
+        },
+        {
+          "title": "Apocalipse Agora",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 199000
+        },
+        {
+          "title": "O Cristo Redentor",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 193000
+        },
+        {
+          "title": "Saturno",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 238000
+        },
+        {
+          "title": "Noites em branco",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 225000
+        },
+        {
+          "title": "Poucas horas",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 246000
+        },
+        {
+          "title": "A valsa do inferno",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 193000
+        },
+        {
+          "title": "Sol entre nuvens",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 215000
+        },
+        {
+          "title": "Eu ouço vozes",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 154000
+        },
+        {
+          "title": "Um homem sem rosto",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 192000
+        }
+      ]
+    },
+    {
+      "mbid": "2c7d853b-5c9d-4759-bb8b-4c109642a3ca",
+      "releaseMbid": "8ca2f68c-c5ed-4ad0-bc85-e70523490f50",
+      "title": "Viva a Revolução",
+      "type": "EP",
+      "releaseDate": "2014",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/2c7d853b-5c9d-4759-bb8b-4c109642a3ca/front-1200",
+      "tracks": [
+        {
+          "title": "Melhor do Que Ontem",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 241000
+        },
+        {
+          "title": "Tarde Demais",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 224000
+        },
+        {
+          "title": "Viva a Revolução",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 219000
+        },
+        {
+          "title": "Não Tenho Nome",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 158000
+        },
+        {
+          "title": "Bom Dia Mundo Cruel",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 217000
+        },
+        {
+          "title": "Coração Vazio",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 187000
+        },
+        {
+          "title": "Viva a Revolução (Bonus Track)",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 226000
+        }
+      ]
+    },
+    {
+      "mbid": "902e18b5-91be-4700-83cd-56a880747113",
+      "releaseMbid": "de91a29c-9a42-4d4c-8d2f-754440910921",
+      "title": "Sonora",
+      "type": "ALBUM",
+      "releaseDate": "2018-12",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/902e18b5-91be-4700-83cd-56a880747113/front-1200",
+      "tracks": [
+        {
+          "title": "Parado no Ar",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 230000
+        },
+        {
+          "title": "Atenção",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 235000
+        },
+        {
+          "title": "Tudo Vai Mudar",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 188000
+        },
+        {
+          "title": "Universo Paralelo",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 251000
+        },
+        {
+          "title": "Seja o Céu",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 243000
+        },
+        {
+          "title": "Nada Vai Te Machucar",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 214000
+        },
+        {
+          "title": "Tempestade",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 174000
+        },
+        {
+          "title": "Não me Olhe Assim",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 194000
+        },
+        {
+          "title": "Velocidade",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 171000
+        },
+        {
+          "title": "Invisível",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 232000
+        },
+        {
+          "title": "Só Eu Sei",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 213000
+        }
+      ]
+    },
+    {
+      "mbid": "0dfc81d2-6d81-4c8a-ac80-c2f0a0f61bce",
+      "releaseMbid": "d1a24049-ea2e-4413-9cb9-f699cbe65fa5",
+      "title": "Movimento",
+      "type": "EP",
+      "releaseDate": "2025-11-28",
+      "description": null,
+      "coverUrl": null,
+      "tracks": [
+        {
+          "title": "Você Me Ama de Verdade?",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 205000
+        },
+        {
+          "title": "Mistério",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 200000
+        },
+        {
+          "title": "Liga Pra Mim",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 271000
+        },
+        {
+          "title": "Cores de Maio",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 170000
+        },
+        {
+          "title": "Sentido do Fim",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 217000
+        },
+        {
+          "title": "Você Me Ama de Verdade? (Capital x Doom Mix)",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 202000
+        }
+      ]
+    }
+  ],
+  "pending": []
+}

@@ -1,0 +1,476 @@
+{
+  "generatedAt": "2026-12-02T12:20:43.778Z",
+  "source": "MusicBrainz (dados principais em CC0)",
+  "artist": {
+    "mbid": "adf5ac61-4d7b-4cbc-95ce-ee2dc486f884",
+    "name": "Bane",
+    "slug": "bane",
+    "type": "BAND",
+    "country": "US",
+    "city": "Worcester",
+    "formedYear": 1995,
+    "disbandedYear": null,
+    "bio": null,
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/artist/adf5ac61-4d7b-4cbc-95ce-ee2dc486f884"
+      }
+    ],
+    "genres": [
+      "hardcore",
+      "melodic-hardcore"
+    ]
+  },
+  "releases": [
+    {
+      "mbid": "26000af0-e16c-4ebb-9c12-7ea904ac599a",
+      "releaseMbid": "27b6e1df-a9a0-482f-9fd5-44c830b40b76",
+      "title": "As We Look to the Future",
+      "type": "EP",
+      "releaseDate": "1997",
+      "description": null,
+      "coverUrl": null,
+      "tracks": [
+        {
+          "title": "Take a Hint",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": null
+        },
+        {
+          "title": "Lay the Blame",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": null
+        },
+        {
+          "title": "Fear",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": null
+        },
+        {
+          "title": "Messy",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": null
+        }
+      ]
+    },
+    {
+      "mbid": "6d1993b8-9d1e-4e32-816d-cff095ef882b",
+      "releaseMbid": "20bd923c-3c6b-4aa4-b1f2-6738ffcd6c01",
+      "title": "Free to Think, Free to Be",
+      "type": "EP",
+      "releaseDate": "1997",
+      "description": null,
+      "coverUrl": null,
+      "tracks": [
+        {
+          "title": "Superhero",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": null
+        },
+        {
+          "title": "At Best",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": null
+        },
+        {
+          "title": "Scared",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": null
+        }
+      ]
+    },
+    {
+      "mbid": "70ad94ae-0bcc-3f88-bf07-357a91ef5b96",
+      "releaseMbid": "0cf63f54-130c-44fe-9d89-8fab03e1266a",
+      "title": "Holding This Moment",
+      "type": "EP",
+      "releaseDate": "1998-09-01",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/70ad94ae-0bcc-3f88-bf07-357a91ef5b96/front-1200",
+      "tracks": [
+        {
+          "title": "In Pieces",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": null
+        },
+        {
+          "title": "Count Me Out",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": null
+        },
+        {
+          "title": "Both Guns Blazing",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": null
+        }
+      ]
+    },
+    {
+      "mbid": "b5dd7596-254c-3fc9-b517-efa0c376d4c9",
+      "releaseMbid": "f3360709-512c-49bc-aaae-8afac63cd3f2",
+      "title": "It All Comes Down to This",
+      "type": "ALBUM",
+      "releaseDate": "1999-11-02",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/b5dd7596-254c-3fc9-b517-efa0c376d4c9/front-1200",
+      "tracks": [
+        {
+          "title": "Fuck What You Heard",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 145000
+        },
+        {
+          "title": "Struck Down by Me",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 267000
+        },
+        {
+          "title": "Interlude",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 40000
+        },
+        {
+          "title": "The Paint Chips Away",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 110000
+        },
+        {
+          "title": "My Cross to Bear",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 286000
+        },
+        {
+          "title": "What Makes Us Strong",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 45000
+        },
+        {
+          "title": "Can We Start Again",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 199000
+        },
+        {
+          "title": "I Once Was Blind",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 259000
+        },
+        {
+          "title": "Interlude",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 39000
+        },
+        {
+          "title": "Place in the Sun",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 165000
+        },
+        {
+          "title": "Her Lucky Pretty Eyes",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 202000
+        },
+        {
+          "title": "A Bridge Too Far",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 256000
+        }
+      ]
+    },
+    {
+      "mbid": "98f9266e-9666-3141-8e20-a26e9831ff31",
+      "releaseMbid": "bf5d87ba-fabd-4956-b94b-8fd415021330",
+      "title": "Give Blood",
+      "type": "ALBUM",
+      "releaseDate": "2001-10-31",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/98f9266e-9666-3141-8e20-a26e9831ff31/front-1200",
+      "tracks": [
+        {
+          "title": "Speechless",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 85064
+        },
+        {
+          "title": "Some Came Running",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 157509
+        },
+        {
+          "title": "Snakes Among Us",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 238856
+        },
+        {
+          "title": "Release the Hounds",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 159473
+        },
+        {
+          "title": "What Holds Us Down",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 77838
+        },
+        {
+          "title": "Ante Up",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 158059
+        },
+        {
+          "title": "Bang the Drum Slowly",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 138580
+        },
+        {
+          "title": "Sunflowers and Sunsets",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 197725
+        },
+        {
+          "title": "The Big Gun Down",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 164448
+        },
+        {
+          "title": "Ali V. Frazier I",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 165390
+        }
+      ]
+    },
+    {
+      "mbid": "341782f6-b4f7-3816-9604-4303ebab2605",
+      "releaseMbid": "bc6719cc-0ec7-4598-bbce-a70797f9ce5e",
+      "title": "The Note",
+      "type": "ALBUM",
+      "releaseDate": "2005-05-17",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/341782f6-b4f7-3816-9604-4303ebab2605/front-1200",
+      "tracks": [
+        {
+          "title": "Woulda, Coulda, Shoulda",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 168506
+        },
+        {
+          "title": "Pot Committed",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 208053
+        },
+        {
+          "title": "One for the Boys",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 126546
+        },
+        {
+          "title": "Hoods Up",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 121106
+        },
+        {
+          "title": "End With an Ellipsis",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 208586
+        },
+        {
+          "title": "My Therapy",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 144213
+        },
+        {
+          "title": "Don’t Go",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 156680
+        },
+        {
+          "title": "Wasted on the Young",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 221426
+        },
+        {
+          "title": "What Keeps Us Here",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 102000
+        },
+        {
+          "title": "Swan Song",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 227880
+        }
+      ]
+    },
+    {
+      "mbid": "89736df6-530a-47a8-b4b9-b625f7af880b",
+      "releaseMbid": "c457b6c2-2474-4ea6-a855-035e08c13761",
+      "title": "At Both Ends",
+      "type": "EP",
+      "releaseDate": "2009-10-06",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/89736df6-530a-47a8-b4b9-b625f7af880b/front-1200",
+      "tracks": [
+        {
+          "title": "Non-Negotiable",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 157000
+        },
+        {
+          "title": "Struck Down by Me",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 249000
+        },
+        {
+          "title": "These Eyes Are on the Exit",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 226000
+        },
+        {
+          "title": "Optical Portions",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 251000
+        },
+        {
+          "title": "Immaculate Deception",
+          "discNumber": 2,
+          "position": 1,
+          "durationMs": 138000
+        },
+        {
+          "title": "Anak Krakatau",
+          "discNumber": 2,
+          "position": 2,
+          "durationMs": 115000
+        },
+        {
+          "title": "Skin and Stone",
+          "discNumber": 2,
+          "position": 3,
+          "durationMs": 161000
+        },
+        {
+          "title": "Flow",
+          "discNumber": 2,
+          "position": 4,
+          "durationMs": 196000
+        }
+      ]
+    },
+    {
+      "mbid": "6879534c-435c-4682-9fb6-8796435d5233",
+      "releaseMbid": "a25a60a4-b472-4930-9326-eeaab4255590",
+      "title": "Don't Wait Up",
+      "type": "ALBUM",
+      "releaseDate": "2014-05-13",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/6879534c-435c-4682-9fb6-8796435d5233/front-1200",
+      "tracks": [
+        {
+          "title": "Non-Negotiable",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 155000
+        },
+        {
+          "title": "All the Way Through",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 195000
+        },
+        {
+          "title": "Calling Hours",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 299000
+        },
+        {
+          "title": "Park St.",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 139000
+        },
+        {
+          "title": "What Awaits Us Now",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 86000
+        },
+        {
+          "title": "Hard to Find",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 183000
+        },
+        {
+          "title": "Lost at Sea",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 137000
+        },
+        {
+          "title": "Post Hoc",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 148000
+        },
+        {
+          "title": "Wrong Planet",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 257000
+        },
+        {
+          "title": "Final Backward Glance",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 259000
+        }
+      ]
+    }
+  ],
+  "pending": []
+}

@@ -1,0 +1,501 @@
+{
+  "generatedAt": "2026-12-02T11:52:50.158Z",
+  "source": "MusicBrainz (dados principais em CC0)",
+  "artist": {
+    "mbid": "fb0f4520-2095-491b-b2f2-ade4c3f2e5fa",
+    "name": "Black Pantera",
+    "slug": "black-pantera",
+    "type": "BAND",
+    "country": "BR",
+    "city": null,
+    "formedYear": null,
+    "disbandedYear": null,
+    "bio": null,
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/artist/fb0f4520-2095-491b-b2f2-ade4c3f2e5fa"
+      }
+    ],
+    "genres": [
+      "hardcore",
+      "metal"
+    ]
+  },
+  "releases": [
+    {
+      "mbid": "1914101a-84b0-43f3-b806-8daaa8b97c2d",
+      "releaseMbid": "d4397a6c-19aa-4d10-9c25-16cdce8254bd",
+      "title": "Project Black Pantera",
+      "type": "ALBUM",
+      "releaseDate": "2015-11-12",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/1914101a-84b0-43f3-b806-8daaa8b97c2d/front-1200",
+      "tracks": [
+        {
+          "title": "Boto Pra Fuder",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 213066
+        },
+        {
+          "title": "Ratatatá",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 213344
+        },
+        {
+          "title": "Godzila",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 142243
+        },
+        {
+          "title": "Eu Sei",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 233386
+        },
+        {
+          "title": "Rede Social",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 198625
+        },
+        {
+          "title": "Abre a Roda e Senta o Pé",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 158293
+        },
+        {
+          "title": "Execução Na Av.38",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 194625
+        },
+        {
+          "title": "Manifestação",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 234985
+        },
+        {
+          "title": "Ressureição",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 278437
+        },
+        {
+          "title": "Escravos",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 315125
+        },
+        {
+          "title": "Manifestation",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 234985
+        },
+        {
+          "title": "Execução Na Av.38 vs. Be Free (Remix AfroPunk)",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 202305
+        }
+      ]
+    },
+    {
+      "mbid": "95cc8b71-d360-4897-a64e-860b75c4e9a6",
+      "releaseMbid": "f5d205ba-3ef9-4e1c-b272-4f89d7ad160f",
+      "title": "Agressão",
+      "type": "ALBUM",
+      "releaseDate": "2018-03-30",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/95cc8b71-d360-4897-a64e-860b75c4e9a6/front-1200",
+      "tracks": [
+        {
+          "title": "Prefácio",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 187904
+        },
+        {
+          "title": "Alvo na Mira",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 163584
+        },
+        {
+          "title": "Extra !",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 200114
+        },
+        {
+          "title": "Taca o Foda-se",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 203008
+        },
+        {
+          "title": "Poder para o Povo",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 179712
+        },
+        {
+          "title": "O Sexto Dia",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 212565
+        },
+        {
+          "title": "Onde os Fracos Não Tem Vez",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 208725
+        },
+        {
+          "title": "Seasons",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 208128
+        },
+        {
+          "title": "Baculejo",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 277162
+        },
+        {
+          "title": "O Último Homem em Pé",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 320597
+        },
+        {
+          "title": "Granada",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 158293
+        }
+      ]
+    },
+    {
+      "mbid": "eb062ae3-c388-4be3-bbab-e68f1e2b8d34",
+      "releaseMbid": "efc8e194-5cd1-4c60-8815-dd86846172ab",
+      "title": "Capítulo Negro",
+      "type": "EP",
+      "releaseDate": "2020-11-20",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/eb062ae3-c388-4be3-bbab-e68f1e2b8d34/front-1200",
+      "tracks": [
+        {
+          "title": "Identidade",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 233984
+        },
+        {
+          "title": "Todo Camburão Tem um Pouco de Navio Negreiro",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 207189
+        },
+        {
+          "title": "A Carne",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 261205
+        }
+      ]
+    },
+    {
+      "mbid": "5951a0bc-a90e-4399-bbd6-c36141d993c0",
+      "releaseMbid": "41d9d13a-c4a6-4750-bc35-05204fb2eade",
+      "title": "Ascensão",
+      "type": "ALBUM",
+      "releaseDate": "2022-03-11",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/5951a0bc-a90e-4399-bbd6-c36141d993c0/front-1200",
+      "tracks": [
+        {
+          "title": "Mosha",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 163540
+        },
+        {
+          "title": "Padrão É o Caralho",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 188903
+        },
+        {
+          "title": "Delírio Coletivo",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 187680
+        },
+        {
+          "title": "Fogo Nos Racistas",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 219108
+        },
+        {
+          "title": "Não Fode o Meu Rolê",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 173706
+        },
+        {
+          "title": "Revolução É o Caos",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 222041
+        },
+        {
+          "title": "Anti Vida",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 181721
+        },
+        {
+          "title": "Dia do Fogo",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 159327
+        },
+        {
+          "title": "Evilcred",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 214675
+        },
+        {
+          "title": "A Besta",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 195722
+        },
+        {
+          "title": "Eles Que Lutem",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 187370
+        },
+        {
+          "title": "Estandarte",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 235850
+        }
+      ]
+    },
+    {
+      "mbid": "64aef792-ded2-423e-a95a-6fcad9273e91",
+      "releaseMbid": "07b62288-8441-4357-b934-6d31ad17b599",
+      "title": "Griô",
+      "type": "EP",
+      "releaseDate": "2023-11-17",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/64aef792-ded2-423e-a95a-6fcad9273e91/front-1200",
+      "tracks": [
+        {
+          "title": "Dreadpool",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 178771
+        },
+        {
+          "title": "R.I.S.E.",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 120353
+        },
+        {
+          "title": "Burnout",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 153582
+        },
+        {
+          "title": "Shut Up n' Fuck Off",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 122558
+        },
+        {
+          "title": "Ukumkani",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 184245
+        }
+      ]
+    },
+    {
+      "mbid": "69e6029d-fbe4-4338-8435-aba61d705722",
+      "releaseMbid": "56f281fb-25d3-475c-aeaa-6e9b349a549f",
+      "title": "Perpétuo",
+      "type": "ALBUM",
+      "releaseDate": "2024-05-24",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/69e6029d-fbe4-4338-8435-aba61d705722/front-1200",
+      "tracks": [
+        {
+          "title": "PROVÉRBIOS",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 225065
+        },
+        {
+          "title": "PERPÉTUO",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 257284
+        },
+        {
+          "title": "BOOM!",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 156779
+        },
+        {
+          "title": "TRADUÇÃO",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 184057
+        },
+        {
+          "title": "FUDEU",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 154016
+        },
+        {
+          "title": "PROMISSÓRIA",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 208909
+        },
+        {
+          "title": "SEM ANISTIA",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 78963
+        },
+        {
+          "title": "MAHORAGA",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 207565
+        },
+        {
+          "title": "METE MARCHA",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 197767
+        },
+        {
+          "title": "A HORDA",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 207276
+        }
+      ]
+    },
+    {
+      "mbid": "c83de11a-b68b-4bc3-bc70-a928f5b87594",
+      "releaseMbid": "5e9b8c7a-4b78-4322-a667-c5acba8302eb",
+      "title": "Continental",
+      "type": "ALBUM",
+      "releaseDate": "2026-08-21",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/c83de11a-b68b-4bc3-bc70-a928f5b87594/front-1200",
+      "tracks": [
+        {
+          "title": "Continental",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 178520
+        },
+        {
+          "title": "Serotonina",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 187684
+        },
+        {
+          "title": "Hórus",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 170114
+        },
+        {
+          "title": "Quando Canto",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 240172
+        },
+        {
+          "title": "Velho Jeans Rasgado",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 234235
+        },
+        {
+          "title": "Negusa Nagast",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 230835
+        },
+        {
+          "title": "Start The Game",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 177244
+        },
+        {
+          "title": "Obsoleto",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 102335
+        },
+        {
+          "title": "W.P.P.",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 192123
+        },
+        {
+          "title": "Banzo",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 226481
+        },
+        {
+          "title": "Yasuke",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 186092
+        },
+        {
+          "title": "Sic Mundus",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 232006
+        },
+        {
+          "title": "Punhos Cerrados",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 203883
+        }
+      ]
+    }
+  ],
+  "pending": []
+}

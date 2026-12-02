@@ -1,0 +1,713 @@
+{
+  "generatedAt": "2026-12-02T12:10:04.346Z",
+  "source": "MusicBrainz (dados principais em CC0)",
+  "artist": {
+    "mbid": "681b5ab2-b7dd-4dff-85e9-1e84503ad36a",
+    "name": "Memphis May Fire",
+    "slug": "memphis-may-fire",
+    "type": "BAND",
+    "country": "US",
+    "city": "Denton",
+    "formedYear": 2006,
+    "disbandedYear": null,
+    "bio": null,
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/artist/681b5ab2-b7dd-4dff-85e9-1e84503ad36a"
+      }
+    ],
+    "genres": [
+      "metalcore"
+    ]
+  },
+  "releases": [
+    {
+      "mbid": "72ff6b35-3b71-317a-b31c-9472e64f4230",
+      "releaseMbid": "a8c11711-fed4-4141-89a1-c90a9385825b",
+      "title": "Memphis May Fire",
+      "type": "EP",
+      "releaseDate": "2007-12-04",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/72ff6b35-3b71-317a-b31c-9472e64f4230/front-1200",
+      "tracks": [
+        {
+          "title": "Cowbell's Makin' a Comeback",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 272000
+        },
+        {
+          "title": "Neutron Cameras vs. Smuggled Nuclear Bombs",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 221000
+        },
+        {
+          "title": "Therapy Caravan of the Fair Room",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 232000
+        },
+        {
+          "title": "History of Mercia",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 231000
+        },
+        {
+          "title": "Conjunctions, Conjunctions, Everybody Loves Them",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 178000
+        }
+      ]
+    },
+    {
+      "mbid": "162d44d6-a67a-44ec-8bdb-c1d7c4c6b6a9",
+      "releaseMbid": "c21a8a63-2a58-427e-b9eb-7e1e2f8a475d",
+      "title": "Sleepwalking",
+      "type": "ALBUM",
+      "releaseDate": "2009-07-21",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/162d44d6-a67a-44ec-8bdb-c1d7c4c6b6a9/front-1200",
+      "tracks": [
+        {
+          "title": "North Atlantic vs. North Carolina",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 223000
+        },
+        {
+          "title": "A Giant in a Giants World",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 194000
+        },
+        {
+          "title": "You’re Lucky It’s Not 1692",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 220000
+        },
+        {
+          "title": "Ghost in the Mirror",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 234000
+        },
+        {
+          "title": "Been There, Done That",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 209000
+        },
+        {
+          "title": "Quantity Is Their Quality",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 208000
+        },
+        {
+          "title": "Sleepwalking",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 227000
+        },
+        {
+          "title": "Destiny for the Willing",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 185000
+        },
+        {
+          "title": "The Face With No Name",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 190000
+        },
+        {
+          "title": "Speak Now I’m Listening",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 220000
+        }
+      ]
+    },
+    {
+      "mbid": "6525c0cf-92cf-42d4-8997-2b6849dd35d0",
+      "releaseMbid": "01cf675e-7091-439b-b355-bf24d76824b9",
+      "title": "Between the Lies",
+      "type": "EP",
+      "releaseDate": "2010-11-02",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/6525c0cf-92cf-42d4-8997-2b6849dd35d0/front-1200",
+      "tracks": [
+        {
+          "title": "Be Careful What You Wish For",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 220000
+        },
+        {
+          "title": "Action/Adventure",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 253000
+        },
+        {
+          "title": "Vaulted Ceilings",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 200000
+        },
+        {
+          "title": "Deuces Las Cruces",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 184000
+        },
+        {
+          "title": "Gingervitus",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 249000
+        }
+      ]
+    },
+    {
+      "mbid": "2a81a83d-7f0f-414b-9296-97857c1d3820",
+      "releaseMbid": "6092b1b4-90f3-4f68-9792-fedaae699d01",
+      "title": "The Hollow",
+      "type": "ALBUM",
+      "releaseDate": "2011-04-25",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/2a81a83d-7f0f-414b-9296-97857c1d3820/front-1200",
+      "tracks": [
+        {
+          "title": "The Sinner",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 242000
+        },
+        {
+          "title": "The Unfaithful",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 237000
+        },
+        {
+          "title": "The Victim",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 238000
+        },
+        {
+          "title": "The Abandoned",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 219000
+        },
+        {
+          "title": "The Deceived",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 245000
+        },
+        {
+          "title": "The Commanded",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 211000
+        },
+        {
+          "title": "The Burden (interlude)",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 197000
+        },
+        {
+          "title": "The Haunted",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 222000
+        },
+        {
+          "title": "The Reality",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 287000
+        },
+        {
+          "title": "The Redeemed",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 391000
+        }
+      ]
+    },
+    {
+      "mbid": "7511bba7-2a9d-4468-8753-a57536cd56bc",
+      "releaseMbid": "7231fc60-0198-4931-8bfc-bb06ce6cdf96",
+      "title": "Challenger",
+      "type": "ALBUM",
+      "releaseDate": "2012-06-26",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/7511bba7-2a9d-4468-8753-a57536cd56bc/front-1200",
+      "tracks": [
+        {
+          "title": "Without Walls",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 101000
+        },
+        {
+          "title": "Alive in the Lights",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 251000
+        },
+        {
+          "title": "Prove Me Right",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 249000
+        },
+        {
+          "title": "Red in Tooth & Claw",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 254000
+        },
+        {
+          "title": "Vices",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 248000
+        },
+        {
+          "title": "Legacy",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 244000
+        },
+        {
+          "title": "Miles Away",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 252000
+        },
+        {
+          "title": "Jezebel",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 261000
+        },
+        {
+          "title": "Losing Sight",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 221000
+        },
+        {
+          "title": "Generation: Hate",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 267000
+        },
+        {
+          "title": "Vessels",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 166000
+        }
+      ]
+    },
+    {
+      "mbid": "d649fbeb-56a2-4f79-b91e-061e7e9ae384",
+      "releaseMbid": "b09401c2-adf9-473a-a9d6-d0f030086d65",
+      "title": "Unconditional",
+      "type": "ALBUM",
+      "releaseDate": "2014-03-25",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/d649fbeb-56a2-4f79-b91e-061e7e9ae384/front-1200",
+      "tracks": [
+        {
+          "title": "No Ordinary Love",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 236000
+        },
+        {
+          "title": "Beneath the Skin",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 252000
+        },
+        {
+          "title": "Sleepless Nights",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 221000
+        },
+        {
+          "title": "The Answer",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 250000
+        },
+        {
+          "title": "Possibilities",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 262000
+        },
+        {
+          "title": "Speechless",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 204000
+        },
+        {
+          "title": "The Rose",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 224000
+        },
+        {
+          "title": "Not Enough",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 244000
+        },
+        {
+          "title": "Need to Be",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 218000
+        },
+        {
+          "title": "Pharisees",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 233000
+        },
+        {
+          "title": "Divinity",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 262000
+        }
+      ]
+    },
+    {
+      "mbid": "13287d40-2948-4baf-a18e-8f0e25a2b0c1",
+      "releaseMbid": "3e31cb4e-c0bd-44ac-9933-8176bc0407a0",
+      "title": "This Light I Hold",
+      "type": "ALBUM",
+      "releaseDate": "2016-10-28",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/13287d40-2948-4baf-a18e-8f0e25a2b0c1/front-1200",
+      "tracks": [
+        {
+          "title": "Out of It",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 254000
+        },
+        {
+          "title": "Carry On",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 204000
+        },
+        {
+          "title": "Wanting More",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 228000
+        },
+        {
+          "title": "Sever the Ties",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 214000
+        },
+        {
+          "title": "The Enemy",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 231000
+        },
+        {
+          "title": "This Light I Hold",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 248000
+        },
+        {
+          "title": "That’s Just Life",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 217000
+        },
+        {
+          "title": "Letting Go",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 211000
+        },
+        {
+          "title": "The Antidote",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 215000
+        },
+        {
+          "title": "Better Things",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 238000
+        },
+        {
+          "title": "Not Over Yet",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 230000
+        },
+        {
+          "title": "Unashamed",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 209000
+        },
+        {
+          "title": "Live It Well",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 237000
+        }
+      ]
+    },
+    {
+      "mbid": "e2d71ee8-b7bc-4307-a0de-a28836023470",
+      "releaseMbid": "53629238-bee1-491f-b566-c7f4672996c3",
+      "title": "Broken",
+      "type": "ALBUM",
+      "releaseDate": "2018-11-16",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/e2d71ee8-b7bc-4307-a0de-a28836023470/front-1200",
+      "tracks": [
+        {
+          "title": "The Old Me",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 190000
+        },
+        {
+          "title": "Watch Out",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 164000
+        },
+        {
+          "title": "Sell My Soul",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 204000
+        },
+        {
+          "title": "Who I Am",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 177000
+        },
+        {
+          "title": "Heavy Is the Weight",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 208000
+        },
+        {
+          "title": "Over It",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 157000
+        },
+        {
+          "title": "Fool",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 192000
+        },
+        {
+          "title": "Mark My Words",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 161000
+        },
+        {
+          "title": "You & Me",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 255000
+        },
+        {
+          "title": "Live Another Day",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 191000
+        }
+      ]
+    },
+    {
+      "mbid": "de38f1a6-6639-43bf-8d7a-250506204573",
+      "releaseMbid": "014d93bb-c522-4e95-ae0f-707fbc36d2b1",
+      "title": "Remade in Misery",
+      "type": "ALBUM",
+      "releaseDate": "2022-06-03",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/de38f1a6-6639-43bf-8d7a-250506204573/front-1200",
+      "tracks": [
+        {
+          "title": "Blood & Water",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 230000
+        },
+        {
+          "title": "Bleed Me Dry",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 202000
+        },
+        {
+          "title": "Somebody",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 200000
+        },
+        {
+          "title": "Death Inside",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 186000
+        },
+        {
+          "title": "The American Dream",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 210000
+        },
+        {
+          "title": "Your Turn",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 201000
+        },
+        {
+          "title": "Make Believe",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 229000
+        },
+        {
+          "title": "Misery",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 192000
+        },
+        {
+          "title": "Left for Dead",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 185000
+        },
+        {
+          "title": "Only Human",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 182000
+        },
+        {
+          "title": "The Fight Within",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 234000
+        }
+      ]
+    },
+    {
+      "mbid": "e907550a-c79b-45f6-a4dc-48dc84f020c8",
+      "releaseMbid": "668ef47d-4eca-437f-9d89-ec9047962b92",
+      "title": "Shapeshifter",
+      "type": "ALBUM",
+      "releaseDate": "2025-03-25",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/e907550a-c79b-45f6-a4dc-48dc84f020c8/front-1200",
+      "tracks": [
+        {
+          "title": "Chaotic",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 172013
+        },
+        {
+          "title": "Infection",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 168200
+        },
+        {
+          "title": "Overdose",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 187946
+        },
+        {
+          "title": "Paralyzed",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 196386
+        },
+        {
+          "title": "Hell Is Empty",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 178520
+        },
+        {
+          "title": "Necessary Evil",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 177053
+        },
+        {
+          "title": "The Other Side",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 226826
+        },
+        {
+          "title": "Shapeshifter",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 188040
+        },
+        {
+          "title": "Versus",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 99626
+        },
+        {
+          "title": "Love Is War",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 220720
+        }
+      ]
+    }
+  ],
+  "pending": []
+}

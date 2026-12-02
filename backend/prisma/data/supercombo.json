@@ -1,0 +1,734 @@
+{
+  "generatedAt": "2026-12-02T11:54:44.714Z",
+  "source": "MusicBrainz (dados principais em CC0)",
+  "artist": {
+    "mbid": "d08fb778-e4d5-41ba-85ab-9c458c9bd152",
+    "name": "Supercombo",
+    "slug": "supercombo",
+    "type": "BAND",
+    "country": "BR",
+    "city": "Vitória",
+    "formedYear": null,
+    "disbandedYear": null,
+    "bio": null,
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/artist/d08fb778-e4d5-41ba-85ab-9c458c9bd152"
+      }
+    ],
+    "genres": [
+      "indie-rock",
+      "alternative-rock",
+      "rock-nacional"
+    ]
+  },
+  "releases": [
+    {
+      "mbid": "4c2ad925-08fb-4a9d-9a78-1bf11ec277ba",
+      "releaseMbid": "f7a5e88e-62ae-4603-9a64-7677dbf25aae",
+      "title": "Festa?",
+      "type": "ALBUM",
+      "releaseDate": "2007-12-01",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/4c2ad925-08fb-4a9d-9a78-1bf11ec277ba/front-1200",
+      "tracks": [
+        {
+          "title": "À Deriva",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 225040
+        },
+        {
+          "title": "Berço",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 262827
+        },
+        {
+          "title": "Mal-dito",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 191267
+        },
+        {
+          "title": "Calculista",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 253867
+        },
+        {
+          "title": "Distraído",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 191160
+        },
+        {
+          "title": "Dois na Estrada",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 234813
+        },
+        {
+          "title": "Sem Sal",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 260080
+        },
+        {
+          "title": "Refrões",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 342120
+        },
+        {
+          "title": "Nós Somos Reais",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 203253
+        },
+        {
+          "title": "Vou Assombrar Seus Amigos e Parentes",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 220547
+        },
+        {
+          "title": "Eu Prefiro Assim",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 254067
+        },
+        {
+          "title": "Eu Poderia",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 320293
+        },
+        {
+          "title": "Wallace",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 262120
+        },
+        {
+          "title": "Senso",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 187453
+        }
+      ]
+    },
+    {
+      "mbid": "dfde8446-5012-4c3a-a39b-8d68d17f50c3",
+      "releaseMbid": "06640ea4-3692-4691-943f-ffd29177d14a",
+      "title": "Sal Grosso",
+      "type": "ALBUM",
+      "releaseDate": "2008-03-31",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/dfde8446-5012-4c3a-a39b-8d68d17f50c3/front-1200",
+      "tracks": [
+        {
+          "title": "Desabafo",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 88764
+        },
+        {
+          "title": "Se Eu Quiser",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 203180
+        },
+        {
+          "title": "Chuva de Granito",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 211749
+        },
+        {
+          "title": "Não Dá Certo",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 212611
+        },
+        {
+          "title": "Mulher da Vida",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 223295
+        },
+        {
+          "title": "Saco Cheio",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 215432
+        },
+        {
+          "title": "Como São as Coisas",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 233874
+        },
+        {
+          "title": "Faz Parte",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 217809
+        },
+        {
+          "title": "Por Essa Eu Não Esperava",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 239543
+        },
+        {
+          "title": "Anestesia",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 215536
+        },
+        {
+          "title": "Vê Se Não Morre",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 232803
+        },
+        {
+          "title": "Oculto",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 199993
+        }
+      ]
+    },
+    {
+      "mbid": "3618cd17-57da-4a39-a2be-74ad1031e677",
+      "releaseMbid": "788b035c-5585-45fa-a7ef-5034fbf63831",
+      "title": "Supercombo",
+      "type": "EP",
+      "releaseDate": "2010",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/3618cd17-57da-4a39-a2be-74ad1031e677/front-1200",
+      "tracks": [
+        {
+          "title": "Farol",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 259000
+        },
+        {
+          "title": "Café Amargo",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 234000
+        },
+        {
+          "title": "Saudade",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 278000
+        },
+        {
+          "title": "Gravidade",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 321000
+        },
+        {
+          "title": "Cebolas",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 217000
+        },
+        {
+          "title": "Labirintite",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 212000
+        },
+        {
+          "title": "Sorte e Azar",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 220000
+        }
+      ]
+    },
+    {
+      "mbid": "dbd15402-28d4-4287-9bfa-bd0c29f2af8e",
+      "releaseMbid": "76dd8d0f-f8ed-4d66-85fe-c30031cc209d",
+      "title": "Amianto",
+      "type": "ALBUM",
+      "releaseDate": "2014-01-29",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/dbd15402-28d4-4287-9bfa-bd0c29f2af8e/front-1200",
+      "tracks": [
+        {
+          "title": "Matagal",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 129000
+        },
+        {
+          "title": "Campo de Força",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 219000
+        },
+        {
+          "title": "Piloto Automático",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 197000
+        },
+        {
+          "title": "Menino",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 161000
+        },
+        {
+          "title": "Sol da Manhã",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 252000
+        },
+        {
+          "title": "O Peso da Cruz",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 225000
+        },
+        {
+          "title": "Ela",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 204000
+        },
+        {
+          "title": "Fundo do Mar",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 204000
+        },
+        {
+          "title": "Soldadinho",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 232000
+        },
+        {
+          "title": "Memorial",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 251000
+        },
+        {
+          "title": "Autonomia",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 200000
+        },
+        {
+          "title": "Amianto",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 258000
+        }
+      ]
+    },
+    {
+      "mbid": "e21263f4-e428-4aab-8aba-928a255e85c4",
+      "releaseMbid": "36b7593a-28d5-479e-867b-a49060ec3add",
+      "title": "Rogério",
+      "type": "ALBUM",
+      "releaseDate": "2016-07-22",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/e21263f4-e428-4aab-8aba-928a255e85c4/front-1200",
+      "tracks": [
+        {
+          "title": "Magaiver",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 204360
+        },
+        {
+          "title": "A Piscina e o Karma",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 222920
+        },
+        {
+          "title": "Bonsai",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 235040
+        },
+        {
+          "title": "Grão de Areia",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 231947
+        },
+        {
+          "title": "Monstros",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 245507
+        },
+        {
+          "title": "Embrulho",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 202147
+        },
+        {
+          "title": "Morar",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 219520
+        },
+        {
+          "title": "Bomba Relógio",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 214173
+        },
+        {
+          "title": "Jovem",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 200987
+        },
+        {
+          "title": "Eutanásia",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 193880
+        },
+        {
+          "title": "Rogério",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 215053
+        },
+        {
+          "title": "Lentes",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 197439
+        }
+      ]
+    },
+    {
+      "mbid": "75e604e6-221b-4202-a9d7-728858f28b3e",
+      "releaseMbid": "fd667162-69e8-431a-bf2e-b4c046a92e70",
+      "title": "Adeus, Aurora",
+      "type": "ALBUM",
+      "releaseDate": "2019-03-29",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/75e604e6-221b-4202-a9d7-728858f28b3e/front-1200",
+      "tracks": [
+        {
+          "title": "Guarda-Chuva",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 166000
+        },
+        {
+          "title": "O Guerreiro e a Selva",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 201000
+        },
+        {
+          "title": "Maremotos",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 188000
+        },
+        {
+          "title": "Menina Largata",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 227000
+        },
+        {
+          "title": "Robozin",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 188000
+        },
+        {
+          "title": "2 e 1",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 201000
+        },
+        {
+          "title": "Meu Colorista",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 233000
+        },
+        {
+          "title": "Parafuso a Menos",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 163000
+        },
+        {
+          "title": "Cela",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 208000
+        },
+        {
+          "title": "Xepa das Estrelas",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 192000
+        }
+      ]
+    },
+    {
+      "mbid": "e710cf56-d267-4774-b15a-0f76d182918a",
+      "releaseMbid": "be8f1bd9-56c0-4a62-9e2a-25376e4a8a75",
+      "title": "Supercombo",
+      "type": "EP",
+      "releaseDate": "2021-08-06",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/e710cf56-d267-4774-b15a-0f76d182918a/front-1200",
+      "tracks": [
+        {
+          "title": "Farol",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 261000
+        },
+        {
+          "title": "Saudade",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 273000
+        },
+        {
+          "title": "Gravidade",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 258000
+        },
+        {
+          "title": "Cebolas",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 208000
+        },
+        {
+          "title": "Café Amargo",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 231000
+        },
+        {
+          "title": "Labirintite",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 212000
+        },
+        {
+          "title": "Sorte e Azar",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 220000
+        }
+      ]
+    },
+    {
+      "mbid": "32bb2f60-686e-40c9-bec4-31232a545d3d",
+      "releaseMbid": "fcd41388-5b25-4d9b-afbb-886cdf757eb6",
+      "title": "Remédios",
+      "type": "ALBUM",
+      "releaseDate": "2023-05-12",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/32bb2f60-686e-40c9-bec4-31232a545d3d/front-1200",
+      "tracks": [
+        {
+          "title": "Aos Poucos",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 217000
+        },
+        {
+          "title": "Remédios",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 151000
+        },
+        {
+          "title": "Tarde Demais",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 228000
+        },
+        {
+          "title": "Ímã",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 189000
+        },
+        {
+          "title": "Intervenção",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 213000
+        },
+        {
+          "title": "O Pneu e a Lombada",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 216000
+        },
+        {
+          "title": "Fim do Mundo",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 233000
+        },
+        {
+          "title": "A Baleia e o Lambari",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 180000
+        },
+        {
+          "title": "À Primeira Vista",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 171000
+        },
+        {
+          "title": "Estrela do Mar",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 202000
+        },
+        {
+          "title": "Cassino",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 218000
+        },
+        {
+          "title": "Esqueletos na Areia",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 200000
+        }
+      ]
+    },
+    {
+      "mbid": "27425c17-0e30-4900-b840-0da8fe14ea7f",
+      "releaseMbid": "1ce3b8bd-1b9b-45d5-bbfc-9c8464f02bbe",
+      "title": "Caranguejo",
+      "type": "ALBUM",
+      "releaseDate": "2026-04-10",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/27425c17-0e30-4900-b840-0da8fe14ea7f/front-1200",
+      "tracks": [
+        {
+          "title": "A Transmissão",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 162000
+        },
+        {
+          "title": "Piseiro Black Sabbath",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 196000
+        },
+        {
+          "title": "Hoje Eu Tô Zen",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 126000
+        },
+        {
+          "title": "Alento",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 167000
+        },
+        {
+          "title": "Testa",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 189000
+        },
+        {
+          "title": "Nossas Pitangas",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 199000
+        },
+        {
+          "title": "O Alfaiate",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 194000
+        },
+        {
+          "title": "Combustão",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 64000
+        },
+        {
+          "title": "Deixa a Maré Te Levar",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 218000
+        },
+        {
+          "title": "Peixe",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 229000
+        },
+        {
+          "title": "Deixar Pra Lá",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 183000
+        },
+        {
+          "title": "Redes Antissociais",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 199000
+        },
+        {
+          "title": "Nó",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 209000
+        },
+        {
+          "title": "Como se Fosse Ontem",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 209000
+        },
+        {
+          "title": "Explosão",
+          "discNumber": 1,
+          "position": 15,
+          "durationMs": 231000
+        }
+      ]
+    }
+  ],
+  "pending": []
+}

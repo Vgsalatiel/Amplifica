@@ -1,0 +1,570 @@
+{
+  "generatedAt": "2026-12-02T12:07:27.380Z",
+  "source": "MusicBrainz (dados principais em CC0)",
+  "artist": {
+    "mbid": "bc1c8f3f-6f36-4086-a470-87ed813dd429",
+    "name": "Alexisonfire",
+    "slug": "alexisonfire",
+    "type": "BAND",
+    "country": "CA",
+    "city": "St. Catharines",
+    "formedYear": 2001,
+    "disbandedYear": null,
+    "bio": null,
+    "sources": [
+      {
+        "name": "MusicBrainz",
+        "url": "https://musicbrainz.org/artist/bc1c8f3f-6f36-4086-a470-87ed813dd429"
+      }
+    ],
+    "genres": [
+      "post-hardcore"
+    ]
+  },
+  "releases": [
+    {
+      "mbid": "9b436264-ebcc-3287-86e9-1d9a119a8306",
+      "releaseMbid": "40b5e00f-0ea3-3baa-bdce-2b1317688b60",
+      "title": "Alexisonfire",
+      "type": "ALBUM",
+      "releaseDate": "2002-10-31",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/9b436264-ebcc-3287-86e9-1d9a119a8306/front-1200",
+      "tracks": [
+        {
+          "title": ".44 Caliber Love Letter",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 272040
+        },
+        {
+          "title": "Counterparts and Number Them",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 138813
+        },
+        {
+          "title": "Adelleda",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 347253
+        },
+        {
+          "title": "A Dagger Through the Heart of St. Angeles",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 252026
+        },
+        {
+          "title": "Polaroids of Polar Bears",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 308240
+        },
+        {
+          "title": "Waterwings (And Other Pool Side Fashion Faux Pas)",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 161320
+        },
+        {
+          "title": "Where No One Knows",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 192786
+        },
+        {
+          "title": "The Kennedy Curse",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 218600
+        },
+        {
+          "title": "Jubella",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 149613
+        },
+        {
+          "title": "Little Girls Pointing and Laughing",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 294666
+        },
+        {
+          "title": "Pulmonary Archery",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 204306
+        }
+      ]
+    },
+    {
+      "mbid": "beb28199-6b26-356b-80ba-060e455a8f80",
+      "releaseMbid": "f92505ed-a590-4307-a1a5-4a6b4fa5c632",
+      "title": "“Watch Out!”",
+      "type": "ALBUM",
+      "releaseDate": "2004-06-29",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/beb28199-6b26-356b-80ba-060e455a8f80/front-1200",
+      "tracks": [
+        {
+          "title": "Accidents",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 249066
+        },
+        {
+          "title": "Control",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 223853
+        },
+        {
+          "title": "It Was Fear of Myself That Made Me Odd",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 234480
+        },
+        {
+          "title": "Side Walk When She Walks",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 262093
+        },
+        {
+          "title": "“Hey, It’s Your Funeral Mama”",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 209000
+        },
+        {
+          "title": "No Transitory",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 250000
+        },
+        {
+          "title": "Sharks and Danger",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 278520
+        },
+        {
+          "title": "That Girl Possessed",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 206173
+        },
+        {
+          "title": "White Devil",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 214786
+        },
+        {
+          "title": "Get Fighted",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 185280
+        },
+        {
+          "title": "Happiness by the Kilowatt",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 311973
+        }
+      ]
+    },
+    {
+      "mbid": "ba3405b4-b0a1-3fea-a0e6-522f72bbb33d",
+      "releaseMbid": "46dca047-bd75-490b-a1d2-5727dd6059f5",
+      "title": "Crisis",
+      "type": "ALBUM",
+      "releaseDate": "2006-01-22",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/ba3405b4-b0a1-3fea-a0e6-522f72bbb33d/front-1200",
+      "tracks": [
+        {
+          "title": "Drunks, Lovers, Sinners and Saints",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 229000
+        },
+        {
+          "title": "This Could Be Anywhere in the World",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 243853
+        },
+        {
+          "title": "Mailbox Arson",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 212120
+        },
+        {
+          "title": "Boiled Frogs",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 237826
+        },
+        {
+          "title": "We Are the Sound",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 220440
+        },
+        {
+          "title": "You Burn First",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 160520
+        },
+        {
+          "title": "We Are the End",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 226600
+        },
+        {
+          "title": "Crisis",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 211786
+        },
+        {
+          "title": "Keep It on Wax",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 229373
+        },
+        {
+          "title": "To a Friend",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 196293
+        },
+        {
+          "title": "Rough Hands",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 331000
+        }
+      ]
+    },
+    {
+      "mbid": "99e4fa30-efe5-40c2-8fe6-f45177b3800a",
+      "releaseMbid": "5a1884b0-8dc4-43a1-a869-4a20bc3330bb",
+      "title": "Boiled Frogs",
+      "type": "EP",
+      "releaseDate": "2007-02-26",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/99e4fa30-efe5-40c2-8fe6-f45177b3800a/front-1200",
+      "tracks": [
+        {
+          "title": "Boiled Frogs",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": null
+        },
+        {
+          "title": "This Could Be Anywhere in the World",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": null
+        },
+        {
+          "title": "Rough Hands",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": null
+        },
+        {
+          "title": "Crisis",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": null
+        }
+      ]
+    },
+    {
+      "mbid": "e58ba6c6-7e54-461f-aa61-403f60c1b188",
+      "releaseMbid": "7a85f1ea-d07f-44d7-bdbf-f764eab827f9",
+      "title": "Old Crows / Young Cardinals",
+      "type": "ALBUM",
+      "releaseDate": "2009-06-15",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/e58ba6c6-7e54-461f-aa61-403f60c1b188/front-1200",
+      "tracks": [
+        {
+          "title": "Old Crows",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 257106
+        },
+        {
+          "title": "Young Cardinals",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 217826
+        },
+        {
+          "title": "Sons of Privilege",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 201373
+        },
+        {
+          "title": "Born and Raised",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 240960
+        },
+        {
+          "title": "No Rest",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 217040
+        },
+        {
+          "title": "The Northern",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 268000
+        },
+        {
+          "title": "Midnight Regulations",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 251120
+        },
+        {
+          "title": "Emerald Street",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 195826
+        },
+        {
+          "title": "Heading for the Sun",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 225400
+        },
+        {
+          "title": "Accept Crime",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 193986
+        },
+        {
+          "title": "Burial",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 258453
+        },
+        {
+          "title": "Two Sisters",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 87000
+        },
+        {
+          "title": "Wayfarer Youth",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 222000
+        }
+      ]
+    },
+    {
+      "mbid": "1e958470-908c-4b20-b935-02bc8044dd36",
+      "releaseMbid": "771d467c-eb20-4c7d-a470-289beedab813",
+      "title": "Dogs Blood",
+      "type": "EP",
+      "releaseDate": "2010-11-02",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/1e958470-908c-4b20-b935-02bc8044dd36/front-1200",
+      "tracks": [
+        {
+          "title": "Dogs Blood",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 358000
+        },
+        {
+          "title": "Grey",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 317000
+        },
+        {
+          "title": "Black as Jet",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 229000
+        },
+        {
+          "title": "Vex",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 361000
+        }
+      ]
+    },
+    {
+      "mbid": "689e857b-e4a2-43b1-a1a2-131a9b1569b0",
+      "releaseMbid": "c00270f0-f0cb-4786-8b43-16a8634dfc4c",
+      "title": "Death Letter",
+      "type": "EP",
+      "releaseDate": "2012-12-04",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/689e857b-e4a2-43b1-a1a2-131a9b1569b0/front-1200",
+      "tracks": [
+        {
+          "title": "Born and Raised",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 293000
+        },
+        {
+          "title": "Midnight Regulations",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 339000
+        },
+        {
+          "title": "You Burn First",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 183000
+        },
+        {
+          "title": "Accept Crime",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 229000
+        },
+        {
+          "title": "Burial",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 215000
+        },
+        {
+          "title": "Happiness by the Kilowatt",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 304000
+        }
+      ]
+    },
+    {
+      "mbid": "55327a96-f04e-41d0-989a-f6f566cff8ab",
+      "releaseMbid": "6e597e31-5bb2-4168-be35-3d3fb7ead17f",
+      "title": "Otherness",
+      "type": "ALBUM",
+      "releaseDate": "2022-06-24",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/55327a96-f04e-41d0-989a-f6f566cff8ab/front-1200",
+      "tracks": [
+        {
+          "title": "Committed to the Con",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 241000
+        },
+        {
+          "title": "Sweet Dreams of Otherness",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 284093
+        },
+        {
+          "title": "Sans Soleil",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 304000
+        },
+        {
+          "title": "Conditional Love",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 173000
+        },
+        {
+          "title": "Blue Spade",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 331000
+        },
+        {
+          "title": "Dark Night of the Soul",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 362000
+        },
+        {
+          "title": "Mistaken Information",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 288000
+        },
+        {
+          "title": "Survivor’s Guilt",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 292000
+        },
+        {
+          "title": "Reverse the Curse",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 234000
+        },
+        {
+          "title": "World Stops Turning",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 496000
+        }
+      ]
+    },
+    {
+      "mbid": "011de3d5-82ff-4b4c-b107-f9fb5f05b26a",
+      "releaseMbid": "74f9a7db-1c6c-42e0-86bc-1c8b80fcc84e",
+      "title": "Copies of Old Masters Vol. 1",
+      "type": "EP",
+      "releaseDate": "2025-11-07",
+      "description": null,
+      "coverUrl": "https://coverartarchive.org/release-group/011de3d5-82ff-4b4c-b107-f9fb5f05b26a/front-1200",
+      "tracks": [
+        {
+          "title": "Neighbourhood Villain",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 272070
+        },
+        {
+          "title": "Cuz",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 175742
+        },
+        {
+          "title": "Fully Completely",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 228835
+        },
+        {
+          "title": "Misogyny",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 188769
+        }
+      ]
+    }
+  ],
+  "pending": []
+}
