@@ -1586,6 +1586,13 @@
       "channelName": "Esprit D'Air",
       "artist": "esprit-d-air",
       "catalog": true
+    },
+    {
+      "youtubeId": "RelOz1IJQU8",
+      "title": "Avante - Quem é Quem (Clipe Oficial)",
+      "channelName": "Avante Oficial",
+      "artist": "avante",
+      "catalog": true
     }
   ]
 }

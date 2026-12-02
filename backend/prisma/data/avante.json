@@ -1,0 +1,241 @@
+{
+  "generatedAt": "2026-12-02T00:00:00.000Z",
+  "source": "YouTube Music (página pública da banda)",
+  "artist": {
+    "mbid": null,
+    "name": "Avante!",
+    "slug": "avante",
+    "type": "BAND",
+    "country": "BR",
+    "city": null,
+    "formedYear": null,
+    "disbandedYear": null,
+    "bio": null,
+    "sources": [
+      {
+        "name": "YouTube Music",
+        "url": "https://music.youtube.com/channel/UCzeuz5CscjPBL0haPYDIeUw"
+      }
+    ],
+    "genres": [
+      "punk-rock",
+      "rock-nacional"
+    ]
+  },
+  "releases": [
+    {
+      "mbid": null,
+      "releaseMbid": null,
+      "title": "Avante!",
+      "type": "ALBUM",
+      "releaseDate": "2012",
+      "description": null,
+      "coverUrl": null,
+      "tracks": [
+        {
+          "title": "Cruz de Mogno",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 188000
+        },
+        {
+          "title": "Workaholic",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 180000
+        },
+        {
+          "title": "Empreenda-Se",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 266000
+        },
+        {
+          "title": "Nova Civilização",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 178000
+        },
+        {
+          "title": "Cidadão",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 164000
+        },
+        {
+          "title": "Avante!",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 184000
+        },
+        {
+          "title": "Além da Névoa",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 155000
+        },
+        {
+          "title": "Das Kapital",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 131000
+        },
+        {
+          "title": "Maestra",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 220000
+        },
+        {
+          "title": "América Latina Vermelha",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 244000
+        },
+        {
+          "title": "Itinerário",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": 179000
+        },
+        {
+          "title": "ABC das Fábricas",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": 153000
+        },
+        {
+          "title": "A Derrota",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": 261000
+        },
+        {
+          "title": "La Fuerza",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": 210000
+        }
+      ]
+    },
+    {
+      "mbid": null,
+      "releaseMbid": null,
+      "title": "Avante",
+      "type": "EP",
+      "releaseDate": "2017",
+      "description": null,
+      "coverUrl": null,
+      "tracks": [
+        {
+          "title": "Histórias Que Escrevi pra Mim",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 196000
+        },
+        {
+          "title": "Quem É Quem",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 195000
+        },
+        {
+          "title": "Parte de Mim",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 283000
+        },
+        {
+          "title": "Saudade",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 178000
+        },
+        {
+          "title": "Mundo de Mentiras",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 222000
+        },
+        {
+          "title": "Quem Vai Lutar por Nós?",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 261000
+        }
+      ]
+    },
+    {
+      "mbid": null,
+      "releaseMbid": null,
+      "title": "2000 e Hoje",
+      "type": "ALBUM",
+      "releaseDate": "2019",
+      "description": null,
+      "coverUrl": null,
+      "tracks": [
+        {
+          "title": "Dois Mil e Hoje (part. Claudio Cox)",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": 119000
+        },
+        {
+          "title": "Modus Operandi",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": 186000
+        },
+        {
+          "title": "Currículo",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": 121000
+        },
+        {
+          "title": "Canção do Imigrante",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 213000
+        },
+        {
+          "title": "43'",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": 43000
+        },
+        {
+          "title": "Retrovisor",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": 200000
+        },
+        {
+          "title": "Metástase",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": 178000
+        },
+        {
+          "title": "Arin Mirkan (part. Nathalia Andrade e Letícia Guirelli)",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": 202000
+        },
+        {
+          "title": "Ain't Got No (versão AVANTE!)",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": 140000
+        },
+        {
+          "title": "Fleumático",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": 152000
+        }
+      ]
+    }
+  ],
+  "pending": []
+}
