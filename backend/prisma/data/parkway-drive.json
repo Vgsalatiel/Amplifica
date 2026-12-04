@@ -767,6 +767,137 @@
           "durationMs": 309000
         }
       ]
+    },
+    {
+      "mbid": "7dcd8b84-ed50-4639-80a4-702c409b1eda",
+      "releaseMbid": "42ad9bad-8943-4926-9f09-ec75e08ef55c",
+      "title": "HOME (Live at the Sydney Opera House)",
+      "type": "LIVE",
+      "releaseDate": "2026-12-04",
+      "description": null,
+      "coverUrl": null,
+      "tracks": [
+        {
+          "title": "Welcome to Country (Live at the Sydney Opera House)",
+          "discNumber": 1,
+          "position": 1,
+          "durationMs": null
+        },
+        {
+          "title": "Home Is for the Heartless (Live at the Sydney Opera House)",
+          "discNumber": 1,
+          "position": 2,
+          "durationMs": null
+        },
+        {
+          "title": "Glitch (Live at the Sydney Opera House)",
+          "discNumber": 1,
+          "position": 3,
+          "durationMs": null
+        },
+        {
+          "title": "Prey (Live at the Sydney Opera House)",
+          "discNumber": 1,
+          "position": 4,
+          "durationMs": 372000
+        },
+        {
+          "title": "Carrion (Live at the Sydney Opera House)",
+          "discNumber": 1,
+          "position": 5,
+          "durationMs": null
+        },
+        {
+          "title": "Soul Bleach (Live at the Sydney Opera House)",
+          "discNumber": 1,
+          "position": 6,
+          "durationMs": null
+        },
+        {
+          "title": "Horizons (Live at the Sydney Opera House)",
+          "discNumber": 1,
+          "position": 7,
+          "durationMs": null
+        },
+        {
+          "title": "Shadow Boxing (Live at the Sydney Opera House)",
+          "discNumber": 1,
+          "position": 8,
+          "durationMs": null
+        },
+        {
+          "title": "Chronos (Live at the Sydney Opera House)",
+          "discNumber": 1,
+          "position": 9,
+          "durationMs": null
+        },
+        {
+          "title": "The Colour of Leaving (Live at the Sydney Opera House)",
+          "discNumber": 1,
+          "position": 10,
+          "durationMs": null
+        },
+        {
+          "title": "The Greatest Fear (Live at the Sydney Opera House)",
+          "discNumber": 1,
+          "position": 11,
+          "durationMs": null
+        },
+        {
+          "title": "Cemetery Bloom (Live at the Sydney Opera House)",
+          "discNumber": 1,
+          "position": 12,
+          "durationMs": null
+        },
+        {
+          "title": "The Void (Live at the Sydney Opera House)",
+          "discNumber": 1,
+          "position": 13,
+          "durationMs": null
+        },
+        {
+          "title": "Drums of War (Live at the Sydney Opera House)",
+          "discNumber": 1,
+          "position": 14,
+          "durationMs": null
+        },
+        {
+          "title": "Dark Days (Live at the Sydney Opera House)",
+          "discNumber": 1,
+          "position": 15,
+          "durationMs": null
+        },
+        {
+          "title": "Darker Still (Live at the Sydney Opera House)",
+          "discNumber": 1,
+          "position": 16,
+          "durationMs": null
+        },
+        {
+          "title": "Crushed (Live at the Sydney Opera House)",
+          "discNumber": 1,
+          "position": 17,
+          "durationMs": null
+        },
+        {
+          "title": "A Deathless Song (Live at the Sydney Opera House)",
+          "discNumber": 1,
+          "position": 18,
+          "durationMs": null
+        },
+        {
+          "title": "Sacred (Live at the Sydney Opera House)",
+          "discNumber": 1,
+          "position": 19,
+          "durationMs": null
+        },
+        {
+          "title": "Wild Eyes (Live at the Sydney Opera House)",
+          "discNumber": 1,
+          "position": 20,
+          "durationMs": null
+        }
+      ]
     }
   ],
   "pending": []
